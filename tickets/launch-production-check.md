@@ -1,6 +1,6 @@
 # Production checked end to end before launch
 
-**Builds on:** [free-mvp.md](free-mvp.md), [M5-01](M5-01-hardening-launch.md), [M5-02](M5-02-production-member-sites.md), [backups.md](backups.md) · **Feeds:** the launch · **Status:** planned on 2026-11-20; steps 1, 2, 3 and 7 done the same day · **Issue:** [#16](https://github.com/phycticio/mody.cloud/issues/16)
+**Builds on:** [free-mvp.md](free-mvp.md), [M5-01](M5-01-hardening-launch.md), [M5-02](M5-02-production-member-sites.md), [backups.md](backups.md) · **Feeds:** the launch · **Status:** planned on 2026-11-20; steps 1, 2, 3 and 7 done the same day; step 4, a real signup, on 2026-11-26 (`aliris.mody.cloud`). Left: steps 5 and 6 (the maintainer's), and the adviser's read of the legal pages, now also in Spanish and Catalan (2026-12-01) · **Issue:** [#16](https://github.com/phycticio/mody.cloud/issues/16)
 
 ## Goal (maintainer, 2026-11-20)
 
