@@ -17,7 +17,7 @@ A self-serve, European-sovereign WordPress Multisite platform:
 
 - Custom domains per site, Caddy sidecar, domain resale (Caddy is the decided future approach; no code now). **Changed 2026-11-10:** the home page offers custom domains as "soon", so they are needed by the launch (domain resale stays out).
 - Newsletter / Infomaniak sending caps (confirmed out of scope).
-- Dedicated VPS tier, analytics. (The space per site is enforced since 2026-11-11: 1 GB since 2026-11-13.)
+- Dedicated VPS tier, analytics. (The space per site is enforced since 2026-11-11: 500 MB since 2026-11-20, 1 GB from 2026-11-13.)
 - A font step in the wizard (members install fonts in the Site Editor since M2-07); style variations beyond the six presets.
 - Multi-language UI (rule 8: English everywhere). Sites in several languages are a separate thing, decided 2026-11-10 (decision 12). **Superseded on 2026-11-26:** the screens are Spanish by default ([spanish-by-default.md](../tickets/spanish-by-default.md)).
 

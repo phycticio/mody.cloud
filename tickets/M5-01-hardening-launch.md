@@ -58,7 +58,7 @@ Mody Cloud launches free ([free-mvp.md](free-mvp.md), decided by the maintainer 
 ## Acceptance (launch checklist)
 - [x] Register (from Spain) → free site → edit in Site Editor → agent tool → all work over HTTPS on the production front end ([launch-production-check.md](launch-production-check.md)): `aliris.mody.cloud`, a real member, 2026-11-26.
 - [ ] Restore drill completes with zero data loss on the test account, and WordPress runs on the restored data ([backups.md](backups.md)).
-- [ ] Mody Security set up: two-step login on the maintainer's profile, Q1 to Q4 answered.
+- [ ] Mody Security set up: two-step login on the maintainer's profile (done 2026-11-26: a security key and an app), Q1 to Q4 answered (Q2 on 2026-11-26; Q1, Q3 and Q4 open).
 - [ ] WP-Cron on subsites answered, or recorded as not needed at launch.
 - [ ] Security pass sign-off recorded in this ticket (the pass itself: above, 2026-11-12).
 

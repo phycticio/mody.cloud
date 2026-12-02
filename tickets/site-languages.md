@@ -1,6 +1,6 @@
 # Site languages: a multilingual site on every site of the network
 
-**Builds on:** the agent (M3), the editor-first rules (M4-01) · **Spec:** documentation/mvp-spec.md decision 12 (changed by this ticket) · **Status:** planned and approved by the maintainer on 2026-11-10; parts 1 to 7 and part 11 built the same day, not committed (Results below). Next: parts 8 to 10.
+**Builds on:** the agent (M3), the editor-first rules (M4-01) · **Spec:** documentation/mvp-spec.md decision 12 (changed by this ticket) · **Status:** planned and approved by the maintainer on 2026-11-10; parts 1 to 7 and part 11 built the same day and deployed (Results below). Part 9, WordPress's own translations, moved to [spanish-by-default.md](spanish-by-default.md) (#54) and deployed 2026-12-01 in `9d8c0c3`; since then the main site's default language is Spanish, with `/en/` and `/ca/`. Next: parts 8 and 10.
 
 ## Goal (maintainer, 2026-11-10)
 > I need a simple translation matrix that works natively with WordPress. What can we do to have the website in multiple languages and offer that to our users and have it as a MU plugin enabled for everyone.

@@ -13,7 +13,7 @@ The full rules are in [constraints.md](constraints.md).
 - **Absolute sovereignty.** Traffic and data stay in Europe or Switzerland. A solution that depends on a US service is invalid.
 - **Zero lock-in.** Full Site Editing theme, Gutenberg and Spectra blocks. No Elementor or other builders. Templates are portable blocks, not proprietary configuration. See [theme-development.md](theme-development.md).
 - **Coherence.** The site's brand (its WordPress settings) is injected into every generation. Nothing is generated without brand context. See [brand-profile.md](brand-profile.md).
-- **Honest plans.** Public prices, the same for everyone; every limit is real (1 GB per site, Mody's tokens a month, the account's sites), never "unlimited". See [membership-tiers.md](membership-tiers.md).
+- **Honest plans.** Public prices, the same for everyone; every limit is real (500 MB per site, Mody's tokens a month, the account's sites), never "unlimited". See [membership-tiers.md](membership-tiers.md).
 - **Simplicity.** Finishing beats perfecting.
 
 ## Visual identity

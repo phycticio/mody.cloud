@@ -35,6 +35,7 @@ app/web/mu-plugins/antispam-bee/
 app/web/readme.html
 app/web/themes
 app/web/uploads/*
+app/web/upgrade/
 app/web/w3tc-config
 app/web/*.md
 

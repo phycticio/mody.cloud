@@ -90,7 +90,7 @@ Each line is one plugin, all MU plugins for now.
 | `mody-onboarding` | The first login and the editor tour | `Onboarding/` |
 | `mody-billing` | Card payments through Mollie | `Billing/` |
 | `mody-sites` | Creating sites: the wizard and provisioning | `Wizard/`, `Provisioning/` |
-| `mody-storage` | 1 GB per site | `Site/Storage` |
+| `mody-storage` | The space per site (500 MB since 2026-11-20) | `Site/Storage` |
 | `mody-dashboard` | Every site's Dashboard and the analytics board | `Dashboard/` (not `Analyst`, not `ExportPanel`) |
 | `mody-agent` | Mody: the model, the chat, the tools, the analyst | `Agent/`, `AI/`, `Abilities.php`, `SiteEditor.php`, the rest of `Site/`, `Dashboard/Analyst`, `reference/` |
 
