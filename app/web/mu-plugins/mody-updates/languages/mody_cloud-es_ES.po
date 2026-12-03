@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Updates 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-updates.php
+msgid "Mody Updates"
+msgstr ""
+
+#. Description of the plugin
+#: mody-updates.php
+msgid "Nobody updates WordPress, plugins, themes or translations from wp-admin, and core never checks WordPress.org for updates on its own: versions change only through the repository."
+msgstr "Nadie actualiza WordPress, plugins, temas ni traducciones desde wp-admin, y el núcleo nunca busca por su cuenta actualizaciones en WordPress.org: las versiones solo cambian a través del repositorio."
+
+#. Author of the plugin
+#: mody-updates.php
+msgid "Mody Cloud"
+msgstr ""

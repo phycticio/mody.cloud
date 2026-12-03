@@ -1093,7 +1093,7 @@ final class SiteStyles {
 						continue;
 					}
 					$at          = 'settings.' . $path . '.' . $entry['slug'];
-					$flat[ $at ] = 'font-family' === $type ? __( 'active', 'mody_cloud' ) : (string) ( $entry[ $value_key ] ?? '' );
+					$flat[ $at ] = 'font-family' === $type ? 'active' : (string) ( $entry[ $value_key ] ?? '' ); // A marker the model reads: never translated.
 					if ( 'custom' === $origin && isset( $entry['name'] ) ) {
 						$flat[ $at . '.name' ] = (string) $entry['name'];
 					}

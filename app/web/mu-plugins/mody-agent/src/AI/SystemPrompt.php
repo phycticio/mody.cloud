@@ -589,9 +589,15 @@ PROMPT;
 	 * @param array{p: string, section: string, canvas: bool} $screen SiteEditor::screen_from_input().
 	 */
 	public static function for_screen( array $screen ): string {
+		// The screen's name in English, like the rest of the prompt (rule 8): SiteEditor::describe() speaks the owner's language.
+		$switched = switch_to_locale( 'en_US' );
+		$place    = SiteEditor::describe( $screen );
+		if ( $switched ) {
+			restore_previous_locale();
+		}
 		return sprintf(
 			'The owner is in the Site Editor, and %s is open right now. Only when they ask for this very screen, do not open it again: tell them what they can do here, or ask what to change. For any other screen, open it.',
-			SiteEditor::describe( $screen )
+			$place
 		);
 	}
 

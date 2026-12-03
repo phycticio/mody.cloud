@@ -1,0 +1,631 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Members 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-members.php
+msgid "Mody Members"
+msgstr ""
+
+#. Description of the plugin
+#: mody-members.php
+msgid "Member accounts: the signup chat, the free plan, the sites an account may have, and Invite friends."
+msgstr ""
+
+#. Author of the plugin
+#: mody-members.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Invites.php:132
+msgid "Invite friends"
+msgstr ""
+
+#: src/Invites.php:217
+msgid "Your friends get what every new account gets: one free site, no card needed."
+msgstr ""
+
+#: src/Invites.php:236
+msgid "Know someone who needs a website? Send them your link. When they sign up through it, they are counted as yours."
+msgstr ""
+
+#: src/Invites.php:238
+msgid "Your invite link"
+msgstr ""
+
+#: src/Invites.php:240
+msgid "Copied"
+msgstr ""
+
+#: src/Invites.php:240
+msgid "Copy link"
+msgstr ""
+
+#: src/Invites.php:246
+msgid "Joined through your link"
+msgstr ""
+
+#: src/Invites.php:251
+msgid "Your points"
+msgstr ""
+
+#: src/Invites.php:258
+msgid "You earn a point when a friend you invited makes their first payment. Points give nothing yet: we count them now, and we will tell you before they are worth something."
+msgstr ""
+
+#: src/Members.php:229
+msgid "There is no such user."
+msgstr ""
+
+#: src/Members.php:232
+msgid "There is no such plan."
+msgstr ""
+
+#: src/Members.php:235
+msgid "There is no such account status."
+msgstr ""
+
+#: src/Members.php:238
+msgid "This user already has a member account."
+msgstr ""
+
+#: src/Members.php:252
+msgid "The member account could not be saved."
+msgstr ""
+
+#: src/Members.php:286
+msgid "Sign-ups are by invitation for now: sign up through the link a member sent you."
+msgstr ""
+
+#: src/Members.php:353
+msgid "Free"
+msgstr ""
+
+#: src/Members.php:354
+msgid "Per site"
+msgstr ""
+
+#. translators: %s: an amount in euros, such as 7.99.
+#: src/Members.php:366
+#, php-format
+msgid "%s EUR"
+msgstr ""
+
+#: src/Members.php:390
+msgid "This account has no plan."
+msgstr ""
+
+#: src/Members.php:393
+msgid "There is no such billing period."
+msgstr ""
+
+#: src/Members.php:430
+msgid "Finish your payment, then you can create your first site."
+msgstr ""
+
+#: src/Offers.php:70
+msgid "Sign-ups"
+msgstr ""
+
+#: src/Offers.php:71
+msgid "Invites"
+msgstr ""
+
+#: src/Offers.php:109
+#: src/Offers.php:110
+#: src/Offers.php:166
+msgid "Offers"
+msgstr ""
+
+#: src/Offers.php:134
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: src/Offers.php:168
+msgid "Offers sections"
+msgstr ""
+
+#: src/Offers.php:180
+msgid "The network"
+msgstr ""
+
+#: src/Offers.php:183
+msgid "Every new account gets one free site, with no card and no end date. Registration itself opens and closes with the network option mody_registration_open."
+msgstr ""
+
+#: src/Offers.php:187
+msgid "Settings saved. They apply to the next sign-ups."
+msgstr ""
+
+#: src/Offers.php:199
+msgid "Members see Invite friends on their Dashboard, and invite links record who invited"
+msgstr ""
+
+#. translators: %d: accounts that joined through an invite.
+#: src/Offers.php:205
+#, php-format
+msgid "Joined through an invite: %d."
+msgstr ""
+
+#: src/Offers.php:214
+msgid "Who can sign up"
+msgstr ""
+
+#: src/Offers.php:215
+msgid "Everyone"
+msgstr ""
+
+#: src/Offers.php:216
+msgid "Invited people only: they sign up through an invite link"
+msgstr ""
+
+#: src/Offers.php:217
+msgid "Your own invite link is on your Dashboard, under Invite friends. Others read that sign-ups are by invitation for now."
+msgstr ""
+
+#: src/Offers.php:220
+msgid "Save"
+msgstr ""
+
+#: src/Registration.php:228
+msgid "Mody Cloud is open to people who live in Spain for now. Thank you for your interest!"
+msgstr ""
+
+#: src/Registration.php:235
+msgid "I live in Spain."
+msgstr ""
+
+#: src/Registration.php:314
+#: src/Registration.php:331
+msgid "Create your site"
+msgstr ""
+
+#: src/Registration.php:397
+msgid "Please enter your name."
+msgstr ""
+
+#. translators: %d: the number of characters allowed.
+#: src/Registration.php:401
+#: src/Registration.php:414
+#, php-format
+msgid "Please use at most %d characters."
+msgstr ""
+
+#: src/Registration.php:406
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Registration.php:410
+msgid "Please enter the name of your project or website."
+msgstr ""
+
+#: src/Registration.php:423
+msgid "Unknown question."
+msgstr ""
+
+#: src/Registration.php:441
+msgid "Please leave web addresses, email addresses and special characters out of this answer."
+msgstr ""
+
+#: src/Registration.php:509
+#, php-format
+msgid "A few accounts have already been started from here. Please try again in %s."
+msgstr ""
+
+#: src/Registration.php:515
+#: src/Registration.php:532
+#, php-format
+msgid "Many people are signing up right now. Please try again in %s."
+msgstr ""
+
+#: src/Registration.php:604
+msgid "Your account could not be created. Please try again."
+msgstr ""
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the set-password link, 5: the login page, 6: the next payment's date.
+#: src/Registration.php:718
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Welcome to Mody Cloud! Your payment went through, and your site %2$s is ready at:\n"
+"%3$s\n"
+"\n"
+"Choose your password to step in:\n"
+"%4$s\n"
+"\n"
+"The link works for 24 hours. After that, use \"Lost your password?\" on the login page:\n"
+"%5$s\n"
+"\n"
+"Your next payment is on %6$s. Your plan and payments are on your site's Dashboard, under Plan & billing.\n"
+"\n"
+"Once your password is set, you land in your site's editor, where Mody, your AI agent, shows you around.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+
+#: src/Registration.php:726
+#: src/Registration.php:737
+msgid "Welcome to Mody Cloud: choose your password"
+msgstr ""
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the set-password link, 5: the login page.
+#: src/Registration.php:730
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Welcome to Mody Cloud! Your site %2$s is ready at:\n"
+"%3$s\n"
+"\n"
+"Choose your password to step in:\n"
+"%4$s\n"
+"\n"
+"The link works for 24 hours. After that, use \"Lost your password?\" on the login page:\n"
+"%5$s\n"
+"\n"
+"Your site is free, and no card is needed. What your plan includes is on your site's Dashboard, under Your plan.\n"
+"\n"
+"Once your password is set, you land in your site's editor, where Mody, your AI agent, shows you around.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the site's monthly price, 5: the link, 6: hours.
+#: src/Registration.php:780
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"You asked to create %2$s at %3$s on Mody Cloud. To finish, pay the first month by card: %4$s a month, VAT included. Your site is created right after.\n"
+"\n"
+"Pay and create your site (the link works for %6$d hours):\n"
+"%5$s\n"
+"\n"
+"If it was not you, ignore this email: nothing is charged, and the account is removed after a day.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+
+#: src/Registration.php:788
+msgid "Mody Cloud: pay and create your site"
+msgstr ""
+
+#: src/Registration.php:927
+msgid "This link does not work. Sign up again, or look for a newer email from us."
+msgstr ""
+
+#: src/Registration.php:934
+msgid "Your payment is being processed. We email you as soon as your site is ready; you can close this page."
+msgstr ""
+
+#. translators: %s: the site's address.
+#: src/Registration.php:944
+#, php-format
+msgid "Paid, thank you! Your site is ready at %s. We emailed you the link to choose your password."
+msgstr ""
+
+#: src/Registration.php:951
+msgid "This link has expired. Sign up again to get a new one."
+msgstr ""
+
+#: src/Registration.php:954
+msgid "The payment did not go through. Try again, or use another card."
+msgstr ""
+
+#: src/Registration.php:955
+msgid "Tick the box to accept the terms."
+msgstr ""
+
+#. translators: 1: the site's name, 2: its address, 3: a site's monthly price.
+#: src/Registration.php:964
+#, php-format
+msgid "Your site %1$s at %2$s: %3$s a month, VAT included. Your site is created as soon as the payment goes through."
+msgstr ""
+
+#: src/Registration.php:980
+msgid "Pay with card"
+msgstr ""
+
+#: src/Registration.php:982
+msgid "Test mode: no real money moves."
+msgstr ""
+
+#. translators: 1: the login page, 2: the lost-password page.
+#: src/Registration.php:1020
+#, php-format
+msgid ""
+"Hello,\n"
+"\n"
+"Someone, maybe you, asked to create a site on Mody Cloud with this email address. You already have an account, so nothing new was created.\n"
+"\n"
+"Log in:\n"
+"%1$s\n"
+"\n"
+"If you forgot your password, choose a new one:\n"
+"%2$s\n"
+"\n"
+"If it was not you, you can ignore this email: nobody gets into your account with it.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+
+#: src/Registration.php:1024
+msgid "Mody Cloud: you already have an account"
+msgstr ""
+
+#: src/Registration.php:1106
+#: src/Registration.php:1214
+msgid "Registration is not open yet."
+msgstr ""
+
+#: src/Registration.php:1116
+msgid "This page expired. Please reload it and try again."
+msgstr ""
+
+#: src/Registration.php:1164
+#: src/Registration.php:1228
+msgid "Please confirm that you live in Spain."
+msgstr ""
+
+#: src/Registration.php:1206
+msgid "The form expired. Please try again."
+msgstr ""
+
+#: src/Registration.php:1210
+msgid "You are already logged in."
+msgstr ""
+
+#. translators: 1: the site's address (not shown: the answer is the same when the email already had an account), 2: the member's email.
+#: src/Registration.php:1283
+#, php-format
+msgid "Done! I sent an email to %2$s. Open the link in it to continue, and I will show you around your editor. If you already had an account with this address, the email tells you how to log in."
+msgstr ""
+
+#: src/Registration.php:1318
+#: src/Registration.php:1566
+msgid "Cannot find it? Look in your spam folder."
+msgstr ""
+
+#: src/Registration.php:1325
+msgid "You already have an account."
+msgstr ""
+
+#: src/Registration.php:1327
+msgid "Go to your dashboard"
+msgstr ""
+
+#: src/Registration.php:1337
+msgid "Registration opens soon."
+msgstr ""
+
+#: src/Registration.php:1358
+#: src/Registration.php:1573
+msgid "Your name"
+msgstr ""
+
+#: src/Registration.php:1363
+#: src/Registration.php:1556
+msgid "Email"
+msgstr ""
+
+#: src/Registration.php:1368
+msgid "Name of your project or website"
+msgstr ""
+
+#: src/Registration.php:1373
+msgid "Your site's address"
+msgstr ""
+
+#: src/Registration.php:1378
+msgid "Lowercase letters and numbers, at least 4."
+msgstr ""
+
+#: src/Registration.php:1386
+msgid "Signing up needs JavaScript: your browser solves a small puzzle that shows you are not a robot. Please turn JavaScript on and reload this page."
+msgstr ""
+
+#: src/Registration.php:1392
+msgid "Continue"
+msgstr ""
+
+#: src/Registration.php:1392
+msgid "Create my free site"
+msgstr ""
+
+#. translators: 1: a link to the terms of service, 2: a link to the privacy policy.
+#: src/Registration.php:1400
+#, php-format
+msgid "By creating your site you accept the %1$s and the %2$s."
+msgstr ""
+
+#: src/Registration.php:1401
+msgid "terms of service"
+msgstr ""
+
+#: src/Registration.php:1402
+msgid "privacy policy"
+msgstr ""
+
+#: src/Registration.php:1499
+#: src/Registration.php:1541
+msgid "Mody"
+msgstr ""
+
+#: src/Registration.php:1500
+#: src/Registration.php:1542
+msgid "You"
+msgstr ""
+
+#: src/Registration.php:1501
+#: src/Registration.php:1543
+msgid "What's your name?"
+msgstr ""
+
+#: src/Registration.php:1502
+msgid "Lina"
+msgstr ""
+
+#. translators: %s: the visitor's name.
+#: src/Registration.php:1504
+#: src/Registration.php:1545
+#, php-format
+msgid "Nice to meet you, %s! What's your email address? I'll send your login link there."
+msgstr ""
+
+#: src/Registration.php:1505
+#: src/Registration.php:1574
+msgid "you@example.com"
+msgstr ""
+
+#: src/Registration.php:1506
+#: src/Registration.php:1568
+msgid "Send"
+msgstr ""
+
+#: src/Registration.php:1507
+msgid "The registration chat works only on the main site. Here it shows nothing."
+msgstr ""
+
+#: src/Registration.php:1508
+msgid "Registration is closed, so visitors see \"Registration opens soon.\" instead of the chat."
+msgstr ""
+
+#. translators: %s: a site's monthly price, such as 7.99 EUR.
+#: src/Registration.php:1519
+#, php-format
+msgid "Hi! I'm Mody. Answer four quick questions, then pay the first month by card: %s a month per site, VAT included. Your site is ready right after."
+msgstr ""
+
+#: src/Registration.php:1521
+msgid "Hi! I'm Mody. Answer four quick questions and your free website is ready, no card needed. Mody Cloud is open to people who live in Spain for now."
+msgstr ""
+
+#: src/Registration.php:1546
+msgid "What's the name of your project or website?"
+msgstr ""
+
+#. translators: 1: a suggested address, such as bakery.mody.cloud, 2: the part every address ends with, such as .mody.cloud.
+#: src/Registration.php:1548
+#, php-format
+msgid "Your site's address will be %1$s. Keep it, or type the part you want before %2$s."
+msgstr ""
+
+#. translators: %s: the part every address ends with, such as .mody.cloud.
+#: src/Registration.php:1550
+#, php-format
+msgid "Now choose your site's address: type the part before %s. Lowercase letters and numbers, at least 4."
+msgstr ""
+
+#. translators: %s: an address, such as bakery.mody.cloud.
+#: src/Registration.php:1552
+#, php-format
+msgid "Keep %s"
+msgstr ""
+
+#: src/Registration.php:1553
+msgid "Here is what I have. Mody Cloud is open to people who live in Spain for now: if you do, shall I create your account and your site?"
+msgstr ""
+
+#: src/Registration.php:1555
+msgid "Name"
+msgstr ""
+
+#: src/Registration.php:1557
+msgid "Project"
+msgstr ""
+
+#: src/Registration.php:1558
+msgid "Address"
+msgstr ""
+
+#: src/Registration.php:1560
+msgid "I live in Spain: create my site"
+msgstr ""
+
+#: src/Registration.php:1561
+msgid "Change something"
+msgstr ""
+
+#: src/Registration.php:1562
+msgid "What would you like to change?"
+msgstr ""
+
+#: src/Registration.php:1563
+msgid "Creating your account and your site… This takes a few seconds."
+msgstr ""
+
+#: src/Registration.php:1567
+msgid "Log in"
+msgstr ""
+
+#: src/Registration.php:1569
+msgid "Checking…"
+msgstr ""
+
+#: src/Registration.php:1570
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Registration.php:1571
+msgid "The connection failed. Check your connection and try again."
+msgstr ""
+
+#: src/Registration.php:1575
+msgid "For example: Lina's Bakery"
+msgstr ""
+
+#: src/Registration.php:1576
+msgid "yourname"
+msgstr ""
+
+#: assets/register-block.js:95
+msgid "Registration"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block title"
+msgid "Mody registration"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block description"
+msgid "The chat that creates a free member account and its first site. It works only on the main site."
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "trial"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "account"
+msgstr ""
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr ""

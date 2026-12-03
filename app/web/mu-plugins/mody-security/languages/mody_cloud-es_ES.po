@@ -1,0 +1,1029 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Security 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-security.php
+msgid "Mody Security"
+msgstr ""
+
+#. Description of the plugin
+#: mody-security.php
+msgid "Two-step login (authenticator app, security keys), login protection, a firewall, a file check, a security log and alerts, set on its Security page (Settings → Security; on a network, Network Admin); ALTCHA, rate limits, and hardening."
+msgstr "Inicio de sesión en dos pasos (app de autenticación, llaves de seguridad), protección del inicio de sesión, un cortafuegos, una comprobación de archivos, un registro de seguridad y alertas, que se configuran en su página Seguridad (Ajustes → Seguridad; en una red, Administrador de la red); ALTCHA, límites de frecuencia y refuerzo de la seguridad."
+
+#. Author of the plugin
+#: mody-security.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:47
+#, php-format
+msgid "[%s] A super admin logged in from a new browser"
+msgstr "[%s] Un superadministrador ha accedido desde un navegador nuevo"
+
+#. translators: 1: a login name, 2: an IP address, 3: a browser's description, 4: a time.
+#: src/Alerts.php:50
+#, php-format
+msgid ""
+"The super admin %1$s logged in from a browser this account had not used before.\n"
+"\n"
+"Address: %2$s\n"
+"Browser: %3$s\n"
+"Time: %4$s\n"
+"\n"
+"If this was not them, change the account's password and turn off its sessions from its profile."
+msgstr ""
+"El superadministrador %1$s ha accedido desde un navegador que esta cuenta no había usado antes.\n"
+"\n"
+"Dirección: %2$s\n"
+"Navegador: %3$s\n"
+"Hora: %4$s\n"
+"\n"
+"Si no ha sido esa persona, cambia la contraseña de la cuenta y cierra sus sesiones desde su perfil."
+
+#: src/Alerts.php:52
+#: src/Alerts.php:53
+#: src/SecurityPage.php:333
+msgid "unknown"
+msgstr "no disponible"
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:71
+#, php-format
+msgid "[%s] Logins paused for an address"
+msgstr "[%s] Inicios de sesión en pausa para una dirección"
+
+#. translators: 1: an IP address, 2: a login name, 3: minutes.
+#: src/Alerts.php:74
+#, php-format
+msgid ""
+"The address %1$s failed to log in too many times (last with \"%2$s\"). Its logins are paused for %3$d minutes.\n"
+"\n"
+"The security log on Network Admin → Mody → Security has the details; an address can be blocked from there."
+msgstr ""
+"La dirección %1$s ha fallado demasiadas veces al acceder (la última con \"%2$s\"). Sus inicios de sesión están en pausa durante %3$d minutos.\n"
+"\n"
+"El registro de seguridad en Administrador de la red → Mody → Seguridad tiene los detalles; desde ahí se puede bloquear una dirección."
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:95
+#, php-format
+msgid "[%s] The firewall blocked a request"
+msgstr "[%s] El cortafuegos ha bloqueado una petición"
+
+#. translators: 1: a rule's name, 2: an IP address, 3: an address on the site.
+#: src/Alerts.php:98
+#, php-format
+msgid ""
+"Rule: %1$s\n"
+"From: %2$s\n"
+"Asked for: %3$s"
+msgstr ""
+"Regla: %1$s\n"
+"Desde: %2$s\n"
+"Solicitó: %3$s"
+
+#: src/Alerts.php:117
+#: src/SecurityPage.php:377
+msgid "Changed"
+msgstr "Cambiado"
+
+#: src/Alerts.php:118
+#: src/SecurityPage.php:378
+#: src/TwoFactorProfile.php:155
+msgid "Added"
+msgstr "Añadido"
+
+#: src/Alerts.php:119
+#: src/SecurityPage.php:379
+msgid "Missing"
+msgstr "Falta"
+
+#: src/Alerts.php:120
+#: src/SecurityPage.php:380
+msgid "Scripts in uploads"
+msgstr "Scripts en uploads"
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:129
+#, php-format
+msgid "[%s] The file check found changes"
+msgstr "[%s] La comprobación de archivos ha encontrado cambios"
+
+#: src/Alerts.php:130
+msgid ""
+"These files differ from what the last deploy shipped:\n"
+"\n"
+""
+msgstr ""
+"Estos archivos difieren de lo que entregó el último despliegue:\n"
+"\n"
+""
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:143
+#, php-format
+msgid "[%s] A recovery code was used on your account"
+msgstr "[%s] Se ha usado un código de recuperación en tu cuenta"
+
+#. translators: 1: a number of codes, 2: an IP address.
+#: src/Alerts.php:146
+#, php-format
+msgid ""
+"Someone logged in to your account with a recovery code, from the address %2$s. You have %1$d codes left.\n"
+"\n"
+"If it was you, you can make new codes on your profile, under Two-step login. If it was not, change your password now."
+msgstr ""
+"Alguien ha accedido a tu cuenta con un código de recuperación, desde la dirección %2$s. Te quedan %1$d códigos.\n"
+"\n"
+"Si has sido tú, puedes crear códigos nuevos en tu perfil, en Inicio de sesión en dos pasos. Si no has sido tú, cambia tu contraseña ahora."
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:164
+#, php-format
+msgid "[%s] Your two-step login changed"
+msgstr "[%s] Ha cambiado tu inicio de sesión en dos pasos"
+
+#: src/Alerts.php:165
+msgid "If you did not expect this, change your password and set up two-step login again on your profile."
+msgstr "Si no esperabas este cambio, cambia tu contraseña y vuelve a configurar el inicio de sesión en dos pasos en tu perfil."
+
+#: src/Altcha.php:309
+msgid "We could not confirm that a person sent this. Please try again."
+msgstr "No hemos podido confirmar que lo haya enviado una persona. Inténtalo de nuevo."
+
+#: src/Events.php:70
+msgid "Logged in"
+msgstr "Sesión iniciada"
+
+#: src/Events.php:71
+msgid "Failed login"
+msgstr "Inicio de sesión fallido"
+
+#: src/Events.php:72
+msgid "Logins paused"
+msgstr "Inicios de sesión en pausa"
+
+#: src/Events.php:73
+msgid "Blocked username"
+msgstr "Nombre de usuario bloqueado"
+
+#: src/Events.php:74
+msgid "Wrong second step"
+msgstr "Segundo paso incorrecto"
+
+#: src/Events.php:75
+msgid "Two-step login changed"
+msgstr "Inicio de sesión en dos pasos cambiado"
+
+#: src/Events.php:76
+msgid "Two-step login off"
+msgstr "Inicio de sesión en dos pasos desactivado"
+
+#: src/Events.php:77
+msgid "Firewall block"
+msgstr "Bloqueo del cortafuegos"
+
+#: src/Events.php:78
+msgid "Blocked address"
+msgstr "Dirección bloqueada"
+
+#: src/Events.php:79
+#: src/SecurityPage.php:58
+msgid "File check"
+msgstr "Comprobación de archivos"
+
+#: src/Events.php:80
+msgid "Settings changed"
+msgstr "Ajustes cambiados"
+
+#: src/FormGuard.php:161
+#: src/FormGuard.php:173
+#, php-format
+msgid "Too many failed attempts from this connection. Please try again in %s."
+msgstr "Demasiados intentos fallidos desde esta conexión. Inténtalo de nuevo dentro de %s."
+
+#: src/FormGuard.php:184
+#, php-format
+msgid "Too many failed attempts for this account. Please try again in %s, or use \"Lost your password?\" below to choose a new password."
+msgstr "Demasiados intentos fallidos para esta cuenta. Inténtalo de nuevo dentro de %s, o usa \"¿Has olvidado tu contraseña?\" más abajo para elegir una contraseña nueva."
+
+#: src/FormGuard.php:341
+#, php-format
+msgid "That is a few too many password requests. Please try again in %s."
+msgstr "Son demasiadas solicitudes de contraseña. Inténtalo de nuevo dentro de %s."
+
+#: src/FormGuard.php:388
+#, php-format
+msgid "You are commenting a little fast. Please try again in %s."
+msgstr "Estás comentando un poco rápido. Inténtalo de nuevo dentro de %s."
+
+#: src/FormGuard.php:389
+msgid "Comment Submission Failure"
+msgstr "Fallo al enviar el comentario"
+
+#: src/Hardening.php:117
+msgid "Sorry, you are not allowed to list users."
+msgstr "Lo siento, no tienes permisos para listar usuarios."
+
+#. translators: %d: the fewest characters a password can have.
+#: src/Hardening.php:210
+#, php-format
+msgid "Please choose a password with at least %d characters. Three or four words in a row make a strong one that is easy to remember."
+msgstr "Elige una contraseña de al menos %d caracteres. Tres o cuatro palabras seguidas forman una contraseña segura y fácil de recordar."
+
+#: src/Hardening.php:214
+msgid "Please choose a password that is not your login or your email address."
+msgstr "Elige una contraseña que no sea tu nombre de usuario ni tu correo electrónico."
+
+#: src/RateLimit.php:265
+#, php-format
+msgid "That is a few too many tries in a short time. Please try again in %s."
+msgstr "Son demasiados intentos en poco tiempo. Inténtalo de nuevo dentro de %s."
+
+#: src/SecurityPage.php:53
+msgid "Overview"
+msgstr "Resumen"
+
+#: src/SecurityPage.php:54
+#: src/TwoFactorLogin.php:249
+#: src/TwoFactorLogin.php:306
+#: src/TwoFactorProfile.php:105
+#: src/TwoFactorProfile.php:211
+msgid "Two-step login"
+msgstr "Inicio de sesión en dos pasos"
+
+#: src/SecurityPage.php:55
+msgid "Login protection"
+msgstr "Protección del inicio de sesión"
+
+#: src/SecurityPage.php:56
+msgid "Firewall"
+msgstr "Cortafuegos"
+
+#: src/SecurityPage.php:57
+msgid "Alerts"
+msgstr "Alertas"
+
+#: src/SecurityPage.php:59
+msgid "Security log"
+msgstr "Registro de seguridad"
+
+#: src/SecurityPage.php:96
+#: src/SecurityPage.php:132
+msgid "Security"
+msgstr "Seguridad"
+
+#: src/SecurityPage.php:134
+msgid "Security sections"
+msgstr "Secciones de seguridad"
+
+#: src/SecurityPage.php:192
+#: src/SecurityPage.php:316
+msgid "Firewall on"
+msgstr "Cortafuegos activado"
+
+#: src/SecurityPage.php:192
+msgid "Firewall off"
+msgstr "Cortafuegos desactivado"
+
+#: src/SecurityPage.php:193
+msgid "Two-step login required"
+msgstr "Inicio de sesión en dos pasos obligatorio"
+
+#: src/SecurityPage.php:193
+msgid "Two-step login optional"
+msgstr "Inicio de sesión en dos pasos opcional"
+
+#: src/SecurityPage.php:194
+msgid "Files as deployed"
+msgstr "Archivos como se desplegaron"
+
+#: src/SecurityPage.php:194
+msgid "Files not checked"
+msgstr "Archivos sin comprobar"
+
+#: src/SecurityPage.php:194
+msgid "Files changed"
+msgstr "Archivos cambiados"
+
+#: src/SecurityPage.php:194
+msgid "No deploy list"
+msgstr "Sin lista del despliegue"
+
+#: src/SecurityPage.php:197
+msgid "The network"
+msgstr "La red"
+
+#: src/SecurityPage.php:200
+msgid "Mody Security protects every site of the network: logins, two-step login, the firewall and the files. Nothing here calls a service outside your server."
+msgstr "Mody Security protege todos los sitios de la red: los inicios de sesión, el inicio de sesión en dos pasos, el cortafuegos y los archivos. Nada de esto llama a un servicio fuera de tu servidor."
+
+#: src/SecurityPage.php:200
+msgid "Mody Security protects this site: logins, two-step login, the firewall and the files. Nothing here calls a service outside your server."
+msgstr "Mody Security protege este sitio: los inicios de sesión, el inicio de sesión en dos pasos, el cortafuegos y los archivos. Nada de esto llama a un servicio fuera de tu servidor."
+
+#: src/SecurityPage.php:219
+msgid "Saved."
+msgstr "Guardado."
+
+#: src/SecurityPage.php:220
+msgid "Saved, without your own address: blocking it would lock you out."
+msgstr "Guardado, sin tu propia dirección: bloquearla te dejaría fuera."
+
+#: src/SecurityPage.php:221
+msgid "The file check ran."
+msgstr "Se ha ejecutado la comprobación de archivos."
+
+#: src/SecurityPage.php:222
+msgid "The address is blocked."
+msgstr "La dirección está bloqueada."
+
+#: src/SecurityPage.php:223
+msgid "That address cannot be blocked (it is yours, allowed, or not an address)."
+msgstr "Esa dirección no se puede bloquear (es la tuya, está permitida o no es una dirección)."
+
+#: src/SecurityPage.php:240
+msgid "Super admins with two-step login"
+msgstr "Superadministradores con inicio de sesión en dos pasos"
+
+#: src/SecurityPage.php:241
+msgid "Logins, last 24 hours"
+msgstr "Inicios de sesión, últimas 24 horas"
+
+#: src/SecurityPage.php:242
+msgid "Failed logins, last 24 hours"
+msgstr "Inicios de sesión fallidos, últimas 24 horas"
+
+#: src/SecurityPage.php:243
+msgid "Addresses paused, last 7 days"
+msgstr "Direcciones en pausa, últimos 7 días"
+
+#: src/SecurityPage.php:244
+msgid "Firewall blocks, last 7 days"
+msgstr "Bloqueos del cortafuegos, últimos 7 días"
+
+#: src/SecurityPage.php:245
+msgid "Wrong second steps, last 7 days"
+msgstr "Segundos pasos incorrectos, últimos 7 días"
+
+#: src/SecurityPage.php:246
+msgid "Last file check"
+msgstr "Última comprobación de archivos"
+
+#: src/SecurityPage.php:246
+msgid "Not run yet"
+msgstr "Aún no se ha ejecutado"
+
+#: src/SecurityPage.php:249
+msgid "Counted from the security log, which keeps 30 days."
+msgstr "Contado a partir del registro de seguridad, que guarda 30 días."
+
+#: src/SecurityPage.php:259
+msgid "Who must use two-step login"
+msgstr "Quién debe usar el inicio de sesión en dos pasos"
+
+#: src/SecurityPage.php:261
+msgid "Nobody: everyone may turn it on in their profile"
+msgstr "Nadie: cada persona puede activarlo en su perfil"
+
+#: src/SecurityPage.php:262
+#: src/SecurityPage.php:270
+msgid "Super admins"
+msgstr "Superadministradores"
+
+#: src/SecurityPage.php:263
+msgid "Super admins and every site's administrators (members too)"
+msgstr "Superadministradores y administradores de cada sitio (los miembros también)"
+
+#: src/SecurityPage.php:267
+msgid "Someone who must and has not set it up can log in, but wp-admin sends them to their profile until they add an authenticator app or a security key."
+msgstr "Quien deba usarlo y no lo haya configurado puede acceder, pero wp-admin lo lleva a su perfil hasta que añada una app de autenticación o una llave de seguridad."
+
+#: src/SecurityPage.php:274
+msgid "app"
+msgstr "app"
+
+#. translators: %d: a number of keys.
+#: src/SecurityPage.php:279
+#, php-format
+msgid "%d key"
+msgid_plural "%d keys"
+msgstr[0] "%d llave"
+msgstr[1] "%d llaves"
+
+#: src/SecurityPage.php:285
+#: src/TwoFactorProfile.php:111
+#: src/TwoFactorProfile.php:230
+msgid "Off"
+msgstr "Desactivado"
+
+#: src/SecurityPage.php:288
+msgid "Anyone sets up their own on their profile. A super admin can turn someone's off on the network's Edit User screen, for an account that lost its phone and codes."
+msgstr "Cada persona configura el suyo en su perfil. Un superadministrador puede desactivar el de otra persona en la pantalla Editar el usuario de la red, para una cuenta que ha perdido su móvil y sus códigos."
+
+#: src/SecurityPage.php:296
+msgid "Failed logins from one address before a pause"
+msgstr "Inicios de sesión fallidos desde una dirección antes de una pausa"
+
+#: src/SecurityPage.php:297
+msgid "Failed logins for one account from one address before a pause"
+msgstr "Inicios de sesión fallidos de una cuenta desde una dirección antes de una pausa"
+
+#: src/SecurityPage.php:298
+msgid "Failed logins for one account from anywhere before a pause"
+msgstr "Inicios de sesión fallidos de una cuenta desde cualquier lugar antes de una pausa"
+
+#: src/SecurityPage.php:298
+msgid "A last resort against guesses from many addresses. It never pauses a browser the account has logged in from before."
+msgstr "Un último recurso contra los intentos de adivinar la contraseña desde muchas direcciones. Nunca pone en pausa un navegador desde el que la cuenta ya haya accedido antes."
+
+#: src/SecurityPage.php:299
+msgid "Pause, in minutes"
+msgstr "Pausa, en minutos"
+
+#: src/SecurityPage.php:299
+msgid "Failures are counted over this time, and a pause lasts until it is over."
+msgstr "Los fallos se cuentan durante este tiempo, y una pausa dura hasta que ese tiempo termina."
+
+#: src/SecurityPage.php:301
+msgid "Blocked usernames"
+msgstr "Nombres de usuario bloqueados"
+
+#: src/SecurityPage.php:301
+msgid "One per line. Trying to log in with one pauses the address at once. A name that is a real account is never blocked."
+msgstr "Uno por línea. Intentar acceder con uno pone la dirección en pausa de inmediato. Un nombre que es una cuenta real nunca se bloquea."
+
+#. translators: %s: login names.
+#: src/SecurityPage.php:305
+#, php-format
+msgid "These are real accounts, so they are not blocked: %s."
+msgstr "Estas son cuentas reales, así que no se bloquean: %s."
+
+#: src/SecurityPage.php:308
+msgid "Logins also need the ALTCHA puzzle, solved in the browser on our own servers."
+msgstr "Los inicios de sesión también necesitan el reto de ALTCHA, que se resuelve en el navegador y se comprueba en nuestros propios servidores."
+
+#: src/SecurityPage.php:316
+msgid "Checks every request's address, and visitors' form data, against the rules below. Blocked addresses are refused even when it is off."
+msgstr "Comprueba la dirección de cada petición y los datos de formulario de los visitantes con las reglas de abajo. Las direcciones bloqueadas se rechazan aunque esté desactivado."
+
+#: src/SecurityPage.php:318
+msgid "SQL injection"
+msgstr "Inyección SQL"
+
+#: src/SecurityPage.php:319
+msgid "Script injection (cross-site scripting)"
+msgstr "Inyección de scripts (cross-site scripting)"
+
+#: src/SecurityPage.php:320
+msgid "Reading the server's files (path traversal, file inclusion)"
+msgstr "Lectura de los archivos del servidor (path traversal, inclusión de archivos)"
+
+#: src/SecurityPage.php:321
+msgid "Running code (PHP, shell, Log4Shell)"
+msgstr "Ejecución de código (PHP, shell, Log4Shell)"
+
+#: src/SecurityPage.php:323
+msgid "Rules"
+msgstr "Reglas"
+
+#: src/SecurityPage.php:329
+msgid "Blocked addresses"
+msgstr "Direcciones bloqueadas"
+
+#: src/SecurityPage.php:329
+msgid "One address or range per line (203.0.113.7, 203.0.113.0/24, 2001:db8::/32). They get \"Request blocked\" on every site."
+msgstr "Una dirección o rango por línea (203.0.113.7, 203.0.113.0/24, 2001:db8::/32). Reciben \"Request blocked\" en todos los sitios."
+
+#: src/SecurityPage.php:335
+msgid "Allowed addresses"
+msgstr "Direcciones permitidas"
+
+#. translators: %s: an IP address.
+#: src/SecurityPage.php:332
+#, php-format
+msgid "Never blocked, and the rules skip them. Your address now: %s"
+msgstr "Nunca se bloquean y las reglas se las saltan. Tu dirección ahora: %s"
+
+#: src/SecurityPage.php:345
+msgid "A super admin logs in from a browser the account has not used before"
+msgstr "Un superadministrador accede desde un navegador que la cuenta no ha usado antes"
+
+#: src/SecurityPage.php:346
+msgid "An address is paused after too many failed logins"
+msgstr "Una dirección se pone en pausa tras demasiados inicios de sesión fallidos"
+
+#: src/SecurityPage.php:347
+msgid "The file check finds changed, added or missing files"
+msgstr "La comprobación de archivos encuentra archivos cambiados, añadidos o que faltan"
+
+#: src/SecurityPage.php:348
+msgid "The firewall blocks a request (can be many)"
+msgstr "El cortafuegos bloquea una petición (pueden ser muchas)"
+
+#: src/SecurityPage.php:350
+msgid "Email the super admins when"
+msgstr "Enviar un correo a los superadministradores cuando"
+
+#. translators: %s: email addresses.
+#: src/SecurityPage.php:356
+#, php-format
+msgid "They go to: %s. At most ten of each kind an hour."
+msgstr "Se envían a: %s. Como máximo diez de cada tipo por hora."
+
+#: src/SecurityPage.php:358
+msgid "Whatever these say, people always hear about their own account: when two-step login is turned off or a recovery code is used."
+msgstr "Marques lo que marques aquí, cada persona siempre recibe un aviso sobre su propia cuenta: cuando se desactiva el inicio de sesión en dos pasos o se usa un código de recuperación."
+
+#: src/SecurityPage.php:366
+msgid "Every code file (WordPress, plugins, themes, libraries) is compared with the list the last deploy wrote, and uploads are searched for scripts."
+msgstr "Cada archivo de código (WordPress, plugins, temas, bibliotecas) se compara con la lista que escribió el último despliegue, y se buscan scripts en uploads."
+
+#: src/SecurityPage.php:370
+msgid "Checked"
+msgstr "Comprobado"
+
+#: src/SecurityPage.php:371
+msgid "Result"
+msgstr "Resultado"
+
+#: src/SecurityPage.php:372
+msgid "Deploy list from"
+msgstr "Lista del despliegue de"
+
+#: src/SecurityPage.php:372
+msgid "No list: app/files.sha256 is written by the deploy"
+msgstr "Sin lista: el despliegue escribe app/files.sha256"
+
+#: src/SecurityPage.php:372
+msgid "No list: run wp mody-security files-manifest once the code is as it should be"
+msgstr "Sin lista: ejecuta wp mody-security files-manifest cuando el código esté como debe estar"
+
+#: src/SecurityPage.php:373
+msgid "Files compared"
+msgstr "Archivos comparados"
+
+#: src/SecurityPage.php:395
+msgid "Check now"
+msgstr "Comprobar ahora"
+
+#: src/SecurityPage.php:397
+msgid "From the server: wp mody-security check-files --alert (exits with 1 when something differs)."
+msgstr "Desde el servidor: wp mody-security check-files --alert (termina con 1 cuando algo difiere)."
+
+#: src/SecurityPage.php:413
+msgid "Show"
+msgstr "Mostrar"
+
+#: src/SecurityPage.php:415
+msgid "Everything"
+msgstr "Todo"
+
+#: src/SecurityPage.php:420
+msgid "Filter"
+msgstr "Filtrar"
+
+#: src/SecurityPage.php:424
+msgid "Nothing yet."
+msgstr "Todavía no hay nada."
+
+#: src/SecurityPage.php:428
+msgid "When"
+msgstr "Cuándo"
+
+#: src/SecurityPage.php:428
+msgid "What"
+msgstr "Qué"
+
+#: src/SecurityPage.php:428
+msgid "Account"
+msgstr "Cuenta"
+
+#: src/SecurityPage.php:428
+msgid "Address"
+msgstr "Dirección"
+
+#: src/SecurityPage.php:428
+msgid "Detail"
+msgstr "Detalle"
+
+#: src/SecurityPage.php:441
+msgid "Block"
+msgstr "Bloquear"
+
+#: src/SecurityPage.php:449
+msgid "Kept 30 days, then deleted. Addresses are kept to keep the site safe (they let you block an attacker)."
+msgstr "Se conserva 30 días y luego se borra. Las direcciones se guardan para mantener el sitio seguro (te permiten bloquear a un atacante)."
+
+#: src/SecurityPage.php:457
+#: src/SecurityPage.php:504
+#: src/SecurityPage.php:517
+msgid "Sorry, you are not allowed to do that."
+msgstr "Lo siento, no tienes permisos para hacer eso."
+
+#. translators: %d: a number of files.
+#: src/SecurityPage.php:556
+#, php-format
+msgid "No deploy list here; %d scripts in uploads"
+msgstr "No hay lista del despliegue aquí; %d scripts en uploads"
+
+#: src/SecurityPage.php:559
+msgid "Every file is as deployed"
+msgstr "Todos los archivos están como se desplegaron"
+
+#. translators: 1: changed, 2: added, 3: missing, 4: scripts in uploads.
+#: src/SecurityPage.php:562
+#, php-format
+msgid "%1$d changed, %2$d added, %3$d missing, %4$d scripts in uploads"
+msgstr "%1$d cambiados, %2$d añadidos, %3$d que faltan, %4$d scripts en uploads"
+
+#: src/SecurityPage.php:594
+msgid "Save"
+msgstr "Guardar"
+
+#: src/TwoFactor.php:269
+msgid "Security key"
+msgstr "Llave de seguridad"
+
+#: src/TwoFactorLogin.php:101
+#: src/TwoFactorLogin.php:107
+msgid "That login has expired. Please log in again."
+msgstr "Ese inicio de sesión ha caducado. Vuelve a acceder."
+
+#: src/TwoFactorLogin.php:114
+#: src/TwoFactorLogin.php:127
+#, php-format
+msgid "Too many wrong codes for this account. Please try again in %s."
+msgstr "Demasiados códigos incorrectos para esta cuenta. Inténtalo de nuevo dentro de %s."
+
+#: src/TwoFactorLogin.php:132
+msgid "That security key did not work. Try again, or use a code."
+msgstr "Esa llave de seguridad no ha funcionado. Inténtalo de nuevo o usa un código."
+
+#: src/TwoFactorLogin.php:132
+msgid "That code is not right. Check it and try again."
+msgstr "Ese código no es correcto. Compruébalo e inténtalo de nuevo."
+
+#. translators: %s: the person's name.
+#: src/TwoFactorLogin.php:259
+#, php-format
+msgid "Hello %s. One more step to log in:"
+msgstr "Hola, %s. Un paso más para acceder:"
+
+#: src/TwoFactorLogin.php:265
+#: src/TwoFactorProfile.php:65
+msgid "Touch your security key, or follow your browser's steps…"
+msgstr "Toca tu llave de seguridad o sigue los pasos de tu navegador…"
+
+#: src/TwoFactorLogin.php:265
+msgid "Cancelled, or the key did not answer. Try again, or use a code."
+msgstr "Cancelado, o la llave no ha respondido. Inténtalo de nuevo o usa un código."
+
+#: src/TwoFactorLogin.php:265
+msgid "This browser cannot use security keys. Use a code instead."
+msgstr "Este navegador no puede usar llaves de seguridad. Usa un código."
+
+#: src/TwoFactorLogin.php:265
+msgid "Use your security key"
+msgstr "Usa tu llave de seguridad"
+
+#. translators: %s: the network's address, such as mody.cloud.
+#: src/TwoFactorLogin.php:272
+#, php-format
+msgid "Your security key works on %s, not on this address: log in there, or use a code below."
+msgstr "Tu llave de seguridad funciona en %s, no en esta dirección: accede allí o usa un código más abajo."
+
+#: src/TwoFactorLogin.php:280
+msgid "Or type the code from your authenticator app, or a recovery code"
+msgstr "O escribe el código de tu app de autenticación, o un código de recuperación"
+
+#: src/TwoFactorLogin.php:280
+msgid "Or type a recovery code"
+msgstr "O escribe un código de recuperación"
+
+#: src/TwoFactorLogin.php:282
+msgid "The code from your authenticator app, or a recovery code"
+msgstr "El código de tu app de autenticación, o un código de recuperación"
+
+#: src/TwoFactorLogin.php:282
+msgid "A recovery code"
+msgstr "Un código de recuperación"
+
+#: src/TwoFactorLogin.php:289
+msgid "Continue"
+msgstr "Continuar"
+
+#: src/TwoFactorLogin.php:292
+msgid "You have no way to finish logging in on this address. Ask a super admin to turn off your two-step login."
+msgstr "No tienes forma de terminar de acceder en esta dirección. Pide a un superadministrador que desactive tu inicio de sesión en dos pasos."
+
+#: src/TwoFactorLogin.php:295
+msgid "Start over"
+msgstr "Empezar de nuevo"
+
+#: src/TwoFactorLogin.php:307
+msgid "Log in"
+msgstr "Acceder"
+
+#: src/TwoFactorProfile.php:61
+msgid "Remove the authenticator app from your account?"
+msgstr "¿Eliminar la app de autenticación de tu cuenta?"
+
+#: src/TwoFactorProfile.php:62
+msgid "Remove this security key from your account?"
+msgstr "¿Eliminar esta llave de seguridad de tu cuenta?"
+
+#: src/TwoFactorProfile.php:63
+msgid "Make new recovery codes? The ones you have stop working."
+msgstr "¿Crear códigos de recuperación nuevos? Los que tienes dejarán de funcionar."
+
+#: src/TwoFactorProfile.php:64
+msgid "Turn off two-step login for this account? Its app, keys and recovery codes are removed, and the person is told by email."
+msgstr "¿Desactivar el inicio de sesión en dos pasos de esta cuenta? Se eliminan su app, sus llaves y sus códigos de recuperación, y se avisa a la persona por correo."
+
+#: src/TwoFactorProfile.php:66
+msgid "This browser cannot use security keys."
+msgstr "Este navegador no puede usar llaves de seguridad."
+
+#: src/TwoFactorProfile.php:67
+msgid "Cancelled, or the key did not answer. Try again."
+msgstr "Cancelado, o la llave no ha respondido. Inténtalo de nuevo."
+
+#: src/TwoFactorProfile.php:68
+msgid "That did not work. Please try again."
+msgstr "No ha funcionado. Inténtalo de nuevo."
+
+#: src/TwoFactorProfile.php:69
+msgid "Your recovery codes"
+msgstr "Tus códigos de recuperación"
+
+#: src/TwoFactorProfile.php:70
+msgid "Each code logs you in once if you lose your phone or key. Save them somewhere safe now: they are not shown again."
+msgstr "Cada código te permite acceder una vez si pierdes el móvil o la llave. Guárdalos ahora en un lugar seguro: no se vuelven a mostrar."
+
+#: src/TwoFactorProfile.php:71
+msgid "I saved them"
+msgstr "Ya los he guardado"
+
+#: src/TwoFactorProfile.php:72
+msgid "Download"
+msgstr "Descargar"
+
+#: src/TwoFactorProfile.php:86
+msgid "Your account must use two-step login. Set up an authenticator app or a security key below to continue."
+msgstr "Tu cuenta debe usar el inicio de sesión en dos pasos. Configura abajo una app de autenticación o una llave de seguridad para continuar."
+
+#: src/TwoFactorProfile.php:86
+msgid "Set it up"
+msgstr "Configúralo"
+
+#: src/TwoFactorProfile.php:108
+#: src/TwoFactorProfile.php:215
+msgid "On"
+msgstr "Activado"
+
+#: src/TwoFactorProfile.php:109
+msgid "After your password, logging in asks for a code from your app or your security key."
+msgstr "Después de tu contraseña, al acceder se te pide un código de tu app o de tu llave de seguridad."
+
+#: src/TwoFactorProfile.php:112
+msgid "Your account must use it: set up an app or a key below."
+msgstr "Tu cuenta debe usarlo: configura abajo una app o una llave."
+
+#: src/TwoFactorProfile.php:112
+msgid "Add a second step to your password: a code from an app on your phone, or a security key."
+msgstr "Añade un segundo paso a tu contraseña: un código de una app en tu móvil, o una llave de seguridad."
+
+#: src/TwoFactorProfile.php:117
+msgid "Authenticator app"
+msgstr "App de autenticación"
+
+#. translators: %s: a date.
+#: src/TwoFactorProfile.php:122
+#, php-format
+msgid "Added on %s."
+msgstr "Añadida el %s."
+
+#: src/TwoFactorProfile.php:124
+#: src/TwoFactorProfile.php:163
+msgid "Remove"
+msgstr "Eliminar"
+
+#: src/TwoFactorProfile.php:133
+msgid "Set up an authenticator app"
+msgstr "Configurar una app de autenticación"
+
+#: src/TwoFactorProfile.php:135
+msgid "QR code for your authenticator app"
+msgstr "Código QR para tu app de autenticación"
+
+#: src/TwoFactorProfile.php:137
+msgid "Open an authenticator app on your phone (any app that reads these codes: Aegis, 2FAS, Proton Pass, your password manager…) and scan the code."
+msgstr "Abre una app de autenticación en tu móvil (cualquier app que lea estos códigos: Aegis, 2FAS, Proton Pass, tu gestor de contraseñas…) y escanea el código."
+
+#: src/TwoFactorProfile.php:139
+msgid "Cannot scan it? Type this key in the app instead:"
+msgstr "¿No puedes escanearlo? Escribe esta clave en la app:"
+
+#: src/TwoFactorProfile.php:143
+msgid "Type the six-digit code the app shows:"
+msgstr "Escribe el código de seis dígitos que muestra la app:"
+
+#: src/TwoFactorProfile.php:145
+msgid "Turn on"
+msgstr "Activar"
+
+#: src/TwoFactorProfile.php:152
+msgid "Security keys and passkeys"
+msgstr "Llaves de seguridad y llaves de acceso"
+
+#: src/TwoFactorProfile.php:155
+#: src/TwoFactorProfile.php:171
+msgid "Name"
+msgstr "Nombre"
+
+#: src/TwoFactorProfile.php:155
+msgid "Last used"
+msgstr "Último uso"
+
+#: src/TwoFactorProfile.php:155
+msgid "Works on"
+msgstr "Funciona en"
+
+#: src/TwoFactorProfile.php:155
+msgid "Actions"
+msgstr "Acciones"
+
+#: src/TwoFactorProfile.php:161
+msgid "Not yet"
+msgstr "Aún no"
+
+#: src/TwoFactorProfile.php:172
+msgid "For example: blue key, laptop"
+msgstr "Por ejemplo: llave azul, portátil"
+
+#: src/TwoFactorProfile.php:173
+msgid "Add a security key"
+msgstr "Añadir una llave de seguridad"
+
+#. translators: %s: an address, such as mody.cloud.
+#: src/TwoFactorProfile.php:178
+#, php-format
+msgid "A key works on %s and its sites. On a site with its own domain, log in with your app or a recovery code."
+msgstr "Una llave funciona en %s y sus sitios. En un sitio con dominio propio, accede con tu app o con un código de recuperación."
+
+#: src/TwoFactorProfile.php:184
+msgid "Recovery codes"
+msgstr "Códigos de recuperación"
+
+#. translators: %d: a number of codes.
+#: src/TwoFactorProfile.php:189
+#, php-format
+msgid "%d code left."
+msgid_plural "%d codes left."
+msgstr[0] "Queda %d código."
+msgstr[1] "Quedan %d códigos."
+
+#: src/TwoFactorProfile.php:191
+msgid "Make new codes"
+msgstr "Crear códigos nuevos"
+
+#: src/TwoFactorProfile.php:219
+msgid "an authenticator app"
+msgstr "una app de autenticación"
+
+#. translators: %d: a number of keys.
+#: src/TwoFactorProfile.php:224
+#, php-format
+msgid "%d security key"
+msgid_plural "%d security keys"
+msgstr[0] "%d llave de seguridad"
+msgstr[1] "%d llaves de seguridad"
+
+#: src/TwoFactorProfile.php:228
+msgid "Turn off two-step login"
+msgstr "Desactivar el inicio de sesión en dos pasos"
+
+#: src/TwoFactorProfile.php:231
+msgid "This account must set it up at its next visit to wp-admin."
+msgstr "Esta cuenta debe configurarlo en su próxima visita a wp-admin."
+
+#: src/TwoFactorProfile.php:231
+msgid "Not set up."
+msgstr "Sin configurar."
+
+#: src/TwoFactorProfile.php:347
+msgid "An authenticator app is already set up."
+msgstr "Ya hay una app de autenticación configurada."
+
+#: src/TwoFactorProfile.php:354
+msgid "That code is not right. Check the time on your phone, and type the code the app shows now."
+msgstr "Ese código no es correcto. Comprueba la hora de tu móvil y escribe el código que muestra la app ahora."
+
+#: src/TwoFactorProfile.php:370
+msgid "The authenticator app was removed from your account."
+msgstr "Se ha eliminado la app de autenticación de tu cuenta."
+
+#: src/TwoFactorProfile.php:384
+msgid "You have as many keys as an account can have. Remove one first."
+msgstr "Ya tienes todas las llaves que puede tener una cuenta. Elimina una primero."
+
+#: src/TwoFactorProfile.php:411
+msgid "That took too long. Please try again."
+msgstr "Ha tardado demasiado. Inténtalo de nuevo."
+
+#: src/TwoFactorProfile.php:424
+msgid "That key is already on your account, or you have as many as an account can have."
+msgstr "Esa llave ya está en tu cuenta, o ya tienes todas las que puede tener una cuenta."
+
+#: src/TwoFactorProfile.php:439
+msgid "That key is not on your account."
+msgstr "Esa llave no está en tu cuenta."
+
+#: src/TwoFactorProfile.php:442
+msgid "A security key was removed from your account."
+msgstr "Se ha eliminado una llave de seguridad de tu cuenta."
+
+#: src/TwoFactorProfile.php:454
+msgid "Set up an app or a key first."
+msgstr "Configura primero una app o una llave."
+
+#: src/TwoFactorProfile.php:474
+msgid "No such user."
+msgstr "No existe ese usuario."
+
+#: src/TwoFactorProfile.php:478
+msgid "A super admin turned off two-step login on your account."
+msgstr "Un superadministrador ha desactivado el inicio de sesión en dos pasos de tu cuenta."
+
+#: src/WebAuthn.php:223
+#: src/WebAuthn.php:226
+#: src/WebAuthn.php:318
+#: src/WebAuthn.php:342
+#: src/WebAuthn.php:348
+#: src/WebAuthn.php:351
+msgid "The security key sent something unreadable."
+msgstr "La llave de seguridad ha enviado algo ilegible."
+
+#: src/WebAuthn.php:258
+msgid "This security key was added for another address."
+msgstr "Esta llave de seguridad se añadió para otra dirección."
+
+#: src/WebAuthn.php:270
+msgid "The security key's signature is not right."
+msgstr "La firma de la llave de seguridad no es correcta."
+
+#: src/WebAuthn.php:274
+msgid "This security key's counter went back: it may have been copied."
+msgstr "El contador de esta llave de seguridad ha retrocedido: puede que la hayan copiado."
+
+#: src/WebAuthn.php:291
+msgid "The browser sent something unreadable."
+msgstr "El navegador ha enviado algo ilegible."
+
+#: src/WebAuthn.php:294
+msgid "The browser answered another question."
+msgstr "El navegador ha respondido a otra pregunta."
+
+#: src/WebAuthn.php:297
+msgid "That answer is for another request. Please try again."
+msgstr "Esa respuesta es para otra petición. Inténtalo de nuevo."
+
+#: src/WebAuthn.php:300
+msgid "That answer came from another address."
+msgstr "Esa respuesta vino de otra dirección."
+
+#: src/WebAuthn.php:303
+msgid "That answer came from inside another site."
+msgstr "Esa respuesta vino desde dentro de otro sitio."
+
+#: src/WebAuthn.php:321
+msgid "This security key answered for another address."
+msgstr "Esta llave de seguridad ha respondido para otra dirección."
+
+#: src/WebAuthn.php:325
+msgid "The security key was not touched."
+msgstr "No se ha tocado la llave de seguridad."
+
+#: src/WebAuthn.php:337
+msgid "The security key sent no key."
+msgstr "La llave de seguridad no ha enviado ninguna clave."
+
+#: src/WebAuthn.php:389
+msgid "This kind of security key is not supported."
+msgstr "Este tipo de llave de seguridad no es compatible."

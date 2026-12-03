@@ -1,0 +1,489 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Sites 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-sites.php
+msgid "Mody Sites"
+msgstr ""
+
+#. Description of the plugin
+#: mody-sites.php
+msgid "Making a network's sites: the New site wizard, provisioning (the site, its brand, its style, a first page), and the sites an account owns."
+msgstr "Crea els llocs d'una xarxa: l'assistent de Nou lloc, la posada en marxa (el lloc, la seva marca, el seu estil i una primera pàgina) i els llocs que té un compte."
+
+#. Author of the plugin
+#: mody-sites.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Pipeline.php:113
+msgid "Unknown member."
+msgstr "Membre desconegut."
+
+#: src/Pipeline.php:127
+msgid "The site could not be queued. Please try again."
+msgstr "No s'ha pogut posar el lloc a la cua. Torna-ho a provar."
+
+#. translators: %d: maximum number of characters.
+#: src/Pipeline.php:164
+#: src/Pipeline.php:195
+#: src/Pipeline.php:214
+#, php-format
+msgid "Use at most %d characters."
+msgstr "Fes servir com a màxim %d caràcters."
+
+#: src/Pipeline.php:192
+msgid "Say in one sentence what you do."
+msgstr "Explica en una frase a què et dediques."
+
+#: src/Pipeline.php:200
+msgid "Choose one of the three tones."
+msgstr "Tria un dels tres tons."
+
+#: src/Pipeline.php:206
+msgid "Choose one of the design presets."
+msgstr "Tria un dels dissenys predefinits."
+
+#: src/Pipeline.php:211
+#: src/WizardPage.php:329
+msgid "Describe the first page of your site."
+msgstr "Descriu la primera pàgina del teu lloc."
+
+#: src/Pipeline.php:219
+msgid "The logo must be an image you uploaded: PNG, JPEG, GIF or WebP."
+msgstr "El logotip ha de ser una imatge que hagis pujat: PNG, JPEG, GIF o WebP."
+
+#: src/Pipeline.php:271
+msgid "Unknown site creation."
+msgstr "Creació de lloc desconeguda."
+
+#: src/Pipeline.php:273
+msgid "This site is being created already."
+msgstr "Aquest lloc ja s'està creant."
+
+#: src/Pipeline.php:283
+msgid "The new site no longer exists."
+msgstr "El lloc nou ja no existeix."
+
+#: src/Pipeline.php:333
+msgid "This site's first page was generated already."
+msgstr "La primera pàgina d'aquest lloc ja s'ha generat."
+
+#. translators: %s: the brand name.
+#: src/Pipeline.php:382
+#, php-format
+msgid "Hello, I'm %s"
+msgstr "Hola, sóc %s"
+
+#: src/Pipeline.php:399
+msgid "Our new website is on its way. Come back soon!"
+msgstr "El nostre nou lloc web és en camí. Torna aviat!"
+
+#: src/Pipeline.php:610
+msgid "The uploaded logo could not be found."
+msgstr "No s'ha trobat el logotip pujat."
+
+#. translators: %s: the brand name.
+#: src/Pipeline.php:621
+#, php-format
+msgid "%s logo"
+msgstr "Logotip de %s"
+
+#: src/Pipeline.php:678
+msgid "The site's theme could not be activated."
+msgstr "No s'ha pogut activar el tema del lloc."
+
+#: src/Pipeline.php:725
+#: src/Pipeline.php:836
+#: src/WizardPreview.php:166
+msgid "Home"
+msgstr "Inici"
+
+#. translators: 1: the member's name, 2: the site title, 3: the site's address, 4: the Site Editor link.
+#: src/Pipeline.php:798
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Your new site %2$s is ready:\n"
+"%3$s\n"
+"\n"
+"Open it in the editor:\n"
+"%4$s\n"
+"\n"
+"Log in with your Mody Cloud account, as always.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"El teu nou lloc %2$s està a punt:\n"
+"%3$s\n"
+"\n"
+"Obre'l a l'editor:\n"
+"%4$s\n"
+"\n"
+"Entra amb el teu compte de Mody Cloud, com sempre.\n"
+"\n"
+"Mody Cloud"
+
+#. translators: %s: the site title.
+#: src/Pipeline.php:806
+#, php-format
+msgid "Your site %s is ready"
+msgstr "El teu lloc %s està a punt"
+
+#. translators: %d: the number of sites the plan includes.
+#: src/Quota.php:244
+#, php-format
+msgid "Your plan includes %d site, and it is in use."
+msgid_plural "Your plan includes %d sites, and all of them are in use."
+msgstr[0] "El teu pla inclou %d lloc i ja el fas servir."
+msgstr[1] "El teu pla inclou %d llocs i els fas servir tots."
+
+#: src/WizardController.php:130
+msgid "Your previous site is still being created. Please wait for it to finish."
+msgstr "El teu lloc anterior encara s'està creant. Espera que acabi."
+
+#: src/WizardController.php:202
+msgid "This site creation is not stopped."
+msgstr "Aquesta creació de lloc no està aturada."
+
+#: src/WizardController.php:230
+msgid "There is no page to generate again."
+msgstr "No hi ha cap pàgina per tornar a generar."
+
+#: src/WizardController.php:254
+msgid "Creating the site stopped before it finished. Try again to continue where it stopped."
+msgstr "La creació del lloc s'ha aturat abans d'acabar. Torna-ho a provar per continuar des d'on s'havia aturat."
+
+#. translators: %s: the size limit, such as "2 MB".
+#: src/WizardController.php:294
+#: src/WizardPage.php:102
+#, php-format
+msgid "The logo must be a PNG, JPEG, GIF or WebP image of at most %s."
+msgstr "El logotip ha de ser una imatge PNG, JPEG, GIF o WebP de %s com a màxim."
+
+#. translators: %s: pixels on a side.
+#: src/WizardController.php:309
+#, php-format
+msgid "The logo is too large: it can be up to %s pixels on a side."
+msgstr "El logotip és massa gran: pot fer fins a %s píxels per costat."
+
+#: src/WizardController.php:372
+msgid "This site creation is unknown."
+msgstr "Aquesta creació de lloc és desconeguda."
+
+#: src/WizardPage.php:39
+msgid "Formal"
+msgstr "Formal"
+
+#: src/WizardPage.php:39
+msgid "We provide professional sourdough services."
+msgstr "Oferim serveis professionals de massa mare."
+
+#: src/WizardPage.php:40
+msgid "Friendly"
+msgstr "Proper"
+
+#: src/WizardPage.php:40
+msgid "We bake for your team. Come hungry!"
+msgstr "Fornegem per al teu equip. Vine amb gana!"
+
+#: src/WizardPage.php:41
+msgid "Technical"
+msgstr "Tècnic"
+
+#: src/WizardPage.php:41
+msgid "Precise levain management. Documented processes."
+msgstr "Gestió precisa de la massa mare. Processos documentats."
+
+#: src/WizardPage.php:50
+#: src/WizardPage.php:58
+#: src/WizardPage.php:147
+#: src/WizardPage.php:160
+#: src/WizardPage.php:226
+msgid "New site"
+msgstr "Nou lloc"
+
+#: src/WizardPage.php:51
+msgid "Mody"
+msgstr "Mody"
+
+#: src/WizardPage.php:91
+msgid "Checking your plan"
+msgstr "Comprovant el teu pla"
+
+#: src/WizardPage.php:92
+msgid "Creating your site"
+msgstr "Creant el teu lloc"
+
+#: src/WizardPage.php:93
+msgid "Saving your brand"
+msgstr "Desant la teva marca"
+
+#: src/WizardPage.php:94
+msgid "Setting up the theme"
+msgstr "Preparant el tema"
+
+#: src/WizardPage.php:95
+msgid "Applying your colors"
+msgstr "Aplicant els teus colors"
+
+#: src/WizardPage.php:96
+msgid "Writing your first page (this can take a minute)"
+msgstr "Escrivint la teva primera pàgina (pot trigar un minut)"
+
+#: src/WizardPage.php:97
+msgid "Sending your welcome email"
+msgstr "Enviant el teu correu de benvinguda"
+
+#: src/WizardPage.php:100
+msgid "Please fill this in."
+msgstr "Omple aquest camp."
+
+#: src/WizardPage.php:103
+msgid "Creating your site…"
+msgstr "Creant el teu lloc…"
+
+#: src/WizardPage.php:104
+msgid "Your site is ready"
+msgstr "El teu lloc està a punt"
+
+#: src/WizardPage.php:105
+msgid "Your site could not be created"
+msgstr "No s'ha pogut crear el teu lloc"
+
+#: src/WizardPage.php:106
+msgid "Try again"
+msgstr "Torna-ho a provar"
+
+#: src/WizardPage.php:107
+msgid "Create a different site"
+msgstr "Crea un lloc diferent"
+
+#: src/WizardPage.php:108
+msgid "Visit your site"
+msgstr "Visita el teu lloc"
+
+#: src/WizardPage.php:109
+msgid "Open the Site Editor"
+msgstr "Obre l'Editor del lloc"
+
+#: src/WizardPage.php:110
+msgid "Go to its dashboard"
+msgstr "Ves al seu tauler"
+
+#: src/WizardPage.php:111
+msgid "Your first page could not be written this time, so the site shows a simple welcome page. You can try again now, or later ask the Mody Agent in your site's dashboard."
+msgstr "Aquesta vegada no s'ha pogut escriure la teva primera pàgina, així que el lloc mostra una pàgina de benvinguda senzilla. Pots tornar-ho a provar ara o demanar-ho més tard a Mody des del tauler del teu lloc."
+
+#: src/WizardPage.php:112
+msgid "Retry generation"
+msgstr "Reintenta la generació"
+
+#: src/WizardPage.php:113
+msgid "Writing your first page again…"
+msgstr "Tornant a escriure la teva primera pàgina…"
+
+#: src/WizardPage.php:114
+msgid "It did not work this time either. Your site keeps its welcome page."
+msgstr "Aquesta vegada tampoc no ha funcionat. El teu lloc conserva la pàgina de benvinguda."
+
+#: src/WizardPage.php:115
+msgid "The connection failed. Check your connection and try again."
+msgstr "Ha fallat la connexió. Comprova la connexió i torna-ho a provar."
+
+#: src/WizardPage.php:116
+msgid "Something went wrong. Please reload the page."
+msgstr "Alguna cosa ha anat malament. Torna a carregar la pàgina."
+
+#: src/WizardPage.php:130
+msgid "Finish your payment"
+msgstr "Acaba el teu pagament"
+
+#: src/WizardPage.php:130
+msgid "Your account is ready."
+msgstr "El teu compte està a punt."
+
+#: src/WizardPage.php:133
+msgid "Your account is ready. To start, confirm your card with a 0.01 EUR check. Then you can create your first site."
+msgstr "El teu compte està a punt. Per començar, confirma la teva targeta amb una comprovació de 0,01 EUR. Després podràs crear el teu primer lloc."
+
+#: src/WizardPage.php:134
+msgid "Card checks open soon."
+msgstr "La comprovació de targetes s'obrirà aviat."
+
+#: src/WizardPage.php:162
+msgid "New site sections"
+msgstr "Seccions de Nou lloc"
+
+#: src/WizardPage.php:174
+msgid "The network"
+msgstr "La xarxa"
+
+#: src/WizardPage.php:214
+msgid "Home page for my business"
+msgstr "Pàgina d'inici del meu negoci"
+
+#: src/WizardPage.php:215
+msgid "About me"
+msgstr "Sobre mi"
+
+#: src/WizardPage.php:216
+msgid "Product page"
+msgstr "Pàgina de producte"
+
+#. translators: %d: sites the account has (more than its plan includes: a trial account from before 2026-11-13).
+#: src/WizardPage.php:223
+#, php-format
+msgid "%d site used"
+msgid_plural "%d sites used"
+msgstr[0] "%d lloc usat"
+msgstr[1] "%d llocs usats"
+
+#. translators: 1: sites in use, 2: sites the plan includes.
+#: src/WizardPage.php:225
+#, php-format
+msgid "%1$d of %2$d site used"
+msgid_plural "%1$d of %2$d sites used"
+msgstr[0] "%1$d de %2$d lloc usat"
+msgstr[1] "%1$d de %2$d llocs usats"
+
+#: src/WizardPage.php:233
+msgid "The free plan includes one site."
+msgstr "El pla gratuït inclou un lloc."
+
+#. translators: %d: the most sites an account can have.
+#: src/WizardPage.php:235
+#, php-format
+msgid "An account can have %d site, so you cannot create another one."
+msgid_plural "An account can have %d sites, so you cannot create another one."
+msgstr[0] "Un compte pot tenir %d lloc, per això no pots crear-ne un altre."
+msgstr[1] "Un compte pot tenir %d llocs, per això no pots crear-ne un altre."
+
+#: src/WizardPage.php:240
+msgid "Plan & billing"
+msgstr "Pla i facturació"
+
+#: src/WizardPage.php:247
+#: src/WizardPage.php:253
+#: src/WizardPreview.php:74
+msgid "Your brand"
+msgstr "La teva marca"
+
+#: src/WizardPage.php:248
+#: src/WizardPage.php:284
+msgid "Your design"
+msgstr "El teu disseny"
+
+#: src/WizardPage.php:249
+#: src/WizardPage.php:327
+msgid "Your first page"
+msgstr "La teva primera pàgina"
+
+#: src/WizardPage.php:255
+msgid "Site name"
+msgstr "Nom del lloc"
+
+#: src/WizardPage.php:260
+msgid "Address"
+msgstr "Adreça"
+
+#: src/WizardPage.php:265
+msgid "What do you do?"
+msgstr "A què et dediques?"
+
+#: src/WizardPage.php:266
+msgid "We bake sourdough bread for offices in Zurich."
+msgstr "Fem pa de massa mare per a oficines de Zuric."
+
+#: src/WizardPage.php:270
+msgid "Tone of voice"
+msgstr "To de veu"
+
+#: src/WizardPage.php:280
+#: src/WizardPage.php:322
+msgid "Next"
+msgstr "Següent"
+
+#: src/WizardPage.php:286
+msgid "Colors"
+msgstr "Colors"
+
+#: src/WizardPage.php:297
+msgid "Your headline"
+msgstr "El teu titular"
+
+#: src/WizardPage.php:298
+#: src/WizardPreview.php:145
+msgid "Get in touch"
+msgstr "Posa't en contacte"
+
+#: src/WizardPage.php:305
+msgid "Logo (optional)"
+msgstr "Logotip (opcional)"
+
+#. translators: %s: the size limit, such as "2 MB".
+#: src/WizardPage.php:310
+#, php-format
+msgid "PNG, JPEG, GIF or WebP, at most %s."
+msgstr "PNG, JPEG, GIF o WebP, com a màxim %s."
+
+#: src/WizardPage.php:316
+msgid "Preview"
+msgstr "Previsualització"
+
+#: src/WizardPage.php:317
+msgid "Preview of your site"
+msgstr "Previsualització del teu lloc"
+
+#: src/WizardPage.php:319
+msgid "You can fine-tune the colors later, in the Site Editor or by asking the Mody Agent."
+msgstr "Podràs afinar els colors més endavant, a l'Editor del lloc o demanant-ho a Mody."
+
+#: src/WizardPage.php:321
+#: src/WizardPage.php:340
+msgid "Back"
+msgstr "Enrere"
+
+#: src/WizardPage.php:341
+msgid "Create my site"
+msgstr "Crea el meu lloc"
+
+#: src/WizardPreview.php:52
+msgid "You may not see this preview."
+msgstr "No pots veure aquesta previsualització."
+
+#: src/WizardPreview.php:75
+msgid "What you do, in one sentence."
+msgstr "El que fas, en una frase."
+
+#: src/WizardPreview.php:148
+msgid "What we do"
+msgstr "Què fem"
+
+#: src/WizardPreview.php:149
+msgid "Your first page goes here, written in your brand's voice."
+msgstr "La teva primera pàgina anirà aquí, escrita amb la veu de la teva marca."
+
+#: src/WizardPreview.php:166
+msgid "About"
+msgstr "Qui som"
+
+#: src/WizardPreview.php:166
+msgid "Contact"
+msgstr "Contacte"

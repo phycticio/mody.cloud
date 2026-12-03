@@ -275,6 +275,7 @@ final class Registration {
 		$root = dirname( __DIR__ );
 		wp_register_style( self::STYLE, self::asset_url( 'register.css' ), array(), self::asset_version( 'register.css' ) );
 		wp_register_script( self::EDITOR, self::asset_url( 'register-block.js' ), array( 'wp-blocks', 'wp-block-editor', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n' ), self::asset_version( 'register-block.js' ), true );
+		TextDomain::script( self::EDITOR );
 		wp_add_inline_script( self::EDITOR, 'window.modyRegisterBlock = ' . wp_json_encode( self::preview_settings() ) . ';', 'before' );
 		add_filter( 'block_type_metadata', array( self::class, 'block_metadata' ) );
 		register_block_type( $root . '/blocks/register', array( 'render_callback' => array( self::class, 'render' ) ) );

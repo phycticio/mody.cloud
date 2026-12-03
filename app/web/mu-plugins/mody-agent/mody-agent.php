@@ -52,6 +52,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_action( 'init', array( AgentEvents::class, 'install' ), 1 );
 add_filter( 'http_response', array( TurnMetrics::class, 'observe' ), 10, 3 ); // Each agent turn's tokens and cache (2026-11-11).
 

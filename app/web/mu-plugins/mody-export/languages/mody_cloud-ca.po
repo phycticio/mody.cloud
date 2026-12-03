@@ -1,0 +1,423 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Export 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-export.php
+msgid "Mody Export"
+msgstr ""
+
+#. Description of the plugin
+#: mody-export.php
+msgid "Take your site with you: any administrator of a member site downloads the whole site, code, media and database, at any time."
+msgstr "Emporta't el teu lloc: qualsevol administrador del lloc d'un membre descarrega el lloc sencer, amb el codi, els mèdia i la base de dades, en qualsevol moment."
+
+#. Author of the plugin
+#: mody-export.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: 1: the administrator's name, 2: the site title, 3: the site's address, 4: the Users screen's link.
+#: src/Notices.php:90
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"You asked to download the whole of %2$s (%3$s). Mody Cloud is preparing the three files now, and you will get another email when they are ready. You do not need to stay on the page.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If this was not you, see who has administrator access:\n"
+"%4$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Has demanat descarregar %2$s al complet (%3$s). Mody Cloud està preparant ara els tres fitxers, i rebràs un altre correu quan estiguin a punt. No cal que et quedis a la pàgina.\n"
+"\n"
+"Mentrestant, no canvia res al teu lloc.\n"
+"\n"
+"Si no has estat tu, mira qui té accés d'administrador:\n"
+"%4$s\n"
+"\n"
+"Mody Cloud"
+
+#. translators: 1: the administrator's name, 2: the name of the person at Mody Cloud, 3: the site title, 4: the site's address, 5: the Users screen's link.
+#: src/Notices.php:99
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Mody Cloud (%2$s) asked to download the whole of %3$s (%4$s). Mody Cloud is preparing the three files now, and the first administrator of the site will get another email when they are ready.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If you did not expect this, see who has administrator access:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Mody Cloud (%2$s) ha demanat descarregar %3$s al complet (%4$s). Mody Cloud està preparant ara els tres fitxers, i el primer administrador del lloc rebrà un altre correu quan estiguin a punt.\n"
+"\n"
+"Mentrestant, no canvia res al teu lloc.\n"
+"\n"
+"Si no t'ho esperaves, mira qui té accés d'administrador:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+
+#. translators: 1: the administrator's name, 2: who asked, 3: the site title, 4: the site's address, 5: the Users screen's link.
+#: src/Notices.php:109
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"%2$s, another administrator of %3$s (%4$s), asked to download the whole site. Mody Cloud is preparing the three files now.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If you did not expect this, see who has administrator access:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"%2$s, un altre administrador de %3$s (%4$s), ha demanat descarregar el lloc al complet. Mody Cloud està preparant ara els tres fitxers.\n"
+"\n"
+"Mentrestant, no canvia res al teu lloc.\n"
+"\n"
+"Si no t'ho esperaves, mira qui té accés d'administrador:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+
+#: src/Notices.php:111
+msgid "Someone"
+msgstr "Algú"
+
+#. translators: %s: the site title.
+#: src/Notices.php:119
+#, php-format
+msgid "Your site %s is being prepared for download"
+msgstr "El teu lloc %s s'està preparant per descarregar-lo"
+
+#. translators: %s: the site title.
+#: src/Notices.php:168
+#, php-format
+msgid "Your download of %s is ready"
+msgstr "La teva descàrrega de %s està a punt"
+
+#. translators: 1: the person's name, 2: the site title, 3: the dashboard's Download your site link, 4: days the files are kept.
+#: src/Notices.php:171
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"The download of your site %2$s is ready: three files, the code, the media and the database.\n"
+"\n"
+"Open it here (you will be asked to log in):\n"
+"%3$s\n"
+"\n"
+"The files stay available for %4$d day, then they are deleted. You can prepare a fresh copy whenever you want.\n"
+"\n"
+"Mody Cloud"
+msgid_plural ""
+"Hello %1$s,\n"
+"\n"
+"The download of your site %2$s is ready: three files, the code, the media and the database.\n"
+"\n"
+"Open it here (you will be asked to log in):\n"
+"%3$s\n"
+"\n"
+"The files stay available for %4$d days, then they are deleted. You can prepare a fresh copy whenever you want.\n"
+"\n"
+"Mody Cloud"
+msgstr[0] ""
+"Hola, %1$s:\n"
+"\n"
+"La descàrrega del teu lloc %2$s està a punt: tres fitxers, el codi, els mèdia i la base de dades.\n"
+"\n"
+"Obre-la aquí (et demanarem que entris):\n"
+"%3$s\n"
+"\n"
+"Els fitxers estaran disponibles durant %4$d dia, i després s'eliminen. Pots preparar una còpia nova quan vulguis.\n"
+"\n"
+"Mody Cloud"
+msgstr[1] ""
+"Hola, %1$s:\n"
+"\n"
+"La descàrrega del teu lloc %2$s està a punt: tres fitxers, el codi, els mèdia i la base de dades.\n"
+"\n"
+"Obre-la aquí (et demanarem que entris):\n"
+"%3$s\n"
+"\n"
+"Els fitxers estaran disponibles durant %4$d dies, i després s'eliminen. Pots preparar una còpia nova quan vulguis.\n"
+"\n"
+"Mody Cloud"
+
+#: src/Panel.php:84
+msgid "Download your site"
+msgstr "Descarrega el teu lloc"
+
+#: src/Panel.php:131
+#: src/Panel.php:153
+msgid "Database"
+msgstr "Base de dades"
+
+#: src/Panel.php:132
+#: src/Panel.php:149
+msgid "Media"
+msgstr "Mèdia"
+
+#: src/Panel.php:133
+#: src/Panel.php:145
+msgid "Code"
+msgstr "Codi"
+
+#: src/Panel.php:146
+msgid "Your theme and plugins, and README-restore.txt with the steps to restore your site."
+msgstr "El teu tema i les teves extensions, i README-restore.txt amb els passos per restaurar el teu lloc."
+
+#: src/Panel.php:150
+msgid "Every image, video, document and font you uploaded."
+msgstr "Totes les imatges, vídeos, documents i tipus de lletra que has pujat."
+
+#: src/Panel.php:154
+msgid "Your pages, posts, menus, settings and users, without anyone's password."
+msgstr "Les teves pàgines, entrades, menús, opcions i usuaris, sense la contrasenya de ningú."
+
+#: src/Panel.php:169
+msgid "Putting your site back together"
+msgstr "Tornar a muntar el teu lloc"
+
+#: src/Panel.php:170
+msgid "A one-click restore is coming. For now, the code file holds README-restore.txt, which lists the steps to restore your site by hand."
+msgstr "Aviat hi haurà una restauració amb un sol clic. De moment, el fitxer de codi inclou README-restore.txt, que enumera els passos per restaurar el teu lloc a mà."
+
+#: src/Panel.php:172
+msgid "Install a fresh WordPress (7.1 or newer, PHP 8.1 or newer) on your new host."
+msgstr "Instal·la un WordPress nou (7.1 o posterior, PHP 8.1 o posterior) al teu nou allotjament."
+
+#: src/Panel.php:173
+msgid "Open the code file: it holds your theme, your plugins and README-restore.txt."
+msgstr "Obre el fitxer de codi: conté el teu tema, les teves extensions i README-restore.txt."
+
+#: src/Panel.php:174
+msgid "Follow README-restore.txt to put the code, the media and the database in place."
+msgstr "Segueix README-restore.txt per posar el codi, els mèdia i la base de dades al seu lloc."
+
+#: src/Panel.php:186
+msgid "Your pages and posts, drafts included"
+msgstr "Les teves pàgines i entrades, esborranys inclosos"
+
+#: src/Panel.php:187
+msgid "Your media: images, videos and other files"
+msgstr "Els teus mèdia: imatges, vídeos i altres fitxers"
+
+#: src/Panel.php:188
+msgid "Your menus, templates and styles (colors, fonts and layout)"
+msgstr "Els teus menús, plantilles i estils (colors, tipus de lletra i disseny)"
+
+#: src/Panel.php:189
+msgid "The fonts you installed"
+msgstr "Els tipus de lletra que has instal·lat"
+
+#: src/Panel.php:190
+msgid "Your languages and their translations"
+msgstr "Els teus idiomes i les seves traduccions"
+
+#: src/Panel.php:191
+msgid "Your users, without their passwords: they choose a new one with \"Lost password\""
+msgstr "Els teus usuaris, sense les seves contrasenyes: en trien una de nova amb \"Heu perdut la contrasenya?\""
+
+#: src/Panel.php:192
+msgid "Your SEO titles and descriptions, and your login page"
+msgstr "Els teus títols i descripcions SEO, i la teva pàgina d'accés"
+
+#: src/Panel.php:193
+msgid "Your theme, and the plugins your site runs on (Spectra and Mody's site tools), as ordinary plugins you can update or switch off"
+msgstr "El teu tema i les extensions amb què funciona el teu lloc (Spectra i les eines de lloc de Mody), com a extensions normals que pots actualitzar o desactivar"
+
+#: src/Panel.php:204
+msgid "Mody, the AI agent, and your conversations with it"
+msgstr "Mody, l'agent d'IA, i les teves converses amb ell"
+
+#: src/Panel.php:205
+msgid "Your plan and billing"
+msgstr "El teu pla i la facturació"
+
+#: src/Panel.php:206
+msgid "The antibot check on sign-in forms (Antispam Bee still checks comments)"
+msgstr "La comprovació antirobots dels formularis d'accés (Antispam Bee continua comprovant els comentaris)"
+
+#: src/Panel.php:207
+msgid "The visitor counter"
+msgstr "El comptador de visitants"
+
+#: src/Panel.php:208
+msgid "The email sender: your new host sends your site's email"
+msgstr "El remitent del correu: el teu nou allotjament envia el correu del teu lloc"
+
+#: src/Panel.php:209
+msgid "Passwords, API keys and anything else secret"
+msgstr "Contrasenyes, claus d'API i qualsevol altra cosa secreta"
+
+#: src/Panel.php:332
+msgid "Something interrupted the first try, so Mody Cloud is starting again. Nothing is needed from you."
+msgstr "Alguna cosa ha interromput el primer intent, així que Mody Cloud torna a començar. No cal que facis res."
+
+#: src/Panel.php:333
+msgid "Waiting for its turn. Mody Cloud prepares a few downloads at a time, and yours starts as soon as there is room."
+msgstr "Esperant el seu torn. Mody Cloud prepara unes quantes descàrregues alhora, i la teva comença tan aviat com hi hagi lloc."
+
+#: src/Panel.php:336
+msgid "Packing your pages, posts, menus and settings…"
+msgstr "Empaquetant les teves pàgines, entrades, menús i opcions…"
+
+#: src/Panel.php:337
+msgid "Packing your images, videos and other files…"
+msgstr "Empaquetant les teves imatges, vídeos i altres fitxers…"
+
+#: src/Panel.php:338
+msgid "Packing your theme and plugins…"
+msgstr "Empaquetant el teu tema i les teves extensions…"
+
+#: src/Panel.php:339
+msgid "Preparing your download…"
+msgstr "Preparant la teva descàrrega…"
+
+#: src/Panel.php:341
+msgid "Your download is ready."
+msgstr "La teva descàrrega està a punt."
+
+#: src/Panel.php:343
+msgid "Your download could not be prepared this time. Your site is untouched. Please try again."
+msgstr "Aquesta vegada no s'ha pogut preparar la teva descàrrega. El teu lloc no s'ha tocat. Torna-ho a provar."
+
+#. translators: 1: a date, 2: a time, such as "15 November 2026 at 14:30".
+#: src/Panel.php:360
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s a les %2$s"
+
+#: src/Panel.php:391
+msgid "Your whole site in three files: the code (your theme and plugins), the media (everything you uploaded) and the database (your pages, posts, menus, settings and users)."
+msgstr "Tot el teu lloc en tres fitxers: el codi (el teu tema i les teves extensions), els mèdia (tot el que has pujat) i la base de dades (les teves pàgines, entrades, menús, opcions i usuaris)."
+
+#: src/Panel.php:394
+msgid "Mody, the AI agent, stays here: it does not come with the files. Everything else is yours to take anywhere."
+msgstr "Mody, l'agent d'IA, es queda aquí: no ve amb els fitxers. Tota la resta és teva i te la pots emportar allà on vulguis."
+
+#: src/Panel.php:418
+msgid "What comes with it"
+msgstr "El que s'hi inclou"
+
+#: src/Panel.php:426
+msgid "What stays with Mody Cloud"
+msgstr "El que es queda a Mody Cloud"
+
+#: src/Panel.php:462
+msgid "Started. We will email you when your download is ready: you do not need to stay on this page."
+msgstr "Iniciada. T'enviarem un correu quan la teva descàrrega estigui a punt: no cal que et quedis en aquesta pàgina."
+
+#: src/Panel.php:464
+msgid "A download of this site is already being prepared."
+msgstr "Ja s'està preparant una descàrrega d'aquest lloc."
+
+#. translators: 1: a time of day, 2: how long from now, such as "9 minutes".
+#: src/Panel.php:471
+#, php-format
+msgid "A copy of this site was prepared a few minutes ago, and the files above are the latest. To keep downloads quick for everyone, you can prepare a fresh copy from %1$s (in %2$s)."
+msgstr "Fa uns minuts es va preparar una còpia d'aquest lloc, i els fitxers d'amunt són els més recents. Perquè les descàrregues siguin ràpides per a tothom, pots preparar una còpia nova a partir de les %1$s (d'aquí a %2$s)."
+
+#: src/Panel.php:475
+msgid "You can prepare a fresh copy now."
+msgstr "Ja pots preparar una còpia nova."
+
+#: src/Panel.php:478
+msgid "The download could not be started. Please try again."
+msgstr "No s'ha pogut iniciar la descàrrega. Torna-ho a provar."
+
+#: src/Panel.php:481
+msgid "That download link has expired. The buttons below are new, and they work."
+msgstr "Aquest enllaç de descàrrega ha caducat. Els botons d'aquí sota són nous i funcionen."
+
+#: src/Panel.php:483
+msgid "That download link has expired. A new download is being prepared: it will be here when it is ready."
+msgstr "Aquest enllaç de descàrrega ha caducat. S'està preparant una descàrrega nova: apareixerà aquí quan estigui a punt."
+
+#: src/Panel.php:485
+msgid "That download link has expired, and its files are no longer kept. You can prepare a fresh copy below."
+msgstr "Aquest enllaç de descàrrega ha caducat i els seus fitxers ja no es conserven. Pots preparar una còpia nova aquí sota."
+
+#: src/Panel.php:511
+msgid "Prepare my download"
+msgstr "Prepara la meva descàrrega"
+
+#: src/Panel.php:513
+msgid "You can ask at any time, whatever your plan. Preparing takes a few minutes, longer for a big site: we email you when it is ready, and nothing changes on your site meanwhile."
+msgstr "Pots demanar-la en qualsevol moment, sigui quin sigui el teu pla. Preparar-la triga uns minuts, més si el lloc és gran: t'avisem per correu quan estigui a punt, i mentrestant no canvia res al teu lloc."
+
+#: src/Panel.php:534
+msgid "Progress of this step"
+msgstr "Progrés d'aquest pas"
+
+#: src/Panel.php:539
+msgid "You can leave this page: we will email you when it is ready."
+msgstr "Pots sortir d'aquesta pàgina: t'enviarem un correu quan estigui a punt."
+
+#: src/Panel.php:559
+msgid "Download"
+msgstr "Descarrega"
+
+#. translators: %s: a date and time.
+#: src/Panel.php:568
+#, php-format
+msgid "These files are kept until %s, then deleted. A download that stops can be resumed."
+msgstr "Aquests fitxers es conserven fins al %s i després s'eliminen. Una descàrrega interrompuda es pot reprendre."
+
+#: src/Panel.php:573
+msgid "Prepare a fresh copy"
+msgstr "Prepara una còpia nova"
+
+#. translators: %d: how many more settings.
+#: src/Panel.php:592
+#, php-format
+msgid "and %d more"
+msgstr "i %d més"
+
+#: src/Panel.php:595
+#, php-format
+msgid "A setting that looks like a password or a key was left out of your database file, so nothing secret travels in it: %s. Please enter it again on your new host."
+msgid_plural "Some settings that look like passwords or keys were left out of your database file, so nothing secret travels in it: %s. Please enter them again on your new host."
+msgstr[0] "S'ha deixat fora del fitxer de base de dades una opció que sembla una contrasenya o una clau, perquè no hi viatgi res de secret: %s. Torna a introduir-la al teu nou allotjament."
+msgstr[1] "S'han deixat fora del fitxer de base de dades algunes opcions que semblen contrasenyes o claus, perquè no hi viatgi res de secret: %s. Torna a introduir-les al teu nou allotjament."
+
+#: src/Panel.php:615
+msgid "Try again"
+msgstr "Torna-ho a provar"
+
+#: src/Panel.php:751
+#: src/Panel.php:769
+msgid "You are not allowed to download this site."
+msgstr "No tens permís per descarregar aquest lloc."
+
+#: src/Panel.php:766
+msgid "This page has expired. Reload it."
+msgstr "Aquesta pàgina ha caducat. Torna-la a carregar."

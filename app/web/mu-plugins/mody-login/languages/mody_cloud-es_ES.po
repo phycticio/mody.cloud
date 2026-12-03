@@ -1,0 +1,140 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Login 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-login.php
+msgid "Mody Login"
+msgstr ""
+
+#. Description of the plugin
+#: mody-login.php
+msgid "The login page in the site's brand: its logo, palette and fonts, in a color scheme chosen in Settings → Login."
+msgstr "La página de acceso con la marca del sitio: su logotipo, su paleta y sus fuentes, en un esquema de color elegido en Ajustes → Acceso."
+
+#. Author of the plugin
+#: mody-login.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Schemes.php:159
+msgid "Soft"
+msgstr "Suave"
+
+#: src/Schemes.php:160
+msgid "A page tinted with the primary color, the form in the background color."
+msgstr "Una página teñida con el color primario, el formulario en el color de fondo."
+
+#: src/Schemes.php:164
+msgid "Bold"
+msgstr "Intenso"
+
+#: src/Schemes.php:165
+msgid "The page in the primary color, the button in the accent color."
+msgstr "La página en el color primario, el botón en el color de acento."
+
+#: src/Schemes.php:169
+msgid "Dark"
+msgstr "Oscuro"
+
+#: src/Schemes.php:169
+msgid "Inverted"
+msgstr "Invertido"
+
+#: src/Schemes.php:170
+msgid "The page in the text color, with the background color as text."
+msgstr "La página en el color del texto, con el color de fondo como texto."
+
+#: src/Schemes.php:174
+msgid "Accent"
+msgstr "Acento"
+
+#: src/Schemes.php:175
+msgid "The site's background, with the button in the accent color."
+msgstr "El fondo del sitio, con el botón en el color de acento."
+
+#: src/Schemes.php:179
+msgid "Secondary"
+msgstr "Secundario"
+
+#: src/Schemes.php:180
+msgid "The page in the secondary color, the button in the primary color."
+msgstr "La página en el color secundario, el botón en el color primario."
+
+#: src/Schemes.php:184
+msgid "Light"
+msgstr "Claro"
+
+#: src/Schemes.php:185
+msgid "The site's background, with the button in the primary color. Always readable."
+msgstr "El fondo del sitio, con el botón en el color primario. Siempre legible."
+
+#: src/SettingsPage.php:41
+#: src/SettingsPage.php:74
+#: src/SettingsPage.php:166
+msgid "Login color scheme"
+msgstr "Esquema de color del acceso"
+
+#: src/SettingsPage.php:54
+#: src/SettingsPage.php:55
+#: src/SettingsPage.php:103
+msgid "Login"
+msgstr "Acceso"
+
+#: src/SettingsPage.php:105
+msgid "Login settings"
+msgstr "Ajustes de acceso"
+
+#: src/SettingsPage.php:145
+msgid "How this site's login page looks. Every scheme uses the site's own logo, colors and fonts, so it follows them when they change. Schemes that would be hard to read with these colors are not offered."
+msgstr "Cómo se ve la página de acceso de este sitio. Cada esquema usa el logotipo, los colores y las fuentes del propio sitio, así que los sigue cuando cambian. No se ofrecen los esquemas que serían difíciles de leer con estos colores."
+
+#: src/SettingsPage.php:150
+msgid "This site's palette has no background, text or primary color, so the login page keeps WordPress's own colors. Set them in Editor → Styles → Colors."
+msgstr "La paleta de este sitio no tiene color de fondo, de texto ni primario, así que la página de acceso conserva los colores propios de WordPress. Defínelos en Editor → Estilos → Colores."
+
+#: src/SettingsPage.php:159
+msgid "The scheme chosen before is no longer readable with the site's colors, so the login page shows Light until another one is chosen."
+msgstr "El esquema elegido antes ya no se lee bien con los colores del sitio, así que la página de acceso muestra Claro hasta que elijas otro."
+
+#. translators: %s: the scheme's name.
+#: src/SettingsPage.php:181
+#, php-format
+msgid "Preview %s on the login page"
+msgstr "Vista previa de %s en la página de acceso"
+
+#: src/SettingsPage.php:183
+msgid "(opens in a new tab)"
+msgstr "(se abre en una nueva pestaña)"
+
+#: src/SettingsPage.php:188
+msgid "Save the login color scheme"
+msgstr "Guarda el esquema de color del acceso"
+
+#: src/SettingsPage.php:204
+msgid "The site"
+msgstr "El sitio"
+
+#: src/SettingsPage.php:213
+msgid "The site's colors"
+msgstr "Los colores del sitio"
+
+#: src/SettingsPage.php:221
+msgid "Change the logo"
+msgstr "Cambia el logotipo"
+
+#: src/SettingsPage.php:222
+msgid "Change the colors and fonts"
+msgstr "Cambia los colores y las fuentes"

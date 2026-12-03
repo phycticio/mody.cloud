@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Spectra 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-spectra.php
+msgid "Mody Spectra"
+msgstr ""
+
+#. Description of the plugin
+#: mody-spectra.php
+msgid "Spectra's blocks without anything that connects outside Europe: no Google Maps, Google Fonts, AI design library or telemetry."
+msgstr "Los bloques de Spectra sin nada que se conecte fuera de Europa: sin Google Maps, Google Fonts, biblioteca de diseño con IA ni telemetría."
+
+#. Author of the plugin
+#: mody-spectra.php
+msgid "Mody Cloud"
+msgstr ""

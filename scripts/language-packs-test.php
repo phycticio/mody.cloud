@@ -12,8 +12,9 @@
  * 2. Core: wp-admin's and the front end's words switch with the locale, the
  *    network admin's too, and the editor's JavaScript has its translations.
  * 3. Plugins: the `ai` plugin in Spanish and Antispam Bee in both.
- * 4. Nothing else: only translation files (no .po or .mo copies), and every
- *    PHP file is a plain array.
+ * 4. Nothing else: only translation files (no .po, and no .mo but
+ *    admin-<locale>.mo, which a multisite needs), and every PHP file is a
+ *    plain array.
  */
 
 $failures = 0;
@@ -41,6 +42,8 @@ $check( 'Catalan: wp-admin (Dashboard)', 'Tauler' === $words( 'ca', static fn() 
 $check( 'Spanish: the front end (Read more)', 'Read more' !== $words( 'es_ES', static fn() => __( 'Read more' ) ) );
 $check( 'Spanish: the network admin file is there', file_exists( "$dir/admin-network-es_ES.l10n.php" ) );
 $check( 'Catalan: the network admin file is there', file_exists( "$dir/admin-network-ca.l10n.php" ) );
+// On a multisite, core loads wp-admin's words only when admin-<locale>.mo exists (load_default_textdomain()).
+$check( 'Spanish and Catalan: admin-<locale>.mo, which a multisite checks for', file_exists( "$dir/admin-es_ES.mo" ) && file_exists( "$dir/admin-ca.mo" ) );
 $check( 'Spanish: the editor\'s JavaScript translations', count( glob( "$dir/es_ES-*.json" ) ) > 20 );
 $check( 'Catalan: the editor\'s JavaScript translations', count( glob( "$dir/ca-*.json" ) ) > 20 );
 
@@ -55,7 +58,7 @@ $other = array();
 $code  = array();
 foreach ( $files as $file ) {
 	$name = $file->getFilename();
-	if ( str_ends_with( $name, '.json' ) ) {
+	if ( str_ends_with( $name, '.json' ) || preg_match( '/^admin-[a-zA-Z_]+\.mo$/', $name ) ) {
 		continue;
 	}
 	if ( ! str_ends_with( $name, '.l10n.php' ) ) {

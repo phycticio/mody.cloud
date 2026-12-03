@@ -42,6 +42,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 Updates::remove_triggers();
 add_filter( 'map_meta_cap', array( Updates::class, 'map_meta_cap' ), 100, 2 ); // After the usual filters.
 add_action( 'init', array( Updates::class, 'unschedule' ) );

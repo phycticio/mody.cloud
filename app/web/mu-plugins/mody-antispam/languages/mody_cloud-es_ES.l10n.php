@@ -1,0 +1,2 @@
+<?php
+return ['domain'=>'mody_cloud','plural-forms'=>'nplurals=2; plural=n != 1;','language'=>'es_ES','project-id-version'=>'Mody Antispam 1.0.0','pot-creation-date'=>'','po-revision-date'=>'YEAR-MO-DA HO:MI+ZONE','x-generator'=>'WP-CLI 2.12.0','messages'=>['Antispam Bee without its checks that call outside services: Gravatar, the country check and the language check stay off.'=>'Antispam Bee sin sus comprobaciones que llaman a servicios externos: Gravatar, la comprobación del país y la del idioma se quedan desactivadas.']];

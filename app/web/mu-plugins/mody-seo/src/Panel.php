@@ -67,7 +67,7 @@ final class Panel {
 			) . ';',
 			'before'
 		);
-		wp_set_script_translations( self::HANDLE, 'mody_cloud' );
+		TextDomain::script( self::HANDLE );
 	}
 
 	/**

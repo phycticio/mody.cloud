@@ -43,6 +43,9 @@ use Mody\Security\Totp;
 use Mody\Security\TwoFactor;
 use Mody\Security\WebAuthn;
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;
@@ -92,6 +95,7 @@ $new_user = static function ( string $name ) use ( &$users, $suffix ): array {
 	$password = wp_generate_password( 24, false );
 	$id       = (int) wpmu_create_user( $name . $suffix, $password, $name . $suffix . '@mody.local' );
 	$users[]  = $id;
+	update_user_meta( $id, 'locale', 'en_US' ); // wp-admin in English: the checks read English.
 	return array( get_userdata( $id ), $password );
 };
 
@@ -109,6 +113,8 @@ add_action(
 	3
 );
 $http = static function ( string $method, string $to, array $body = array(), array $cookies = array(), array $headers = array() ): array {
+	// English on the login screen (its own language chooser's cookie) and in wp-admin (the user's language): the checks read English.
+	$cookies += array( 'wp_lang' => 'en_US' );
 	$response = wp_remote_request(
 		$to,
 		array(

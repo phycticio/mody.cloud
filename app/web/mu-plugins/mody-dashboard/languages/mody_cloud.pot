@@ -1,0 +1,1100 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Dashboard 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#: src/analytics-board.js:124
+#: src/analytics-chat.js:200
+msgid "Undo"
+msgstr ""
+
+#: src/analytics-board.js:132
+msgid "Dismiss"
+msgstr ""
+
+#. translators: 1: a signed percentage, such as +12, 2: the period compared with, such as March 2026.
+#: src/analytics-board.js:253
+#, js-format
+msgid "%1$s%% on %2$s"
+msgstr ""
+
+#. translators: %s: a signed percentage, such as +12.
+#: src/analytics-board.js:256
+#: src/DashboardPage.php:1368
+#, js-format,php-format
+msgid "%s%% on the period before"
+msgstr ""
+
+#: src/analytics-board.js:303
+#: src/DashboardPage.php:1450
+msgid "Nothing yet"
+msgstr ""
+
+#: src/analytics-board.js:343
+#: src/DashboardPage.php:533
+msgid "Nothing yet: journeys show when visits see more than one page."
+msgstr ""
+
+#: src/analytics-board.js:373
+#: src/DashboardPage.php:541
+msgid "then"
+msgstr ""
+
+#: src/analytics-board.js:381
+#: src/DashboardPage.php:547
+msgid "more"
+msgstr ""
+
+#. translators: 1: a weekday, 2: an hour such as 14:00, 3: a number, 4: what it counts.
+#: src/analytics-board.js:459
+#, js-format
+msgid "%1$s %2$s: %3$s %4$s"
+msgstr ""
+
+#: src/analytics-board.js:471
+msgid "Fewer"
+msgstr ""
+
+#: src/analytics-board.js:477
+msgid "More"
+msgstr ""
+
+#. translators: 1: visits, 2: a percentage of the first step.
+#: src/analytics-board.js:610
+#, js-format
+msgid "%1$s visits · %2$s%%"
+msgstr ""
+
+#. translators: 1: visits lost between two steps, 2: their percentage.
+#: src/analytics-board.js:633
+#, js-format
+msgid "−%1$s left here (%2$s%%)"
+msgstr ""
+
+#: src/analytics-board.js:680
+msgid "Download CSV"
+msgstr ""
+
+#. translators: %s: the chart's title.
+#: src/analytics-board.js:748
+#, js-format
+msgid "%s. The numbers are in the table below."
+msgstr ""
+
+#: src/analytics-board.js:764
+msgid "Other"
+msgstr ""
+
+#. translators: 1: what is counted, such as Visits, 2: the period compared with.
+#: src/analytics-board.js:805
+#, js-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: src/analytics-board.js:1026
+#: src/DashboardPage.php:1422
+msgid "Show as a table"
+msgstr ""
+
+#: src/analytics-board.js:1053
+msgid "Drag to move"
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1076
+#, js-format
+msgid "Move “%s” earlier"
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1078
+#, js-format
+msgid "Move “%s” later"
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1080
+#, js-format
+msgid "Remove “%s”"
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1083
+#, js-format
+msgid "Ask Mody about “%s”"
+msgstr ""
+
+#: src/analytics-board.js:1100
+msgid "This chart could not be counted."
+msgstr ""
+
+#: src/analytics-board.js:1137
+msgid "The default board."
+msgstr ""
+
+#: src/analytics-board.js:1138
+msgid "This site’s board."
+msgstr ""
+
+#: src/analytics-board.js:1146
+msgid "Undo the last change"
+msgstr ""
+
+#: src/analytics-board.js:1156
+msgid "Back to the default board"
+msgstr ""
+
+#: src/analytics-board.js:1172
+msgid "No charts. Go back to the default board to start again."
+msgstr ""
+
+#: src/analytics-board.js:1262
+msgid "Mody is changing the board. Wait for the reply."
+msgstr ""
+
+#: src/analytics-board.js:1307
+#: src/analytics-chat.js:226
+msgid "That did not work. Try again."
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1364
+#, js-format
+msgid "About “%s”:"
+msgstr ""
+
+#: src/analytics-chat.js:77
+#: src/analytics-chat.js:84
+#: src/analytics-chat.js:145
+msgid "Ask Mody about your visitors"
+msgstr ""
+
+#: src/analytics-chat.js:89
+msgid "New conversation"
+msgstr ""
+
+#: src/analytics-chat.js:94
+msgid "Close"
+msgstr ""
+
+#: src/analytics-chat.js:101
+msgid "Make visits per day a line chart"
+msgstr ""
+
+#: src/analytics-chat.js:102
+msgid "Add a donut of devices for the last 7 days"
+msgstr ""
+
+#: src/analytics-chat.js:103
+msgid "Which pages do visits from search engines open first?"
+msgstr ""
+
+#: src/analytics-chat.js:107
+msgid "Show the busiest hours"
+msgstr ""
+
+#: src/analytics-chat.js:119
+msgid "Your message"
+msgstr ""
+
+#: src/analytics-chat.js:126
+msgid "Ask about your visitors, or describe a chart…"
+msgstr ""
+
+#: src/analytics-chat.js:134
+msgid "Send"
+msgstr ""
+
+#: src/analytics-chat.js:175
+msgid "You"
+msgstr ""
+
+#: src/analytics-chat.js:217
+msgid "Undone"
+msgstr ""
+
+#: src/analytics-chat.js:281
+msgid "Counting…"
+msgstr ""
+
+#: src/analytics-chat.js:311
+#: src/Analyst.php:414
+msgid "Mody is not available right now. Please try again in a moment."
+msgstr ""
+
+#: src/analytics-chat.js:399
+msgid "Undo is off: the board changed since"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: mody-dashboard.php
+msgid "Mody Dashboard"
+msgstr ""
+
+#. Description of the plugin
+#: mody-dashboard.php
+msgid "Every site's Dashboard: the site at a glance, its visitors on a board of charts, Mody's work, and the account's sites and plan; other Mody plugins add their own sections."
+msgstr ""
+
+#. Author of the plugin
+#: mody-dashboard.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Analyst.php:189
+msgid "Count visitors"
+msgstr ""
+
+#: src/Analyst.php:222
+msgid "Change the analytics board"
+msgstr ""
+
+#: src/Analyst.php:367
+msgid "Ask me about your visitors, or tell me which chart you would like."
+msgstr ""
+
+#: src/Analyst.php:381
+msgid "I changed the board."
+msgstr ""
+
+#: src/Analyst.php:382
+msgid "I could not finish this. Please try again, or say it differently."
+msgstr ""
+
+#: src/Analyst.php:402
+msgid "This took too long and was stopped. Please try again."
+msgstr ""
+
+#: src/Analyst.php:514
+msgid "Mody stopped before finishing, but the board may already have changed."
+msgstr ""
+
+#: src/Analyst.php:814
+msgid "Mody is still answering your previous message. Please wait for it to finish."
+msgstr ""
+
+#: src/Board.php:123
+#: src/DashboardPage.php:485
+#: src/DashboardPage.php:497
+#: src/DashboardPage.php:498
+#: src/DashboardPage.php:501
+#: src/DashboardPage.php:507
+#: src/DashboardPage.php:531
+#: src/DashboardPage.php:819
+#: src/DashboardPage.php:829
+#: src/DashboardPage.php:1424
+msgid "Visits"
+msgstr ""
+
+#: src/Board.php:124
+#: src/DashboardPage.php:486
+#: src/DashboardPage.php:820
+#: src/DashboardPage.php:830
+#: src/DashboardPage.php:1424
+msgid "Page views"
+msgstr ""
+
+#: src/Board.php:125
+#: src/DashboardPage.php:487
+#: src/DashboardPage.php:821
+msgid "Pages per visit"
+msgstr ""
+
+#: src/Board.php:126
+#: src/DashboardPage.php:488
+msgid "Single-page visits"
+msgstr ""
+
+#: src/Board.php:129
+#: src/DashboardPage.php:1404
+msgid "Visits per day"
+msgstr ""
+
+#: src/Board.php:140
+#: src/DashboardPage.php:531
+msgid "Journeys"
+msgstr ""
+
+#: src/Board.php:149
+#: src/DashboardPage.php:386
+#: src/DashboardPage.php:496
+msgid "Pages"
+msgstr ""
+
+#: src/Board.php:150
+#: src/DashboardPage.php:497
+msgid "Entry pages"
+msgstr ""
+
+#: src/Board.php:151
+#: src/DashboardPage.php:498
+msgid "Exit pages"
+msgstr ""
+
+#: src/Board.php:152
+#: src/DashboardPage.php:500
+msgid "Sources"
+msgstr ""
+
+#: src/Board.php:153
+#: src/DashboardPage.php:506
+msgid "Devices"
+msgstr ""
+
+#: src/Board.php:154
+msgid "Countries"
+msgstr ""
+
+#: src/Board.php:155
+msgid "Cities"
+msgstr ""
+
+#. translators: %d: a number of days.
+#: src/Board.php:473
+#, php-format
+msgid "Last %d days"
+msgstr ""
+
+#: src/Board.php:600
+msgid "The board changed after this reply, so this Undo would undo something else. Use “Undo the last change” on the board."
+msgstr ""
+
+#. translators: %s: a chart's title.
+#: src/Board.php:644
+#, php-format
+msgid "You removed “%s”."
+msgstr ""
+
+#. translators: 1: a chart's title, 2: its position, 3: the number of charts.
+#: src/Board.php:651
+#, php-format
+msgid "You moved “%1$s” to position %2$d of %3$d."
+msgstr ""
+
+#: src/Board.php:653
+msgid "You went back to the default board."
+msgstr ""
+
+#: src/Board.php:655
+msgid "You undid the last change to the board."
+msgstr ""
+
+#: src/DashboardPage.php:199
+msgid "Overview"
+msgstr ""
+
+#: src/DashboardPage.php:201
+msgid "Visitors"
+msgstr ""
+
+#: src/DashboardPage.php:204
+msgid "Mody's work"
+msgstr ""
+
+#: src/DashboardPage.php:207
+msgid "Your sites"
+msgstr ""
+
+#: src/DashboardPage.php:208
+#: src/DashboardPage.php:734
+msgid "Plan & billing"
+msgstr ""
+
+#: src/DashboardPage.php:208
+#: src/DashboardPage.php:734
+#: src/DashboardPage.php:931
+#: src/DashboardPage.php:990
+msgid "Your plan"
+msgstr ""
+
+#: src/DashboardPage.php:248
+msgid "Dashboard sections"
+msgstr ""
+
+#: src/DashboardPage.php:268
+msgid "Period"
+msgstr ""
+
+#. translators: %d: a number of days.
+#: src/DashboardPage.php:274
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: src/DashboardPage.php:285
+msgid "Work in progress"
+msgstr ""
+
+#: src/DashboardPage.php:333
+msgid "The site"
+msgstr ""
+
+#: src/DashboardPage.php:339
+msgid "(no name yet)"
+msgstr ""
+
+#: src/DashboardPage.php:346
+msgid "Visit site"
+msgstr ""
+
+#: src/DashboardPage.php:348
+#: src/DashboardPage.php:789
+msgid "Edit site"
+msgstr ""
+
+#: src/DashboardPage.php:351
+msgid "Download your site"
+msgstr ""
+
+#: src/DashboardPage.php:376
+msgid "Search engines"
+msgstr ""
+
+#: src/DashboardPage.php:379
+msgid "Visible: search engines may list the site."
+msgstr ""
+
+#: src/DashboardPage.php:379
+msgid "Hidden: search engines are asked not to list the site."
+msgstr ""
+
+#: src/DashboardPage.php:381
+msgid "Change"
+msgstr ""
+
+#. translators: 1: published pages, 2: draft pages.
+#. translators: 1: published posts, 2: draft posts.
+#: src/DashboardPage.php:390
+#: src/DashboardPage.php:402
+#, php-format
+msgid "%1$s published, %2$s drafts"
+msgstr ""
+
+#: src/DashboardPage.php:393
+#: src/DashboardPage.php:405
+msgid "See them"
+msgstr ""
+
+#: src/DashboardPage.php:398
+msgid "Posts"
+msgstr ""
+
+#: src/DashboardPage.php:411
+msgid "Storage"
+msgstr ""
+
+#: src/DashboardPage.php:421
+msgid "Your brand"
+msgstr ""
+
+#. translators: 1: sections filled in, 2: all sections.
+#: src/DashboardPage.php:425
+#, php-format
+msgid "%1$d of %2$d sections filled in. Mody reads them with every request."
+msgstr ""
+
+#: src/DashboardPage.php:427
+msgid "Fill in"
+msgstr ""
+
+#: src/DashboardPage.php:427
+msgid "Open"
+msgstr ""
+
+#: src/DashboardPage.php:433
+msgid "Created"
+msgstr ""
+
+#. translators: %s: a link to DB-IP.
+#: src/DashboardPage.php:460
+#, php-format
+msgid "Countries and cities are worked out on our own server from %s (CC BY 4.0); visitors' addresses are never kept. A city with fewer than 5 visits in a period is counted under its country."
+msgstr ""
+
+#: src/DashboardPage.php:488
+msgid "Left from the page they came in on"
+msgstr ""
+
+#: src/DashboardPage.php:496
+msgid "Views"
+msgstr ""
+
+#: src/DashboardPage.php:503
+msgid "Direct, or no source given"
+msgstr ""
+
+#: src/DashboardPage.php:510
+msgid "Phone"
+msgstr ""
+
+#: src/DashboardPage.php:511
+msgid "Tablet"
+msgstr ""
+
+#: src/DashboardPage.php:512
+msgid "Computer"
+msgstr ""
+
+#: src/DashboardPage.php:513
+msgid "Unknown"
+msgstr ""
+
+#: src/DashboardPage.php:517
+msgid "Counted by this site itself, without cookies and without keeping anyone's address or name: only visits and the pages they saw, in order. A visit ends after 30 minutes without a new page. Everyone who reads the site counts, you included when you are logged in."
+msgstr ""
+
+#: src/DashboardPage.php:566
+msgid "Design"
+msgstr ""
+
+#: src/DashboardPage.php:566
+msgid "Pages, templates, the design and the styles"
+msgstr ""
+
+#: src/DashboardPage.php:567
+msgid "Configuration"
+msgstr ""
+
+#: src/DashboardPage.php:567
+msgid "Settings, the menu, publishing, opening screens"
+msgstr ""
+
+#: src/DashboardPage.php:568
+msgid "Questions and answers"
+msgstr ""
+
+#: src/DashboardPage.php:568
+msgid "Messages that changed nothing"
+msgstr ""
+
+#: src/DashboardPage.php:569
+msgid "Analytics"
+msgstr ""
+
+#: src/DashboardPage.php:569
+msgid "Questions and charts on the Visitors section"
+msgstr ""
+
+#: src/DashboardPage.php:575
+msgid "Messages to Mody"
+msgstr ""
+
+#: src/DashboardPage.php:576
+#: src/DashboardPage.php:604
+#: src/DashboardPage.php:624
+msgid "Tokens"
+msgstr ""
+
+#: src/DashboardPage.php:577
+msgid "Tokens on design"
+msgstr ""
+
+#: src/DashboardPage.php:578
+msgid "Tokens on configuration"
+msgstr ""
+
+#. translators: 1: tokens used this month, such as 1.2 M, 2: the month's allowance, such as 5.0 M, 3: a date.
+#: src/DashboardPage.php:590
+#, php-format
+msgid "This month: %1$s of the site's %2$s tokens. The count starts again on %3$s."
+msgstr ""
+
+#: src/DashboardPage.php:602
+msgid "Work"
+msgstr ""
+
+#: src/DashboardPage.php:603
+msgid "Messages"
+msgstr ""
+
+#: src/DashboardPage.php:624
+msgid "What Mody worked on most"
+msgstr ""
+
+#: src/DashboardPage.php:626
+msgid "Nothing yet: pages and templates show here when you ask Mody with them open in the editor."
+msgstr ""
+
+#. translators: %s: a number of messages.
+#: src/DashboardPage.php:637
+#, php-format
+msgid "%s message"
+msgid_plural "%s messages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/DashboardPage.php:650
+msgid "A token is a piece of a word: the unit the AI model reads and writes in. A message counts what Mody read (your request, your brand, the page) and what it wrote back."
+msgstr ""
+
+#. translators: %s: a date.
+#: src/DashboardPage.php:655
+#, php-format
+msgid "Counted since %s."
+msgstr ""
+
+#. translators: %s: millions, such as 1.2.
+#: src/DashboardPage.php:673
+#, php-format
+msgid "%s M"
+msgstr ""
+
+#. translators: %s: thousands, such as 45.
+#: src/DashboardPage.php:677
+#, php-format
+msgid "%s k"
+msgstr ""
+
+#: src/DashboardPage.php:689
+msgid "Saved. Nothing is charged yet."
+msgstr ""
+
+#: src/DashboardPage.php:691
+msgid "That could not be saved. Try again."
+msgstr ""
+
+#. translators: %d: sites the account has (more than its plan includes: a trial account from before 2026-11-13).
+#: src/DashboardPage.php:714
+#, php-format
+msgid "%d site used"
+msgid_plural "%d sites used"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: sites used, 2: sites the plan includes.
+#: src/DashboardPage.php:716
+#, php-format
+msgid "%1$d of %2$d site used"
+msgid_plural "%1$d of %2$d sites used"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/DashboardPage.php:722
+msgid "New site"
+msgstr ""
+
+#: src/DashboardPage.php:729
+msgid "The free plan includes one site."
+msgstr ""
+
+#. translators: %d: the most sites an account can have.
+#: src/DashboardPage.php:731
+#, php-format
+msgid "An account can have %d sites."
+msgstr ""
+
+#: src/DashboardPage.php:742
+msgid "No site yet."
+msgstr ""
+
+#: src/DashboardPage.php:750
+msgid "This site"
+msgstr ""
+
+#. translators: 1: a date, 2: space used, 3: space the site has.
+#: src/DashboardPage.php:759
+#, php-format
+msgid "Created %1$s · %2$s of %3$s used"
+msgstr ""
+
+#. translators: 1: visits, 2: page views, 3: a number of days.
+#: src/DashboardPage.php:775
+#, php-format
+msgid "%1$s visits · %2$s page views in %3$d days"
+msgstr ""
+
+#: src/DashboardPage.php:787
+msgid "Visit"
+msgstr ""
+
+#: src/DashboardPage.php:791
+msgid "Download"
+msgstr ""
+
+#: src/DashboardPage.php:816
+msgid "Visitors across your sites"
+msgstr ""
+
+#: src/DashboardPage.php:824
+msgid "Visits per day, all your sites"
+msgstr ""
+
+#: src/DashboardPage.php:828
+msgid "Site"
+msgstr ""
+
+#: src/DashboardPage.php:831
+msgid "Most viewed page"
+msgstr ""
+
+#: src/DashboardPage.php:908
+msgid "a year"
+msgstr ""
+
+#: src/DashboardPage.php:908
+msgid "a month"
+msgstr ""
+
+#: src/DashboardPage.php:932
+msgid "Free: one site, no card needed."
+msgstr ""
+
+#: src/DashboardPage.php:935
+msgid "Included"
+msgstr ""
+
+#. translators: 1: space per site, such as 500 MB, 2: Mody's tokens a month, such as 5,000,000.
+#: src/DashboardPage.php:941
+#, php-format
+msgid "%1$s of space, the full Site Editor, everything built in, and your own Mody with %2$s tokens a month."
+msgstr ""
+
+#: src/DashboardPage.php:951
+msgid "Paid plans with more will come later. You can download your whole site at any time, under Download your site."
+msgstr ""
+
+#. translators: 1: number of sites, 2: a site's price, 3: "a month" or "a year", 4: the total.
+#: src/DashboardPage.php:980
+#, php-format
+msgid "%1$d site × %2$s %3$s: %4$s, VAT included"
+msgid_plural "%1$d sites × %2$s %3$s: %4$s, VAT included"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a date, 2: days left.
+#: src/DashboardPage.php:998
+#, php-format
+msgid "Launch offer: one site, free until %1$s (%2$d day left)."
+msgid_plural "Launch offer: one site, free until %1$s (%2$d days left)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/DashboardPage.php:999
+msgid "Launch offer: one site, free."
+msgstr ""
+
+#: src/DashboardPage.php:1009
+msgid "After the free months"
+msgstr ""
+
+#: src/DashboardPage.php:1014
+msgid "Next payment"
+msgstr ""
+
+#. translators: 1: an amount, 2: a date.
+#: src/DashboardPage.php:1019
+#, php-format
+msgid "%1$s on %2$s, once you add a card"
+msgstr ""
+
+#. translators: 1: an amount, 2: a date.
+#: src/DashboardPage.php:1022
+#, php-format
+msgid "%1$s on %2$s"
+msgstr ""
+
+#: src/DashboardPage.php:1024
+msgid "None planned"
+msgstr ""
+
+#: src/DashboardPage.php:1030
+msgid "Payment method"
+msgstr ""
+
+#: src/DashboardPage.php:1043
+msgid "How you pay"
+msgstr ""
+
+#: src/DashboardPage.php:1049
+msgid "Yearly"
+msgstr ""
+
+#: src/DashboardPage.php:1049
+msgid "Monthly"
+msgstr ""
+
+#. translators: %s: "a month" or "a year".
+#: src/DashboardPage.php:1052
+#, php-format
+msgid "per site %s"
+msgstr ""
+
+#. translators: %s: an amount saved.
+#: src/DashboardPage.php:1059
+#, php-format
+msgid "Ten months' price for twelve: you save %s per site."
+msgstr ""
+
+#: src/DashboardPage.php:1060
+msgid "Cancel at the end of any month."
+msgstr ""
+
+#: src/DashboardPage.php:1065
+msgid "Your choice"
+msgstr ""
+
+#: src/DashboardPage.php:1071
+msgid "Choose"
+msgstr ""
+
+#. translators: 1: space per site, such as 500 MB, 2: Mody's tokens a month, such as 5 million.
+#: src/DashboardPage.php:1082
+#, php-format
+msgid "Every site has the same: %1$s of space, every plugin in our market, the full Site Editor and its own Mody, with %2$s tokens a month. Prices in euros, VAT included."
+msgstr ""
+
+#: src/DashboardPage.php:1101
+msgid "Your card is added. We sent you the terms by email."
+msgstr ""
+
+#: src/DashboardPage.php:1102
+msgid "Your card check is still being processed. This page shows it once it is done."
+msgstr ""
+
+#: src/DashboardPage.php:1103
+msgid "The card check did not go through, so no card was added. Try again, or use another card."
+msgstr ""
+
+#: src/DashboardPage.php:1104
+msgid "The card check could not start. Please try again in a moment."
+msgstr ""
+
+#: src/DashboardPage.php:1105
+msgid "To add a card, tick the box to accept the terms."
+msgstr ""
+
+#: src/DashboardPage.php:1106
+msgid "To withdraw, tick the box to confirm."
+msgstr ""
+
+#: src/DashboardPage.php:1107
+msgid "You have withdrawn. Your payment goes back to your card in full, and nothing more will be charged."
+msgstr ""
+
+#: src/DashboardPage.php:1108
+msgid "The withdrawal did not work. Please try again, or reply to any of our emails."
+msgstr ""
+
+#: src/DashboardPage.php:1109
+msgid "To cancel, tick the box to confirm."
+msgstr ""
+
+#: src/DashboardPage.php:1110
+msgid "Cancelled: nothing more will be charged. We sent you the details by email."
+msgstr ""
+
+#: src/DashboardPage.php:1111
+msgid "Your plan goes on as before."
+msgstr ""
+
+#: src/DashboardPage.php:1112
+msgid "That did not work. Please reload the page and try again."
+msgstr ""
+
+#. translators: 1: a card's brand, such as Visa, 2: its last digits.
+#: src/DashboardPage.php:1133
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr ""
+
+#. translators: 1: a card's brand, such as Visa, 2: its last digits.
+#: src/DashboardPage.php:1133
+msgid "Card"
+msgstr ""
+
+#: src/DashboardPage.php:1134
+msgid "A card is on file."
+msgstr ""
+
+#. translators: 1: a date, 2: a date.
+#: src/DashboardPage.php:1144
+#, php-format
+msgid "This card expires on %1$s, before your next payment on %2$s. Change it below so the payment goes through."
+msgstr ""
+
+#: src/DashboardPage.php:1156
+msgid "None yet."
+msgstr ""
+
+#: src/DashboardPage.php:1157
+msgid "Card payments open soon. You add your card here before your free months end, and nothing is charged before then. Without a card by then, your site becomes read-only for 60 days and is then deleted; you can download it at any time."
+msgstr ""
+
+#: src/DashboardPage.php:1166
+msgid "None yet. Add your card before your free months end: nothing is charged before then, but a small card check."
+msgstr ""
+
+#: src/DashboardPage.php:1172
+msgid "Change card"
+msgstr ""
+
+#: src/DashboardPage.php:1172
+msgid "Add your card"
+msgstr ""
+
+#: src/DashboardPage.php:1174
+msgid "Test mode: no real money moves."
+msgstr ""
+
+#: src/DashboardPage.php:1192
+#: src/DashboardPage.php:1208
+msgid "Withdraw from the contract"
+msgstr ""
+
+#. translators: 1: a date, 2: an amount.
+#: src/DashboardPage.php:1198
+#, php-format
+msgid "Until %1$s you can withdraw without giving a reason and get your first payment, %2$s, back in full. Nothing more is charged, and your site stays online, read-only, for 60 days before it is deleted."
+msgstr ""
+
+#: src/DashboardPage.php:1207
+msgid "I withdraw from my contract."
+msgstr ""
+
+#: src/DashboardPage.php:1224
+msgid "Your plan ends soon"
+msgstr ""
+
+#. translators: 1: a date, 2: days.
+#: src/DashboardPage.php:1230
+#, php-format
+msgid "You cancelled, so nothing more is charged and your plan ends on %1$s. After that your site is read-only for %2$d days, then deleted."
+msgstr ""
+
+#: src/DashboardPage.php:1239
+msgid "Keep my plan"
+msgstr ""
+
+#: src/DashboardPage.php:1249
+msgid "Cancel your plan"
+msgstr ""
+
+#. translators: 1: a date, 2: days.
+#: src/DashboardPage.php:1256
+#, php-format
+msgid "Nothing more is charged, and your plan ends on %1$s, the end of what is already paid for (or of your free months). After that your site is read-only for %2$d days, then deleted; you can download it at any time."
+msgstr ""
+
+#: src/DashboardPage.php:1265
+msgid "I cancel my plan at the end of the period."
+msgstr ""
+
+#: src/DashboardPage.php:1266
+msgid "Cancel my plan"
+msgstr ""
+
+#: src/DashboardPage.php:1283
+msgid "Paid"
+msgstr ""
+
+#: src/DashboardPage.php:1284
+msgid "Failed"
+msgstr ""
+
+#: src/DashboardPage.php:1285
+msgid "Canceled"
+msgstr ""
+
+#: src/DashboardPage.php:1286
+msgid "Expired"
+msgstr ""
+
+#: src/DashboardPage.php:1289
+msgid "Payments"
+msgstr ""
+
+#: src/DashboardPage.php:1293
+msgid "Date"
+msgstr ""
+
+#: src/DashboardPage.php:1294
+msgid "For"
+msgstr ""
+
+#: src/DashboardPage.php:1295
+msgid "Amount"
+msgstr ""
+
+#: src/DashboardPage.php:1296
+msgid "Status"
+msgstr ""
+
+#: src/DashboardPage.php:1307
+msgid "Card check"
+msgstr ""
+
+#. translators: 1: number of sites, 2: a date, 3: a date.
+#: src/DashboardPage.php:1310
+#, php-format
+msgid "%1$d site, %2$s to %3$s"
+msgid_plural "%1$d sites, %2$s to %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/DashboardPage.php:1321
+msgid "Processing"
+msgstr ""
+
+#: src/DashboardPage.php:1323
+msgid "Taken back by the bank"
+msgstr ""
+
+#. translators: %s: an amount.
+#: src/DashboardPage.php:1327
+#, php-format
+msgid "Refunded %s"
+msgstr ""
+
+#: src/DashboardPage.php:1328
+msgid "Refunded"
+msgstr ""
+
+#: src/DashboardPage.php:1347
+msgid "Plans are not available on this site."
+msgstr ""
+
+#. translators: 1: a date, 2: visits, 3: page views.
+#: src/DashboardPage.php:1411
+#, php-format
+msgid "%1$s: %2$s visits, %3$s page views"
+msgstr ""
+
+#: src/DashboardPage.php:1424
+msgid "Day"
+msgstr ""
+
+#. translators: %s: space used, such as 1.2 GB.
+#: src/DashboardPage.php:1473
+#: src/DashboardPage.php:1483
+#, php-format
+msgid "%s used. This site has no limit."
+msgstr ""
+
+#. translators: 1: space used, 2: space the site has, such as 1 GB.
+#: src/DashboardPage.php:1491
+#, php-format
+msgid "%1$s of %2$s used"
+msgstr ""
+
+#: src/DashboardPage.php:1495
+msgid "Your uploads: images, videos, documents and fonts."
+msgstr ""
+
+#: src/Usage.php:137
+msgid "(deleted)"
+msgstr ""
+
+#: src/Usage.php:139
+msgid "(no title)"
+msgstr ""

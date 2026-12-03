@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody SEO 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-seo.php
+msgid "Mody SEO"
+msgstr ""
+
+#. Description of the plugin
+#: mody-seo.php
+msgid "How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used."
+msgstr "Cómo se muestra cada página y entrada en los resultados de búsqueda: un título SEO y una descripción SEO en la barra lateral del editor, impresos en la cabecera de la página. Sin ellos, se usan el título y el extracto de la página."
+
+#. Author of the plugin
+#: mody-seo.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: assets/seo-panel.js:28
+msgid "(no title)"
+msgstr "(sin título)"
+
+#. translators: 1: a number of characters, 2: advice on the length.
+#: assets/seo-panel.js:41
+#, js-format
+msgid "%1$d characters. %2$s"
+msgstr "%1$d caracteres. %2$s"
+
+#: assets/seo-panel.js:67
+msgid "Search engines"
+msgstr "Buscadores"
+
+#: assets/seo-panel.js:69
+msgid "SEO title"
+msgstr "Título SEO"
+
+#: assets/seo-panel.js:76
+msgid "Search results show about 60."
+msgstr "Los resultados de búsqueda muestran unos 60."
+
+#: assets/seo-panel.js:77
+msgid "Empty: search results show the one in grey, made from the title."
+msgstr "Vacío: los resultados de búsqueda muestran el que aparece en gris, hecho a partir del título."
+
+#: assets/seo-panel.js:84
+msgid "SEO description"
+msgstr "Descripción SEO"
+
+#: assets/seo-panel.js:92
+msgid "70 to 160 work best."
+msgstr "Lo mejor es entre 70 y 160."
+
+#: assets/seo-panel.js:94
+msgid "Empty: search results show the excerpt, in grey."
+msgstr "Vacío: los resultados de búsqueda muestran el extracto, en gris."
+
+#: assets/seo-panel.js:95
+msgid "Empty, with no excerpt: search engines pick a snippet of the text."
+msgstr "Vacío y sin extracto: los buscadores eligen un fragmento del texto."

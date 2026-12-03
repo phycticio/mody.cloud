@@ -1,0 +1,457 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Brand 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-brand.php
+msgid "Mody Brand"
+msgstr ""
+
+#. Description of the plugin
+#: mody-brand.php
+msgid "A site's mission and tone, and Settings → Brand: what the business is, in its owner's words, for whoever writes for the site."
+msgstr "La missió i el to d'un lloc, i Opcions → Marca: què és el negoci, amb les paraules del seu propietari, per a qui escrigui per al lloc."
+
+#. Author of the plugin
+#: mody-brand.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/BrandBook.php:146
+#: src/BrandPage.php:60
+#: src/BrandPage.php:110
+#: src/BrandSettings.php:172
+#: src/BrandSettings.php:208
+msgid "Your brand"
+msgstr "La teva marca"
+
+#: src/BrandBook.php:147
+msgid "What the Mody agent knows about the business: its voice, audience, offer, story, values and facts."
+msgstr "El que l'agent Mody sap del negoci: la seva veu, el seu públic, la seva oferta, la seva història, els seus valors i les seves dades."
+
+#: src/BrandBook.php:222
+#: src/BrandPage.php:139
+msgid "Overview"
+msgstr "Resum"
+
+#: src/BrandBook.php:223
+msgid "Identity"
+msgstr "Identitat"
+
+#: src/BrandBook.php:224
+msgid "Voice"
+msgstr "Veu"
+
+#: src/BrandBook.php:225
+msgid "Audience"
+msgstr "Públic"
+
+#: src/BrandBook.php:226
+msgid "Offer"
+msgstr "Oferta"
+
+#: src/BrandBook.php:227
+msgid "Story and values"
+msgstr "Història i valors"
+
+#: src/BrandBook.php:228
+msgid "Facts"
+msgstr "Dades"
+
+#: src/BrandBook.php:229
+msgid "Visual style"
+msgstr "Estil visual"
+
+#: src/BrandBook.php:241
+msgid "Vision"
+msgstr "Visió"
+
+#: src/BrandBook.php:242
+msgid "Where the business is going, in one sentence."
+msgstr "Cap a on va el negoci, en una frase."
+
+#: src/BrandBook.php:245
+msgid "How we sound"
+msgstr "Com sonem"
+
+#: src/BrandBook.php:246
+msgid "For example: short sentences, no jargon, a touch of humor."
+msgstr "Per exemple: frases curtes, sense argot, un toc d'humor."
+
+#: src/BrandBook.php:249
+msgid "How we address people"
+msgstr "Com ens adrecem a la gent"
+
+#: src/BrandBook.php:250
+msgid "In languages with a formal and an informal \"you\" (usted or tú, Sie or du, vous or tu)."
+msgstr "En els idiomes amb un tractament formal i un d'informal (vostè o tu, Sie o du, vous o tu)."
+
+#: src/BrandBook.php:253
+msgid "Words we use"
+msgstr "Paraules que fem servir"
+
+#: src/BrandBook.php:254
+msgid "Words and short phrases that sound like the brand."
+msgstr "Paraules i frases curtes que sonen a la marca."
+
+#: src/BrandBook.php:257
+msgid "Words we avoid"
+msgstr "Paraules que evitem"
+
+#: src/BrandBook.php:258
+msgid "Words and short phrases the brand never uses."
+msgstr "Paraules i frases curtes que la marca no fa servir mai."
+
+#: src/BrandBook.php:261
+msgid "Who our customers are"
+msgstr "Qui són els nostres clients"
+
+#: src/BrandBook.php:262
+msgid "For example: families in the neighborhood, small companies, cyclists who commute."
+msgstr "Per exemple: famílies del barri, petites empreses, ciclistes que van a la feina en bici."
+
+#: src/BrandBook.php:265
+msgid "What they need"
+msgstr "El que necessiten"
+
+#: src/BrandBook.php:266
+msgid "The problem the business solves for them, or what they come for."
+msgstr "El problema que el negoci els resol, o a què vénen."
+
+#: src/BrandBook.php:269
+msgid "Products and services"
+msgstr "Productes i serveis"
+
+#: src/BrandBook.php:270
+#: src/BrandBook.php:282
+msgid "Each one with a name and one line about it."
+msgstr "Cadascun amb un nom i una línia sobre ell."
+
+#: src/BrandBook.php:273
+msgid "What makes us different"
+msgstr "El que ens fa diferents"
+
+#: src/BrandBook.php:274
+msgid "Why customers choose this business and not another one."
+msgstr "Per què els clients trien aquest negoci i no un altre."
+
+#: src/BrandBook.php:277
+msgid "Our story"
+msgstr "La nostra història"
+
+#: src/BrandBook.php:278
+msgid "How the business started and where it is today, in a short paragraph."
+msgstr "Com va començar el negoci i on és avui, en un paràgraf curt."
+
+#: src/BrandBook.php:281
+msgid "Our values"
+msgstr "Els nostres valors"
+
+#: src/BrandBook.php:285
+msgid "Address"
+msgstr "Adreça"
+
+#: src/BrandBook.php:286
+msgid "Where customers find the business."
+msgstr "On troben els clients el negoci."
+
+#: src/BrandBook.php:289
+msgid "Phone"
+msgstr "Telèfon"
+
+#: src/BrandBook.php:293
+msgid "Email"
+msgstr "Correu electrònic"
+
+#: src/BrandBook.php:294
+msgid "The address customers write to."
+msgstr "L'adreça a la qual escriuen els clients."
+
+#: src/BrandBook.php:297
+msgid "Opening hours"
+msgstr "Horari d'obertura"
+
+#: src/BrandBook.php:298
+msgid "For example: Monday to Friday 9:00 to 18:00, Saturday 10:00 to 14:00."
+msgstr "Per exemple: de dilluns a divendres de 9:00 a 18:00, dissabtes de 10:00 a 14:00."
+
+#: src/BrandBook.php:301
+msgid "Area served"
+msgstr "Zona de servei"
+
+#: src/BrandBook.php:302
+msgid "For example: Barcelona and its area, or all of Spain."
+msgstr "Per exemple: Barcelona i la seva àrea, o tota Espanya."
+
+#. translators: 1: a setting, 2: what it may be.
+#: src/BrandBook.php:416
+#, php-format
+msgid "%1$s must be %2$s."
+msgstr "%1$s ha de ser %2$s."
+
+#: src/BrandPage.php:61
+msgid "Brand"
+msgstr "Marca"
+
+#: src/BrandPage.php:111
+msgid "Everything here is what Mody knows about your business. Mody reads it with every request, so the pages, blocks and texts it writes fit your brand."
+msgstr "Tot el que hi ha aquí és el que Mody sap del teu negoci. Mody ho llegeix en cada petició, de manera que les pàgines, els blocs i els textos que escriu encaixen amb la teva marca."
+
+#: src/BrandPage.php:113
+msgid "Brand sections"
+msgstr "Seccions de la marca"
+
+#: src/BrandPage.php:122
+msgid "filled in"
+msgstr "completada"
+
+#: src/BrandPage.php:136
+msgid "View or edit"
+msgstr "Mostra o edita"
+
+#: src/BrandPage.php:140
+#: src/BrandPage.php:310
+msgid "Edit"
+msgstr "Edita"
+
+#: src/BrandPage.php:178
+msgid "The brand"
+msgstr "La marca"
+
+#: src/BrandPage.php:184
+msgid "(no name yet)"
+msgstr "(encara sense nom)"
+
+#. translators: 1: sections filled in, 2: all sections.
+#: src/BrandPage.php:191
+#, php-format
+msgid "%1$d of %2$d sections filled in"
+msgstr "%1$d de %2$d seccions completades"
+
+#: src/BrandPage.php:197
+#: src/BrandPage.php:616
+msgid "Change the logo and icon"
+msgstr "Canvia el logotip i la icona"
+
+#: src/BrandPage.php:212
+msgid "The name cannot be empty. The rest was saved."
+msgstr "El nom no pot estar buit. La resta s'ha desat."
+
+#: src/BrandPage.php:214
+msgid "Saved. Mody uses it from your next request."
+msgstr "Desat. Mody ho fa servir a partir de la teva propera petició."
+
+#: src/BrandPage.php:227
+msgid "Name, tagline, mission and vision."
+msgstr "Nom, lema, missió i visió."
+
+#: src/BrandPage.php:228
+msgid "Tone, how the brand sounds, how it addresses people, words to use and avoid."
+msgstr "To, com sona la marca, com s'adreça a la gent, paraules que fer servir i que evitar."
+
+#: src/BrandPage.php:229
+msgid "Who the customers are and what they need."
+msgstr "Qui són els clients i què necessiten."
+
+#: src/BrandPage.php:230
+msgid "Products and services, and what makes the business different."
+msgstr "Productes i serveis, i el que fa diferent el negoci."
+
+#: src/BrandPage.php:231
+msgid "How the business started, and its values."
+msgstr "Com va començar el negoci, i els seus valors."
+
+#: src/BrandPage.php:232
+msgid "Address, phone, email, opening hours and area served. Mody writes them on pages instead of placeholders."
+msgstr "Adreça, telèfon, correu electrònic, horari i zona de servei. Mody els escriu a les pàgines en lloc de textos de mostra."
+
+#: src/BrandPage.php:243
+msgid "Filled in"
+msgstr "Completada"
+
+#: src/BrandPage.php:245
+msgid "Fill in"
+msgstr "Completa"
+
+#: src/BrandPage.php:252
+msgid "You can also tell Mody about your business in the chat, for example \"our services are…\", and it saves it here."
+msgstr "També pots explicar a Mody el teu negoci al xat, per exemple «els nostres serveis són…», i ho desa aquí."
+
+#: src/BrandPage.php:264
+msgid "What Mody receives"
+msgstr "El que rep Mody"
+
+#: src/BrandPage.php:280
+#: src/BrandPage.php:372
+#: src/BrandPage.php:503
+msgid "Name"
+msgstr "Nom"
+
+#: src/BrandPage.php:281
+#: src/BrandPage.php:373
+msgid "Tagline"
+msgstr "Lema"
+
+#: src/BrandPage.php:282
+#: src/BrandPage.php:374
+#: src/BrandSettings.php:61
+#: src/BrandSettings.php:145
+#: src/BrandSettings.php:210
+msgid "Mission"
+msgstr "Missió"
+
+#: src/BrandPage.php:285
+#: src/BrandPage.php:377
+#: src/BrandSettings.php:73
+#: src/BrandSettings.php:159
+#: src/BrandSettings.php:212
+msgid "Tone of voice"
+msgstr "To de veu"
+
+#: src/BrandPage.php:321
+msgid "Not filled in yet"
+msgstr "Encara sense completar"
+
+#: src/BrandPage.php:350
+msgid "Not chosen: Mody follows the tone"
+msgstr "Sense triar: Mody segueix el to"
+
+#: src/BrandPage.php:351
+msgid "Formal (usted, Sie, vous)"
+msgstr "Formal (vostè, Sie, vous)"
+
+#: src/BrandPage.php:352
+msgid "Informal (tú, du, tu)"
+msgstr "Informal (tu, du, tu)"
+
+#: src/BrandPage.php:372
+msgid "The site title."
+msgstr "El títol del lloc web."
+
+#: src/BrandPage.php:373
+msgid "A short line under the name."
+msgstr "Una línia curta sota el nom."
+
+#: src/BrandPage.php:374
+msgid "What the business does, in one sentence."
+msgstr "A què es dedica el negoci, en una frase."
+
+#: src/BrandPage.php:377
+msgid "How Mody writes for this site."
+msgstr "Com escriu Mody per a aquest lloc."
+
+#. translators: %d: how many.
+#: src/BrandPage.php:402
+#, php-format
+msgid "One per line, up to %d."
+msgstr "Una per línia, fins a %d."
+
+#: src/BrandPage.php:409
+msgid "Save"
+msgstr "Desa"
+
+#: src/BrandPage.php:505
+msgid "About it, in one line"
+msgstr "Sobre ell, en una línia"
+
+#: src/BrandPage.php:507
+msgid "Remove"
+msgstr "Suprimeix"
+
+#. translators: %d: how many.
+#: src/BrandPage.php:517
+#, php-format
+msgid "Up to %d."
+msgstr "Fins a %d."
+
+#: src/BrandPage.php:528
+msgid "Add another"
+msgstr "Afegeix-ne un altre"
+
+#: src/BrandPage.php:550
+msgid "Text"
+msgstr "Text"
+
+#: src/BrandPage.php:551
+msgid "Headings"
+msgstr "Capçaleres"
+
+#: src/BrandPage.php:569
+msgid "The colors, fonts and gradients are the site's styles. Mody uses them on every page it writes. Change them in the Site Editor, or ask Mody."
+msgstr "Els colors, els tipus de lletra i els degradats són els estils del lloc. Mody els fa servir a cada pàgina que escriu. Canvia'ls a l'Editor del lloc o demana-ho a Mody."
+
+#: src/BrandPage.php:573
+msgid "Colors"
+msgstr "Colors"
+
+#: src/BrandPage.php:583
+msgid "Fonts"
+msgstr "Tipus de lletra"
+
+#: src/BrandPage.php:592
+msgid "The theme's fonts"
+msgstr "Els tipus de lletra del tema"
+
+#: src/BrandPage.php:597
+msgid "Gradients"
+msgstr "Degradats"
+
+#: src/BrandPage.php:606
+msgid "None"
+msgstr "Cap"
+
+#: src/BrandPage.php:614
+msgid "Change the colors"
+msgstr "Canvia els colors"
+
+#: src/BrandPage.php:615
+msgid "Change the fonts"
+msgstr "Canvia els tipus de lletra"
+
+#: src/BrandPage.php:628
+msgid "You cannot change this site's brand."
+msgstr "No pots canviar la marca d'aquest lloc."
+
+#: src/BrandSettings.php:62
+#: src/BrandSettings.php:152
+#: src/BrandSettings.php:211
+msgid "What the business does, in one sentence. The Mody agent writes with it."
+msgstr "A què es dedica el negoci, en una frase. L'agent Mody la fa servir per escriure."
+
+#: src/BrandSettings.php:74
+#: src/BrandSettings.php:213
+msgid "How the Mody agent writes for this site."
+msgstr "Com escriu l'agent Mody per a aquest lloc."
+
+#: src/BrandSettings.php:89
+msgid "Formal"
+msgstr "Formal"
+
+#: src/BrandSettings.php:90
+msgid "Friendly"
+msgstr "Proper"
+
+#: src/BrandSettings.php:91
+msgid "Technical"
+msgstr "Tècnic"
+
+#: src/BrandSettings.php:177
+msgid "Open Your brand"
+msgstr "Obre «La teva marca»"
+
+#: src/BrandSettings.php:178
+#: src/BrandSettings.php:209
+msgid "Tell Mody more about the business: its voice, customers, offer, story and facts."
+msgstr "Explica més a Mody sobre el negoci: la seva veu, els seus clients, la seva oferta, la seva història i les seves dades."

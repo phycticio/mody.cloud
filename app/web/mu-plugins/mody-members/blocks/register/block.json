@@ -5,7 +5,7 @@
 	"title": "Mody registration",
 	"category": "widgets",
 	"icon": "id",
-	"description": "The chat that creates a member account, its free trial and its first site. It works only on the main site.",
+	"description": "The chat that creates a free member account and its first site. It works only on the main site.",
 	"keywords": [ "signup", "register", "trial", "account", "chat" ],
 	"textdomain": "mody_cloud",
 	"example": {},

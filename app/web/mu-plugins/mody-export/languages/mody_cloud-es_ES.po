@@ -1,0 +1,423 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Export 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-export.php
+msgid "Mody Export"
+msgstr ""
+
+#. Description of the plugin
+#: mody-export.php
+msgid "Take your site with you: any administrator of a member site downloads the whole site, code, media and database, at any time."
+msgstr "Llévate tu sitio contigo: cualquier administrador de un sitio de un miembro descarga el sitio entero, con el código, los medios y la base de datos, en cualquier momento."
+
+#. Author of the plugin
+#: mody-export.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: 1: the administrator's name, 2: the site title, 3: the site's address, 4: the Users screen's link.
+#: src/Notices.php:90
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"You asked to download the whole of %2$s (%3$s). Mody Cloud is preparing the three files now, and you will get another email when they are ready. You do not need to stay on the page.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If this was not you, see who has administrator access:\n"
+"%4$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Has pedido descargar %2$s al completo (%3$s). Mody Cloud está preparando ahora los tres archivos y recibirás otro correo cuando estén listos. No hace falta que te quedes en la página.\n"
+"\n"
+"Mientras tanto, no cambia nada en tu sitio.\n"
+"\n"
+"Si no has sido tú, mira quién tiene acceso de administrador:\n"
+"%4$s\n"
+"\n"
+"Mody Cloud"
+
+#. translators: 1: the administrator's name, 2: the name of the person at Mody Cloud, 3: the site title, 4: the site's address, 5: the Users screen's link.
+#: src/Notices.php:99
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Mody Cloud (%2$s) asked to download the whole of %3$s (%4$s). Mody Cloud is preparing the three files now, and the first administrator of the site will get another email when they are ready.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If you did not expect this, see who has administrator access:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Mody Cloud (%2$s) ha pedido descargar %3$s al completo (%4$s). Mody Cloud está preparando ahora los tres archivos, y el primer administrador del sitio recibirá otro correo cuando estén listos.\n"
+"\n"
+"Mientras tanto, no cambia nada en tu sitio.\n"
+"\n"
+"Si no lo esperabas, mira quién tiene acceso de administrador:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+
+#. translators: 1: the administrator's name, 2: who asked, 3: the site title, 4: the site's address, 5: the Users screen's link.
+#: src/Notices.php:109
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"%2$s, another administrator of %3$s (%4$s), asked to download the whole site. Mody Cloud is preparing the three files now.\n"
+"\n"
+"Nothing changes on your site meanwhile.\n"
+"\n"
+"If you did not expect this, see who has administrator access:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"%2$s, otro administrador de %3$s (%4$s), ha pedido descargar el sitio al completo. Mody Cloud está preparando ahora los tres archivos.\n"
+"\n"
+"Mientras tanto, no cambia nada en tu sitio.\n"
+"\n"
+"Si no lo esperabas, mira quién tiene acceso de administrador:\n"
+"%5$s\n"
+"\n"
+"Mody Cloud"
+
+#: src/Notices.php:111
+msgid "Someone"
+msgstr "Alguien"
+
+#. translators: %s: the site title.
+#: src/Notices.php:119
+#, php-format
+msgid "Your site %s is being prepared for download"
+msgstr "Tu sitio %s se está preparando para su descarga"
+
+#. translators: %s: the site title.
+#: src/Notices.php:168
+#, php-format
+msgid "Your download of %s is ready"
+msgstr "Tu descarga de %s está lista"
+
+#. translators: 1: the person's name, 2: the site title, 3: the dashboard's Download your site link, 4: days the files are kept.
+#: src/Notices.php:171
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"The download of your site %2$s is ready: three files, the code, the media and the database.\n"
+"\n"
+"Open it here (you will be asked to log in):\n"
+"%3$s\n"
+"\n"
+"The files stay available for %4$d day, then they are deleted. You can prepare a fresh copy whenever you want.\n"
+"\n"
+"Mody Cloud"
+msgid_plural ""
+"Hello %1$s,\n"
+"\n"
+"The download of your site %2$s is ready: three files, the code, the media and the database.\n"
+"\n"
+"Open it here (you will be asked to log in):\n"
+"%3$s\n"
+"\n"
+"The files stay available for %4$d days, then they are deleted. You can prepare a fresh copy whenever you want.\n"
+"\n"
+"Mody Cloud"
+msgstr[0] ""
+"Hola, %1$s:\n"
+"\n"
+"La descarga de tu sitio %2$s está lista: tres archivos, el código, los medios y la base de datos.\n"
+"\n"
+"Ábrela aquí (te pediremos que accedas):\n"
+"%3$s\n"
+"\n"
+"Los archivos estarán disponibles durante %4$d día y después se eliminan. Puedes preparar una copia nueva cuando quieras.\n"
+"\n"
+"Mody Cloud"
+msgstr[1] ""
+"Hola, %1$s:\n"
+"\n"
+"La descarga de tu sitio %2$s está lista: tres archivos, el código, los medios y la base de datos.\n"
+"\n"
+"Ábrela aquí (te pediremos que accedas):\n"
+"%3$s\n"
+"\n"
+"Los archivos estarán disponibles durante %4$d días y después se eliminan. Puedes preparar una copia nueva cuando quieras.\n"
+"\n"
+"Mody Cloud"
+
+#: src/Panel.php:84
+msgid "Download your site"
+msgstr "Descarga tu sitio"
+
+#: src/Panel.php:131
+#: src/Panel.php:153
+msgid "Database"
+msgstr "Base de datos"
+
+#: src/Panel.php:132
+#: src/Panel.php:149
+msgid "Media"
+msgstr "Medios"
+
+#: src/Panel.php:133
+#: src/Panel.php:145
+msgid "Code"
+msgstr "Código"
+
+#: src/Panel.php:146
+msgid "Your theme and plugins, and README-restore.txt with the steps to restore your site."
+msgstr "Tu tema y tus plugins, y README-restore.txt con los pasos para restaurar tu sitio."
+
+#: src/Panel.php:150
+msgid "Every image, video, document and font you uploaded."
+msgstr "Todas las imágenes, vídeos, documentos y fuentes que has subido."
+
+#: src/Panel.php:154
+msgid "Your pages, posts, menus, settings and users, without anyone's password."
+msgstr "Tus páginas, entradas, menús, ajustes y usuarios, sin la contraseña de nadie."
+
+#: src/Panel.php:169
+msgid "Putting your site back together"
+msgstr "Volver a montar tu sitio"
+
+#: src/Panel.php:170
+msgid "A one-click restore is coming. For now, the code file holds README-restore.txt, which lists the steps to restore your site by hand."
+msgstr "Pronto habrá una restauración con un solo clic. Por ahora, el archivo de código incluye README-restore.txt, que enumera los pasos para restaurar tu sitio a mano."
+
+#: src/Panel.php:172
+msgid "Install a fresh WordPress (7.1 or newer, PHP 8.1 or newer) on your new host."
+msgstr "Instala un WordPress nuevo (7.1 o posterior, PHP 8.1 o posterior) en tu nuevo alojamiento."
+
+#: src/Panel.php:173
+msgid "Open the code file: it holds your theme, your plugins and README-restore.txt."
+msgstr "Abre el archivo de código: contiene tu tema, tus plugins y README-restore.txt."
+
+#: src/Panel.php:174
+msgid "Follow README-restore.txt to put the code, the media and the database in place."
+msgstr "Sigue README-restore.txt para colocar el código, los medios y la base de datos en su lugar."
+
+#: src/Panel.php:186
+msgid "Your pages and posts, drafts included"
+msgstr "Tus páginas y entradas, borradores incluidos"
+
+#: src/Panel.php:187
+msgid "Your media: images, videos and other files"
+msgstr "Tus medios: imágenes, vídeos y otros archivos"
+
+#: src/Panel.php:188
+msgid "Your menus, templates and styles (colors, fonts and layout)"
+msgstr "Tus menús, plantillas y estilos (colores, fuentes y estructura)"
+
+#: src/Panel.php:189
+msgid "The fonts you installed"
+msgstr "Las fuentes que has instalado"
+
+#: src/Panel.php:190
+msgid "Your languages and their translations"
+msgstr "Tus idiomas y sus traducciones"
+
+#: src/Panel.php:191
+msgid "Your users, without their passwords: they choose a new one with \"Lost password\""
+msgstr "Tus usuarios, sin sus contraseñas: eligen una nueva con \"¿Has olvidado tu contraseña?\""
+
+#: src/Panel.php:192
+msgid "Your SEO titles and descriptions, and your login page"
+msgstr "Tus títulos y descripciones SEO, y tu página de acceso"
+
+#: src/Panel.php:193
+msgid "Your theme, and the plugins your site runs on (Spectra and Mody's site tools), as ordinary plugins you can update or switch off"
+msgstr "Tu tema y los plugins con los que funciona tu sitio (Spectra y las herramientas de sitio de Mody), como plugins normales que puedes actualizar o desactivar"
+
+#: src/Panel.php:204
+msgid "Mody, the AI agent, and your conversations with it"
+msgstr "Mody, el agente de IA, y tus conversaciones con él"
+
+#: src/Panel.php:205
+msgid "Your plan and billing"
+msgstr "Tu plan y la facturación"
+
+#: src/Panel.php:206
+msgid "The antibot check on sign-in forms (Antispam Bee still checks comments)"
+msgstr "La comprobación antibots de los formularios de acceso (Antispam Bee sigue comprobando los comentarios)"
+
+#: src/Panel.php:207
+msgid "The visitor counter"
+msgstr "El contador de visitantes"
+
+#: src/Panel.php:208
+msgid "The email sender: your new host sends your site's email"
+msgstr "El remitente del correo: tu nuevo alojamiento envía el correo de tu sitio"
+
+#: src/Panel.php:209
+msgid "Passwords, API keys and anything else secret"
+msgstr "Contraseñas, claves de API y cualquier otra cosa secreta"
+
+#: src/Panel.php:332
+msgid "Something interrupted the first try, so Mody Cloud is starting again. Nothing is needed from you."
+msgstr "Algo ha interrumpido el primer intento, así que Mody Cloud vuelve a empezar. No tienes que hacer nada."
+
+#: src/Panel.php:333
+msgid "Waiting for its turn. Mody Cloud prepares a few downloads at a time, and yours starts as soon as there is room."
+msgstr "Esperando su turno. Mody Cloud prepara unas pocas descargas a la vez, y la tuya empieza en cuanto haya hueco."
+
+#: src/Panel.php:336
+msgid "Packing your pages, posts, menus and settings…"
+msgstr "Empaquetando tus páginas, entradas, menús y ajustes…"
+
+#: src/Panel.php:337
+msgid "Packing your images, videos and other files…"
+msgstr "Empaquetando tus imágenes, vídeos y otros archivos…"
+
+#: src/Panel.php:338
+msgid "Packing your theme and plugins…"
+msgstr "Empaquetando tu tema y tus plugins…"
+
+#: src/Panel.php:339
+msgid "Preparing your download…"
+msgstr "Preparando tu descarga…"
+
+#: src/Panel.php:341
+msgid "Your download is ready."
+msgstr "Tu descarga está lista."
+
+#: src/Panel.php:343
+msgid "Your download could not be prepared this time. Your site is untouched. Please try again."
+msgstr "Esta vez no se ha podido preparar tu descarga. Tu sitio no se ha tocado. Inténtalo de nuevo."
+
+#. translators: 1: a date, 2: a time, such as "15 November 2026 at 14:30".
+#: src/Panel.php:360
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s a las %2$s"
+
+#: src/Panel.php:391
+msgid "Your whole site in three files: the code (your theme and plugins), the media (everything you uploaded) and the database (your pages, posts, menus, settings and users)."
+msgstr "Todo tu sitio en tres archivos: el código (tu tema y tus plugins), los medios (todo lo que has subido) y la base de datos (tus páginas, entradas, menús, ajustes y usuarios)."
+
+#: src/Panel.php:394
+msgid "Mody, the AI agent, stays here: it does not come with the files. Everything else is yours to take anywhere."
+msgstr "Mody, el agente de IA, se queda aquí: no viene con los archivos. Todo lo demás es tuyo y te lo puedes llevar donde quieras."
+
+#: src/Panel.php:418
+msgid "What comes with it"
+msgstr "Lo que se incluye"
+
+#: src/Panel.php:426
+msgid "What stays with Mody Cloud"
+msgstr "Lo que se queda en Mody Cloud"
+
+#: src/Panel.php:462
+msgid "Started. We will email you when your download is ready: you do not need to stay on this page."
+msgstr "Iniciada. Te enviaremos un correo cuando tu descarga esté lista: no hace falta que te quedes en esta página."
+
+#: src/Panel.php:464
+msgid "A download of this site is already being prepared."
+msgstr "Ya se está preparando una descarga de este sitio."
+
+#. translators: 1: a time of day, 2: how long from now, such as "9 minutes".
+#: src/Panel.php:471
+#, php-format
+msgid "A copy of this site was prepared a few minutes ago, and the files above are the latest. To keep downloads quick for everyone, you can prepare a fresh copy from %1$s (in %2$s)."
+msgstr "Hace unos minutos se preparó una copia de este sitio, y los archivos de arriba son los más recientes. Para que las descargas sean rápidas para todos, puedes preparar una copia nueva a partir de las %1$s (dentro de %2$s)."
+
+#: src/Panel.php:475
+msgid "You can prepare a fresh copy now."
+msgstr "Ya puedes preparar una copia nueva."
+
+#: src/Panel.php:478
+msgid "The download could not be started. Please try again."
+msgstr "No se ha podido iniciar la descarga. Inténtalo de nuevo."
+
+#: src/Panel.php:481
+msgid "That download link has expired. The buttons below are new, and they work."
+msgstr "Ese enlace de descarga ha caducado. Los botones de abajo son nuevos y funcionan."
+
+#: src/Panel.php:483
+msgid "That download link has expired. A new download is being prepared: it will be here when it is ready."
+msgstr "Ese enlace de descarga ha caducado. Se está preparando una descarga nueva: aparecerá aquí cuando esté lista."
+
+#: src/Panel.php:485
+msgid "That download link has expired, and its files are no longer kept. You can prepare a fresh copy below."
+msgstr "Ese enlace de descarga ha caducado y sus archivos ya no se conservan. Puedes preparar una copia nueva más abajo."
+
+#: src/Panel.php:511
+msgid "Prepare my download"
+msgstr "Preparar mi descarga"
+
+#: src/Panel.php:513
+msgid "You can ask at any time, whatever your plan. Preparing takes a few minutes, longer for a big site: we email you when it is ready, and nothing changes on your site meanwhile."
+msgstr "Puedes pedirla en cualquier momento, sea cual sea tu plan. Prepararla tarda unos minutos, más si el sitio es grande: te avisamos por correo cuando esté lista, y mientras tanto no cambia nada en tu sitio."
+
+#: src/Panel.php:534
+msgid "Progress of this step"
+msgstr "Progreso de este paso"
+
+#: src/Panel.php:539
+msgid "You can leave this page: we will email you when it is ready."
+msgstr "Puedes salir de esta página: te enviaremos un correo cuando esté lista."
+
+#: src/Panel.php:559
+msgid "Download"
+msgstr "Descargar"
+
+#. translators: %s: a date and time.
+#: src/Panel.php:568
+#, php-format
+msgid "These files are kept until %s, then deleted. A download that stops can be resumed."
+msgstr "Estos archivos se conservan hasta el %s y después se eliminan. Una descarga interrumpida puede reanudarse."
+
+#: src/Panel.php:573
+msgid "Prepare a fresh copy"
+msgstr "Preparar una copia nueva"
+
+#. translators: %d: how many more settings.
+#: src/Panel.php:592
+#, php-format
+msgid "and %d more"
+msgstr "y %d más"
+
+#: src/Panel.php:595
+#, php-format
+msgid "A setting that looks like a password or a key was left out of your database file, so nothing secret travels in it: %s. Please enter it again on your new host."
+msgid_plural "Some settings that look like passwords or keys were left out of your database file, so nothing secret travels in it: %s. Please enter them again on your new host."
+msgstr[0] "Se ha dejado fuera del archivo de base de datos un ajuste que parece una contraseña o una clave, para que no viaje nada secreto en él: %s. Vuelve a introducirlo en tu nuevo alojamiento."
+msgstr[1] "Se han dejado fuera del archivo de base de datos algunos ajustes que parecen contraseñas o claves, para que no viaje nada secreto en él: %s. Vuelve a introducirlos en tu nuevo alojamiento."
+
+#: src/Panel.php:615
+msgid "Try again"
+msgstr "Intentarlo de nuevo"
+
+#: src/Panel.php:751
+#: src/Panel.php:769
+msgid "You are not allowed to download this site."
+msgstr "No tienes permiso para descargar este sitio."
+
+#: src/Panel.php:766
+msgid "This page has expired. Reload it."
+msgstr "Esta página ha caducado. Vuelve a cargarla."

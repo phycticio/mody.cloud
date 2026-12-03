@@ -1,0 +1,184 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Domains 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-domains.php
+msgid "Mody Domains"
+msgstr ""
+
+#. Description of the plugin
+#: mody-domains.php
+msgid "Custom domains for a network's sites: a CNAME, DNS checks, certificates through Nginx Proxy Manager, and the Your domain section of the Mody dashboard."
+msgstr ""
+
+#. Author of the plugin
+#: mody-domains.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Domains.php:210
+msgid "That is not a domain name. Type it like www.yourshop.com."
+msgstr ""
+
+#: src/Domains.php:213
+msgid "That address is already part of Mody Cloud. Type your own domain."
+msgstr ""
+
+#: src/Domains.php:239
+msgid "This site cannot have its own domain."
+msgstr ""
+
+#: src/Domains.php:246
+msgid "This site already has a domain. Take it off first."
+msgstr ""
+
+#: src/Domains.php:251
+msgid "That domain is already used by another site."
+msgstr ""
+
+#: src/Domains.php:261
+#: src/Panel.php:197
+msgid "That did not work. Please try again."
+msgstr ""
+
+#. translators: %s: the record the member must add.
+#: src/Domains.php:287
+#, php-format
+msgid "Your domain does not point to us yet: it points somewhere else. Change its record to a CNAME to %s."
+msgstr ""
+
+#: src/Domains.php:288
+msgid "We cannot find your domain's record yet. DNS changes can take a few hours to show; we keep checking."
+msgstr ""
+
+#. translators: %s: the site's login page at its mody.cloud address.
+#: src/Domains.php:507
+#, php-format
+msgid "Super admins do not log in on a member's own domain. Log in at %s instead."
+msgstr ""
+
+#: src/Domains.php:599
+msgid "You cannot change this site's domain."
+msgstr ""
+
+#: src/Panel.php:47
+#: src/Panel.php:76
+msgid "Your domain"
+msgstr ""
+
+#: src/Panel.php:71
+msgid "Your site can answer at your own domain, such as www.yourshop.com. You buy the domain from any registrar, then point it to us here. Once it is live, your editor and wp-admin move to your domain too: you log in there, at your domain followed by /wp-login.php."
+msgstr ""
+
+#: src/Panel.php:78
+msgid "Use this domain"
+msgstr ""
+
+#: src/Panel.php:87
+msgid "Waiting for your domain to point to us"
+msgstr ""
+
+#: src/Panel.php:88
+msgid "Your domain points to us: setting up its secure certificate"
+msgstr ""
+
+#: src/Panel.php:89
+msgid "Live"
+msgstr ""
+
+#: src/Panel.php:90
+msgid "Stopped: see the reason below"
+msgstr ""
+
+#: src/Panel.php:96
+msgid "Domain"
+msgstr ""
+
+#: src/Panel.php:106
+msgid "Status"
+msgstr ""
+
+#. translators: %s: a time, such as "3 minutes".
+#: src/Panel.php:113
+#, php-format
+msgid "Last checked %s ago."
+msgstr ""
+
+#: src/Panel.php:121
+msgid "Why"
+msgstr ""
+
+#: src/Panel.php:129
+msgid "Point your domain to us"
+msgstr ""
+
+#: src/Panel.php:130
+msgid "At the company where you bought the domain, open its DNS settings and add this record (or change the one with the same name):"
+msgstr ""
+
+#: src/Panel.php:132
+msgid "Type"
+msgstr ""
+
+#: src/Panel.php:132
+msgid "Name"
+msgstr ""
+
+#: src/Panel.php:132
+msgid "Value"
+msgstr ""
+
+#: src/Panel.php:137
+msgid "We check every few minutes; changes can take a few hours to show everywhere. Once it points to us, we set up the secure certificate and your site goes live at your domain by itself."
+msgstr ""
+
+#: src/Panel.php:139
+msgid "This is a bare domain: many registrars allow a CNAME there only as \"ALIAS\", \"ANAME\" or \"CNAME flattening\". If yours does not, use the www address instead, and set your registrar to forward the bare domain to it."
+msgstr ""
+
+#. translators: 1: the custom domain, 2: the site's mody.cloud address.
+#: src/Panel.php:149
+#, php-format
+msgid "Your site answers at %1$s, with a secure certificate. Visitors who open %2$s are sent there. You keep logging in and editing at %2$s."
+msgstr ""
+
+#: src/Panel.php:163
+msgid "Try again"
+msgstr ""
+
+#: src/Panel.php:163
+msgid "Check now"
+msgstr ""
+
+#: src/Panel.php:166
+msgid "Take this domain off? Your site goes back to its mody.cloud address."
+msgstr ""
+
+#: src/Panel.php:169
+msgid "Take this domain off"
+msgstr ""
+
+#: src/Panel.php:199
+msgid "The domain is off. Your site answers at its mody.cloud address again."
+msgstr ""
+
+#: src/Panel.php:201
+msgid "Domain saved. Now point it to us as shown below."
+msgstr ""
+
+#: src/ProxyManager.php:240
+msgid "Certificates are not set up on this server yet."
+msgstr ""

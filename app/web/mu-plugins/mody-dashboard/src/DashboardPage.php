@@ -167,6 +167,7 @@ final class DashboardPage {
 		}
 		$info = require $asset;
 		wp_enqueue_script( self::BOARD_SCRIPT, $url, (array) ( $info['dependencies'] ?? array() ), (string) ( $info['version'] ?? '' ), true );
+		TextDomain::script( self::BOARD_SCRIPT );
 		wp_enqueue_style( 'dashicons' );
 		$analyst = function_exists( 'wp_ai_client_prompt' ) && function_exists( 'wp_has_ability' ) && wp_has_ability( Analyst::QUERY_ABILITY ) && wp_style_is( 'mody-agent-bubble', 'registered' ); // Only with Mody Agent: asking for a missing ability is a notice.
 		if ( $analyst ) {
@@ -1077,7 +1078,7 @@ final class DashboardPage {
 			<?php
 			echo esc_html(
 				sprintf(
-					/* translators: 1: space per site, such as 1 GB, 2: Mody's tokens a month, such as 5 million. */
+					/* translators: 1: space per site, such as 500 MB, 2: Mody's tokens a month, such as 5 million. */
 					__( 'Every site has the same: %1$s of space, every plugin in our market, the full Site Editor and its own Mody, with %2$s tokens a month. Prices in euros, VAT included.', 'mody_cloud' ),
 					size_format( (int) get_site_option( 'blog_upload_space', 1024 ) * MB_IN_BYTES ), // The network's space per site (Mody Storage sets it).
 					number_format_i18n( class_exists( Budget::class ) ? Budget::MONTH : 5000000 ) // Mody Agent's monthly tokens; the plan's number without it.

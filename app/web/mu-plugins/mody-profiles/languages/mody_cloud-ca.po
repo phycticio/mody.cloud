@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Profiles 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-profiles.php
+msgid "Mody Profiles"
+msgstr ""
+
+#. Description of the plugin
+#: mody-profiles.php
+msgid "Profile pictures stored on the site and initials for everyone else, no Gravatar; on a network, one profile per person, edited on the main site."
+msgstr "Fotos de perfil desades al lloc i inicials per a tots els altres, sense Gravatar; en una xarxa, un perfil per persona, que s'edita al lloc principal."
+
+#. Author of the plugin
+#: mody-profiles.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Avatars.php:215
+msgid "Initials (drawn on this site, no Gravatar)"
+msgstr "Inicials (dibuixades en aquest lloc, sense Gravatar)"
+
+#: src/Avatars.php:271
+msgid "Your picture on every site of this network. A JPEG, PNG, WebP or GIF image of at most 2 MB; a square one looks best."
+msgstr "La teva foto a tots els llocs d'aquesta xarxa. Una imatge JPEG, PNG, WebP o GIF de 2 MB com a màxim; una de quadrada queda millor."
+
+#: src/Avatars.php:272
+msgid "Your picture on this site. A JPEG, PNG, WebP or GIF image of at most 2 MB; a square one looks best."
+msgstr "La teva foto en aquest lloc. Una imatge JPEG, PNG, WebP o GIF de 2 MB com a màxim; una de quadrada queda millor."
+
+#: src/Avatars.php:273
+msgid "Upload a profile picture"
+msgstr "Puja una foto de perfil"
+
+#: src/Avatars.php:276
+msgid "Remove the picture (your initials are shown instead)"
+msgstr "Treure la foto (es mostraran les teves inicials en lloc seu)"
+
+#: src/Avatars.php:321
+msgid "The picture is larger than 2 MB."
+msgstr "La foto pesa més de 2 MB."
+
+#: src/Avatars.php:330
+#: src/Avatars.php:342
+msgid "The picture must be a JPEG, PNG, WebP or GIF image."
+msgstr "La foto ha de ser una imatge JPEG, PNG, WebP o GIF."
+
+#. translators: %s: pixels on a side.
+#: src/Avatars.php:337
+#, php-format
+msgid "The picture is too large: it can be up to %s pixels on a side."
+msgstr "La foto és massa gran: pot fer fins a %s píxels per costat."
+
+#: src/Avatars.php:355
+msgid "Profile picture"
+msgstr "Foto de perfil"
+
+#: src/NetworkProfile.php:129
+msgid "Profiles are changed on the main site."
+msgstr "Els perfils es canvien al lloc principal."

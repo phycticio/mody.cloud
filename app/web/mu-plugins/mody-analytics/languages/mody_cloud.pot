@@ -1,0 +1,118 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Analytics 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-analytics.php
+msgid "Mody Analytics"
+msgstr ""
+
+#. Description of the plugin
+#: mody-analytics.php
+msgid "Counts the site's visitors and page views without cookies, with nothing stored in the browser and no address kept."
+msgstr ""
+
+#. Author of the plugin
+#: mody-analytics.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Channels.php:76
+msgid "Direct"
+msgstr ""
+
+#: src/Channels.php:77
+msgid "Search engines"
+msgstr ""
+
+#: src/Channels.php:78
+msgid "Social media"
+msgstr ""
+
+#: src/Channels.php:79
+msgid "Other sites"
+msgstr ""
+
+#. translators: %s: a country.
+#: src/Geo/Locator.php:105
+#: src/Query.php:1302
+#: src/Query.php:1313
+msgid "Unknown"
+msgstr ""
+
+#: src/Query.php:1203
+#: src/Query.php:1282
+msgid "Other"
+msgstr ""
+
+#: src/Query.php:1261
+msgid "Visits"
+msgstr ""
+
+#: src/Query.php:1262
+msgid "Page views"
+msgstr ""
+
+#: src/Query.php:1263
+msgid "Pages per visit"
+msgstr ""
+
+#: src/Query.php:1264
+msgid "Single-page visits (%)"
+msgstr ""
+
+#: src/Query.php:1265
+msgid "Entries"
+msgstr ""
+
+#: src/Query.php:1266
+msgid "Exits"
+msgstr ""
+
+#: src/Query.php:1267
+msgid "Visits that reached the goal"
+msgstr ""
+
+#: src/Query.php:1268
+msgid "Conversion rate (%)"
+msgstr ""
+
+#: src/Query.php:1299
+msgid "Phone"
+msgstr ""
+
+#: src/Query.php:1300
+msgid "Tablet"
+msgstr ""
+
+#: src/Query.php:1301
+msgid "Computer"
+msgstr ""
+
+#: src/Query.php:1304
+msgid "Direct, or no source given"
+msgstr ""
+
+#. translators: %s: a country.
+#: src/Query.php:1313
+#, php-format
+msgid "Other places in %s"
+msgstr ""
+
+#. translators: 1: a city, 2: its country.
+#: src/Query.php:1317
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""

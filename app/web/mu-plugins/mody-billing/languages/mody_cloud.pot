@@ -1,0 +1,332 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Billing 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-billing.php
+msgid "Mody Billing"
+msgstr ""
+
+#. Description of the plugin
+#: mody-billing.php
+msgid "Paying for sites with a card through Mollie: the card, the charges per site, the withdrawal, cancel and resume, and read-only then deletion for unpaid accounts."
+msgstr ""
+
+#. Author of the plugin
+#: mody-billing.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Billing.php:218
+msgid "Terms of service"
+msgstr ""
+
+#: src/Billing.php:219
+msgid "Privacy policy"
+msgstr ""
+
+#. translators: 1: a site's price, 2: "a month" or "a year", 3: a date, 4: the card check's amount, 5: days.
+#: src/Billing.php:235
+#, php-format
+msgid "Each of my sites costs %1$s %2$s, VAT included, charged to this card from %3$s until I cancel. A card check of %4$s is charged now. I can cancel at the end of any period, and withdraw within %5$d days of my first payment to get it back in full."
+msgstr ""
+
+#: src/Billing.php:237
+msgid "a year"
+msgstr ""
+
+#: src/Billing.php:237
+msgid "a month"
+msgstr ""
+
+#: src/Billing.php:254
+msgid "This account has no plan."
+msgstr ""
+
+#: src/Billing.php:257
+#: src/Mollie.php:187
+msgid "Card payments are not available yet."
+msgstr ""
+
+#: src/Billing.php:260
+msgid "This account is closed."
+msgstr ""
+
+#: src/Billing.php:263
+#: src/Billing.php:376
+msgid "Too many tries. Please wait an hour and try again."
+msgstr ""
+
+#: src/Billing.php:277
+msgid "Mody Cloud: card check"
+msgstr ""
+
+#: src/Billing.php:301
+#: src/Billing.php:401
+msgid "That did not work. Please try again."
+msgstr ""
+
+#: src/Billing.php:309
+#: src/Billing.php:424
+#: src/Mollie.php:209
+msgid "The payment provider did not answer. Please try again in a moment."
+msgstr ""
+
+#. translators: 1: a site's price, 2: days.
+#: src/Billing.php:355
+#, php-format
+msgid "My site costs %1$s a month, VAT included, charged to this card now and every month until I cancel. I can cancel at the end of any month, and withdraw within %2$d days of this payment to get it back in full."
+msgstr ""
+
+#: src/Billing.php:405
+msgid "Mody Cloud: 1 site, first month"
+msgstr ""
+
+#. translators: 1: number of sites, 2: a date, 3: a date.
+#: src/Billing.php:697
+#, php-format
+msgid "Mody Cloud: %1$d site, %2$s to %3$s"
+msgid_plural "Mody Cloud: %1$d sites, %2$s to %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Billing.php:771
+msgid "The 14 days to withdraw are over."
+msgstr ""
+
+#: src/Billing.php:774
+msgid "Mody Cloud: withdrawal"
+msgstr ""
+
+#: src/Billing.php:853
+msgid "There is nothing to cancel."
+msgstr ""
+
+#: src/Billing.php:860
+msgid "Mody Cloud: your plan ends soon"
+msgstr ""
+
+#. translators: 1: a date, 2: days, 3: Plan & billing's address.
+#: src/Billing.php:863
+#, php-format
+msgid ""
+"You have cancelled. Nothing more will be charged, and your plan ends on %1$s. After that your site is read-only for %2$d days, then deleted: download it before then if you want to keep it. Changed your mind? Use Keep my plan on Plan & billing before that date:\n"
+"%3$s"
+msgstr ""
+
+#: src/Billing.php:882
+msgid "There is no cancellation to undo."
+msgstr ""
+
+#: src/Billing.php:933
+msgid "Mody Cloud: your plan has ended"
+msgstr ""
+
+#. translators: 1: days, 2: Plan & billing's address.
+#: src/Billing.php:936
+#, php-format
+msgid ""
+"Your plan has ended, as you asked, and nothing more will be charged. Your site stays online, read-only, for %1$d days, then it is deleted: download it before then if you want to keep it. To keep it online, add a card on Plan & billing:\n"
+"%2$s"
+msgstr ""
+
+#. translators: %s: the member's name.
+#: src/Billing.php:1085
+#: src/Lifecycle.php:283
+#: src/Lifecycle.php:305
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: 1: the terms, 2: Plan & billing's address, 3: days, 4: who sells.
+#: src/Billing.php:1100
+#, php-format
+msgid ""
+"Your card is added. What you agreed to:\n"
+"\n"
+"%1$s\n"
+"\n"
+"Your plan and payments: %2$s\n"
+"\n"
+"Your right to withdraw: within %3$d days of your first payment you can withdraw from the contract, without giving a reason, and get that payment back in full. Use the Withdraw button on your Plan & billing page, or reply to this email. If you prefer, you can use this form:\n"
+"\n"
+"To %4$s: I hereby give notice that I withdraw from my contract for the Mody Cloud service. Ordered on: [date]. Name: [your name]. Email of the account: [email]. Date: [date]."
+msgstr ""
+
+#. translators: %s: the terms of service's address.
+#: src/Billing.php:1108
+#, php-format
+msgid "The full terms of service: %s"
+msgstr ""
+
+#: src/Billing.php:1110
+msgid "Mody Cloud: your card is added"
+msgstr ""
+
+#. translators: 1: an amount, 2: number of sites, 3: a date, 4: a date, 5: Plan & billing's address.
+#: src/Billing.php:1122
+#, php-format
+msgid ""
+"We charged %1$s to your card for %2$d site, from %3$s to %4$s, VAT included. Thank you.\n"
+"\n"
+"Your plan and payments: %5$s"
+msgid_plural ""
+"We charged %1$s to your card for %2$d sites, from %3$s to %4$s, VAT included. Thank you.\n"
+"\n"
+"Your plan and payments: %5$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Billing.php:1129
+msgid "Mody Cloud: payment received"
+msgstr ""
+
+#. translators: 1: an amount, 2: days, 3: Plan & billing's address.
+#: src/Billing.php:1141
+#, php-format
+msgid ""
+"We could not charge %1$s to your card. We will try again every day. Your sites stay online, but you cannot change them until a payment goes through; after %2$d days without one, they are deleted. You can add another card, or download your site, here:\n"
+"%3$s"
+msgstr ""
+
+#: src/Billing.php:1146
+msgid "Mody Cloud: your payment did not go through"
+msgstr ""
+
+#. translators: 1: days, 2: Plan & billing's address.
+#: src/Billing.php:1157
+#, php-format
+msgid ""
+"Your free months have ended, and there is no card on your account. Your site stays online, but you cannot change it until you add a card; after %1$d days without one, it is deleted. Add your card, or download your site, here:\n"
+"%2$s"
+msgstr ""
+
+#: src/Billing.php:1161
+msgid "Mody Cloud: add a card to keep your site"
+msgstr ""
+
+#. translators: 1: a date, 2: a site's monthly price, 3: a site's yearly price, 4: days, 5: Plan & billing's address.
+#: src/Billing.php:1173
+#, php-format
+msgid ""
+"Your site is free until %1$s. To keep it after that, add a card: %2$s a month or %3$s a year per site, VAT included, charged from that day. Without a card, your site becomes read-only and is deleted %4$d days later.\n"
+"\n"
+"Add your card: %5$s"
+msgstr ""
+
+#: src/Billing.php:1180
+msgid "Mody Cloud: your free months end soon"
+msgstr ""
+
+#. translators: 1: a date, 2: a date, 3: Plan & billing's address.
+#: src/Billing.php:1193
+#, php-format
+msgid ""
+"The card on your account expires on %1$s, before your next payment on %2$s. Please add another card, so the payment goes through and your site stays as it is:\n"
+"%3$s"
+msgstr ""
+
+#: src/Billing.php:1199
+msgid "Mody Cloud: your card expires before your next payment"
+msgstr ""
+
+#. translators: 1: an amount, 2: Plan & billing's address.
+#: src/Billing.php:1211
+#, php-format
+msgid ""
+"We have refunded %1$s to your card; banks take a few days to show it. Your plan is unchanged.\n"
+"\n"
+"Your plan and payments: %2$s"
+msgstr ""
+
+#: src/Billing.php:1215
+msgid "Mody Cloud: a refund is on its way"
+msgstr ""
+
+#. translators: 1: an amount, 2: days, 3: Plan & billing's address.
+#: src/Billing.php:1227
+#, php-format
+msgid ""
+"Your card's bank took back a payment of %1$s, so that period is unpaid again, and we removed the card from your account. Your site stays online, but you cannot change it until you pay with a card; after %2$d days without a payment it is deleted. If this was a mistake, add a card here and the period is charged again:\n"
+"%3$s"
+msgstr ""
+
+#: src/Billing.php:1232
+msgid "Mody Cloud: your bank took a payment back"
+msgstr ""
+
+#. translators: 1: an amount, 2: days, 3: Plan & billing's address.
+#: src/Billing.php:1244
+#, php-format
+msgid ""
+"You have withdrawn from your contract. %1$s goes back to your card; banks take a few days to show it. Nothing more will be charged. Your site stays online, read-only, for %2$d days, then it is deleted: download it first if you want to keep it.\n"
+"%3$s"
+msgstr ""
+
+#: src/Billing.php:1249
+msgid "Mody Cloud: you have withdrawn"
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Lifecycle.php:159
+#, php-format
+msgid "Your plan has ended, so this site is read-only. It will be deleted on %s: download it before then, or add a card on Plan & billing to keep it."
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Lifecycle.php:161
+#, php-format
+msgid "This site is read-only: its owner's plan has ended. It will be deleted on %s."
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Lifecycle.php:165
+#, php-format
+msgid "This site is read-only until a payment goes through. Add or update your card on Plan & billing, or download your site: without a payment it will be deleted on %s."
+msgstr ""
+
+#. translators: %s: a date.
+#: src/Lifecycle.php:167
+#, php-format
+msgid "This site is read-only until its owner's payment goes through. Without one, it will be deleted on %s."
+msgstr ""
+
+#: src/Lifecycle.php:179
+msgid "Plan & billing"
+msgstr ""
+
+#: src/Lifecycle.php:281
+msgid "Mody Cloud: your sites are deleted"
+msgstr ""
+
+#. translators: %s: the member's name.
+#: src/Lifecycle.php:283
+msgid "Your sites have been deleted, 60 days after your plan ended or your payment failed, as we told you. Thank you for having been with us."
+msgstr ""
+
+#: src/Lifecycle.php:303
+msgid "Mody Cloud: your sites will be deleted in a week"
+msgstr ""
+
+#. translators: 1: a date, 2: the download page, 3: Plan & billing.
+#: src/Lifecycle.php:307
+#, php-format
+msgid ""
+"Your sites will be deleted on %1$s. To keep a copy, download them now:\n"
+"%2$s\n"
+"\n"
+"To keep them online instead, add a card on Plan & billing:\n"
+"%3$s"
+msgstr ""

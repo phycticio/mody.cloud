@@ -1,0 +1,184 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Domains 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-domains.php
+msgid "Mody Domains"
+msgstr ""
+
+#. Description of the plugin
+#: mody-domains.php
+msgid "Custom domains for a network's sites: a CNAME, DNS checks, certificates through Nginx Proxy Manager, and the Your domain section of the Mody dashboard."
+msgstr "Dominis propis per als llocs d'una xarxa: un CNAME, comprovacions de DNS, certificats amb Nginx Proxy Manager i la secció El teu domini del Tauler de Mody."
+
+#. Author of the plugin
+#: mody-domains.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Domains.php:210
+msgid "That is not a domain name. Type it like www.yourshop.com."
+msgstr "Això no és un nom de domini. Escriu-lo així: www.yourshop.com."
+
+#: src/Domains.php:213
+msgid "That address is already part of Mody Cloud. Type your own domain."
+msgstr "Aquesta adreça ja forma part de Mody Cloud. Escriu el teu propi domini."
+
+#: src/Domains.php:239
+msgid "This site cannot have its own domain."
+msgstr "Aquest lloc no pot tenir un domini propi."
+
+#: src/Domains.php:246
+msgid "This site already has a domain. Take it off first."
+msgstr "Aquest lloc ja té un domini. Treu-lo primer."
+
+#: src/Domains.php:251
+msgid "That domain is already used by another site."
+msgstr "Aquest domini ja el fa servir un altre lloc."
+
+#: src/Domains.php:261
+#: src/Panel.php:197
+msgid "That did not work. Please try again."
+msgstr "Això no ha funcionat. Torna-ho a provar."
+
+#. translators: %s: the record the member must add.
+#: src/Domains.php:287
+#, php-format
+msgid "Your domain does not point to us yet: it points somewhere else. Change its record to a CNAME to %s."
+msgstr "El teu domini encara no apunta cap a nosaltres: apunta a un altre lloc. Canvia'n el registre a un CNAME cap a %s."
+
+#: src/Domains.php:288
+msgid "We cannot find your domain's record yet. DNS changes can take a few hours to show; we keep checking."
+msgstr "Encara no trobem el registre del teu domini. Els canvis de DNS poden tardar unes hores a veure's; continuem comprovant."
+
+#. translators: %s: the site's login page at its mody.cloud address.
+#: src/Domains.php:507
+#, php-format
+msgid "Super admins do not log in on a member's own domain. Log in at %s instead."
+msgstr "Els superadministradors no entren al domini propi d'un membre. Entra a %s."
+
+#: src/Domains.php:599
+msgid "You cannot change this site's domain."
+msgstr "No pots canviar el domini d'aquest lloc."
+
+#: src/Panel.php:47
+#: src/Panel.php:76
+msgid "Your domain"
+msgstr "El teu domini"
+
+#: src/Panel.php:71
+msgid "Your site can answer at your own domain, such as www.yourshop.com. You buy the domain from any registrar, then point it to us here. Once it is live, your editor and wp-admin move to your domain too: you log in there, at your domain followed by /wp-login.php."
+msgstr "El teu lloc pot respondre al teu propi domini, com ara www.yourshop.com. Compres el domini a qualsevol registrador i després l'apuntes cap a nosaltres des d'aquí. Quan estigui actiu, el teu editor i wp-admin també passen al teu domini: hi entres allà, al teu domini seguit de /wp-login.php."
+
+#: src/Panel.php:78
+msgid "Use this domain"
+msgstr "Fes servir aquest domini"
+
+#: src/Panel.php:87
+msgid "Waiting for your domain to point to us"
+msgstr "Esperant que el teu domini apunti cap a nosaltres"
+
+#: src/Panel.php:88
+msgid "Your domain points to us: setting up its secure certificate"
+msgstr "El teu domini apunta cap a nosaltres: configurant el seu certificat segur"
+
+#: src/Panel.php:89
+msgid "Live"
+msgstr "En línia"
+
+#: src/Panel.php:90
+msgid "Stopped: see the reason below"
+msgstr "Aturat: mira el motiu més avall"
+
+#: src/Panel.php:96
+msgid "Domain"
+msgstr "Domini"
+
+#: src/Panel.php:106
+msgid "Status"
+msgstr "Estat"
+
+#. translators: %s: a time, such as "3 minutes".
+#: src/Panel.php:113
+#, php-format
+msgid "Last checked %s ago."
+msgstr "Última comprovació fa %s."
+
+#: src/Panel.php:121
+msgid "Why"
+msgstr "Motiu"
+
+#: src/Panel.php:129
+msgid "Point your domain to us"
+msgstr "Apunta el teu domini cap a nosaltres"
+
+#: src/Panel.php:130
+msgid "At the company where you bought the domain, open its DNS settings and add this record (or change the one with the same name):"
+msgstr "A l'empresa on vas comprar el domini, obre'n la configuració de DNS i afegeix aquest registre (o canvia el que tingui el mateix nom):"
+
+#: src/Panel.php:132
+msgid "Type"
+msgstr "Tipus"
+
+#: src/Panel.php:132
+msgid "Name"
+msgstr "Nom"
+
+#: src/Panel.php:132
+msgid "Value"
+msgstr "Valor"
+
+#: src/Panel.php:137
+msgid "We check every few minutes; changes can take a few hours to show everywhere. Once it points to us, we set up the secure certificate and your site goes live at your domain by itself."
+msgstr "Ho comprovem cada pocs minuts; els canvis poden tardar unes hores a veure's a tot arreu. Quan apunti cap a nosaltres, configurem el certificat segur i el teu lloc s'activa al teu domini per si sol."
+
+#: src/Panel.php:139
+msgid "This is a bare domain: many registrars allow a CNAME there only as \"ALIAS\", \"ANAME\" or \"CNAME flattening\". If yours does not, use the www address instead, and set your registrar to forward the bare domain to it."
+msgstr "Aquest és un domini arrel (sense www): molts registradors només hi permeten un CNAME com a «ALIAS», «ANAME» o «CNAME flattening». Si el teu no ho permet, fes servir en lloc seu l'adreça amb www i configura el teu registrador perquè redirigeixi el domini arrel cap a aquesta."
+
+#. translators: 1: the custom domain, 2: the site's mody.cloud address.
+#: src/Panel.php:149
+#, php-format
+msgid "Your site answers at %1$s, with a secure certificate. Visitors who open %2$s are sent there. You keep logging in and editing at %2$s."
+msgstr "El teu lloc respon a %1$s, amb certificat segur. Els visitants que obren %2$s són enviats allà. Continues entrant i editant a %2$s."
+
+#: src/Panel.php:163
+msgid "Try again"
+msgstr "Torna-ho a provar"
+
+#: src/Panel.php:163
+msgid "Check now"
+msgstr "Comprova ara"
+
+#: src/Panel.php:166
+msgid "Take this domain off? Your site goes back to its mody.cloud address."
+msgstr "Treure aquest domini? El teu lloc torna a la seva adreça de mody.cloud."
+
+#: src/Panel.php:169
+msgid "Take this domain off"
+msgstr "Treu aquest domini"
+
+#: src/Panel.php:199
+msgid "The domain is off. Your site answers at its mody.cloud address again."
+msgstr "S'ha tret el domini. El teu lloc torna a respondre a la seva adreça de mody.cloud."
+
+#: src/Panel.php:201
+msgid "Domain saved. Now point it to us as shown below."
+msgstr "Domini desat. Ara apunta'l cap a nosaltres tal com s'indica a sota."
+
+#: src/ProxyManager.php:240
+msgid "Certificates are not set up on this server yet."
+msgstr "Els certificats encara no estan configurats en aquest servidor."

@@ -157,6 +157,13 @@ foreach ( array( 'mody_cloud', 'default' ) as $domain ) {
 }
 // Core's own words a block's styles ask for, not the signup's.
 $not_ours = array( 'Small', 'Medium', 'Large', '%sX-Small', '%sX-Large' );
+// In a language WordPress has (Spanish and Catalan), the signup switches WordPress to it, so the
+// other Mody plugins' own files answer too (Mody Security's messages; tickets/spanish-by-default.md, part 5).
+foreach ( array_intersect( SignupLanguage::LOCALES, get_available_languages() ) as $locale ) {
+	foreach ( glob( WPMU_PLUGIN_DIR . "/mody-*/languages/mody_cloud-{$locale}.l10n.php" ) as $path ) {
+		$files['mody_cloud'][ $locale ] = ( $files['mody_cloud'][ $locale ] ?? array() ) + (array) ( ( include $path )['messages'] ?? array() );
+	}
+}
 foreach ( SignupLanguage::LOCALES as $locale ) {
 	$missing = array();
 	foreach ( $asked as $domain => $texts ) {

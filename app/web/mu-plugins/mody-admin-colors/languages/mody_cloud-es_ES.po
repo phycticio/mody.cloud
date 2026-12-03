@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Admin Colors 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-admin-colors.php
+msgid "Mody Admin Colors"
+msgstr ""
+
+#. Description of the plugin
+#: mody-admin-colors.php
+msgid "Ocean as every user's wp-admin color scheme unless they choose another."
+msgstr "Océano como esquema de color de wp-admin de todos los usuarios, salvo que elijan otro."
+
+#. Author of the plugin
+#: mody-admin-colors.php
+msgid "Mody Cloud"
+msgstr ""

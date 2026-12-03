@@ -35,9 +35,10 @@ Start from the "Where to work" table in `AGENTS.md`: each row names its tests. T
 | Gating, locks, updates | `gating-test`, `updates-test`, `member-plugins-test`, `ai-plugin-lockdown-test` |
 | Theme, styles, palette | `style-variations-test`, `site-styles-test`, `gradients-test`, `font-library-test`, plus a JSON parse of `theme.json` |
 | Export (Take your site with you) | `export-*-test.php` and `export-portable-test.sh` |
+| Any text members read (a `__()` added or changed), languages | `./scripts/i18n.sh mody-<name>` first, then `mody-translations-test` (Mody's screens in Spanish and Catalan), `signup-languages-test`, `language-packs-test`, `languages-test` |
 | Anything broad (a refactor across plugins) | the whole suite, offline (below) |
 
-**Known failures** that also fail on `main` (2026-11-17, `tickets/independent-mody-plugins.md`): `wizard-test` (1), `agent-template-test` (3), `editor-navigation-test` (4), because of the local main site's content. Report them as pre-existing, not as regressions; anything else that fails is new until proven otherwise.
+**Known failures** that also fail on `main` (updated 2026-12-02): `wizard-test` (1, the preview's header: next-steps' tech debt); `agent-template-test` and `editor-navigation-test` were fixed on 2026-11-27 (#54). Report them as pre-existing, not as regressions; anything else that fails is new until proven otherwise.
 
 ## The whole suite, offline
 

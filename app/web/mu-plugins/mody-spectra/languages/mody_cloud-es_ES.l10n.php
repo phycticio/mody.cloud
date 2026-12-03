@@ -1,0 +1,2 @@
+<?php
+return ['domain'=>'mody_cloud','plural-forms'=>'nplurals=2; plural=n != 1;','language'=>'es_ES','project-id-version'=>'Mody Spectra 1.0.0','pot-creation-date'=>'','po-revision-date'=>'YEAR-MO-DA HO:MI+ZONE','x-generator'=>'WP-CLI 2.12.0','messages'=>['Spectra\'s blocks without anything that connects outside Europe: no Google Maps, Google Fonts, AI design library or telemetry.'=>'Los bloques de Spectra sin nada que se conecte fuera de Europa: sin Google Maps, Google Fonts, biblioteca de diseño con IA ni telemetría.']];

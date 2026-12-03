@@ -1,0 +1,1100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Dashboard 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: src/analytics-board.js:124
+#: src/analytics-chat.js:200
+msgid "Undo"
+msgstr "Desfés"
+
+#: src/analytics-board.js:132
+msgid "Dismiss"
+msgstr "Descarta"
+
+#. translators: 1: a signed percentage, such as +12, 2: the period compared with, such as March 2026.
+#: src/analytics-board.js:253
+#, js-format
+msgid "%1$s%% on %2$s"
+msgstr "%1$s%% respecte a %2$s"
+
+#. translators: %s: a signed percentage, such as +12.
+#: src/analytics-board.js:256
+#: src/DashboardPage.php:1368
+#, js-format,php-format
+msgid "%s%% on the period before"
+msgstr "%s%% respecte al període anterior"
+
+#: src/analytics-board.js:303
+#: src/DashboardPage.php:1450
+msgid "Nothing yet"
+msgstr "Encara res"
+
+#: src/analytics-board.js:343
+#: src/DashboardPage.php:533
+msgid "Nothing yet: journeys show when visits see more than one page."
+msgstr "Encara res: els recorreguts apareixen quan les visites veuen més d'una pàgina."
+
+#: src/analytics-board.js:373
+#: src/DashboardPage.php:541
+msgid "then"
+msgstr "després"
+
+#: src/analytics-board.js:381
+#: src/DashboardPage.php:547
+msgid "more"
+msgstr "més"
+
+#. translators: 1: a weekday, 2: an hour such as 14:00, 3: a number, 4: what it counts.
+#: src/analytics-board.js:459
+#, js-format
+msgid "%1$s %2$s: %3$s %4$s"
+msgstr "%1$s %2$s: %3$s %4$s"
+
+#: src/analytics-board.js:471
+msgid "Fewer"
+msgstr "Menys"
+
+#: src/analytics-board.js:477
+msgid "More"
+msgstr "Més"
+
+#. translators: 1: visits, 2: a percentage of the first step.
+#: src/analytics-board.js:610
+#, js-format
+msgid "%1$s visits · %2$s%%"
+msgstr "%1$s visites · %2$s%%"
+
+#. translators: 1: visits lost between two steps, 2: their percentage.
+#: src/analytics-board.js:633
+#, js-format
+msgid "−%1$s left here (%2$s%%)"
+msgstr "−%1$s abandonen aquí (%2$s%%)"
+
+#: src/analytics-board.js:680
+msgid "Download CSV"
+msgstr "Descarrega el CSV"
+
+#. translators: %s: the chart's title.
+#: src/analytics-board.js:748
+#, js-format
+msgid "%s. The numbers are in the table below."
+msgstr "%s. Els números són a la taula de sota."
+
+#: src/analytics-board.js:764
+msgid "Other"
+msgstr "Altres"
+
+#. translators: 1: what is counted, such as Visits, 2: the period compared with.
+#: src/analytics-board.js:805
+#, js-format
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/analytics-board.js:1026
+#: src/DashboardPage.php:1422
+msgid "Show as a table"
+msgstr "Mostra com a taula"
+
+#: src/analytics-board.js:1053
+msgid "Drag to move"
+msgstr "Arrossega per moure"
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1076
+#, js-format
+msgid "Move “%s” earlier"
+msgstr "Mou “%s” abans"
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1078
+#, js-format
+msgid "Move “%s” later"
+msgstr "Mou “%s” després"
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1080
+#, js-format
+msgid "Remove “%s”"
+msgstr "Elimina “%s”"
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1083
+#, js-format
+msgid "Ask Mody about “%s”"
+msgstr "Pregunta a Mody sobre “%s”"
+
+#: src/analytics-board.js:1100
+msgid "This chart could not be counted."
+msgstr "Aquest gràfic no s'ha pogut calcular."
+
+#: src/analytics-board.js:1137
+msgid "The default board."
+msgstr "El tauler per defecte."
+
+#: src/analytics-board.js:1138
+msgid "This site’s board."
+msgstr "El tauler d'aquest lloc."
+
+#: src/analytics-board.js:1146
+msgid "Undo the last change"
+msgstr "Desfés l'últim canvi"
+
+#: src/analytics-board.js:1156
+msgid "Back to the default board"
+msgstr "Torna al tauler per defecte"
+
+#: src/analytics-board.js:1172
+msgid "No charts. Go back to the default board to start again."
+msgstr "No hi ha gràfics. Torna al tauler per defecte per començar de nou."
+
+#: src/analytics-board.js:1262
+msgid "Mody is changing the board. Wait for the reply."
+msgstr "Mody està canviant el tauler. Espera la resposta."
+
+#: src/analytics-board.js:1307
+#: src/analytics-chat.js:226
+msgid "That did not work. Try again."
+msgstr "Això no ha funcionat. Torna-ho a provar."
+
+#. translators: %s: a chart's title.
+#: src/analytics-board.js:1364
+#, js-format
+msgid "About “%s”:"
+msgstr "Sobre “%s”:"
+
+#: src/analytics-chat.js:77
+#: src/analytics-chat.js:84
+#: src/analytics-chat.js:145
+msgid "Ask Mody about your visitors"
+msgstr "Pregunta a Mody pels teus visitants"
+
+#: src/analytics-chat.js:89
+msgid "New conversation"
+msgstr "Nova conversa"
+
+#: src/analytics-chat.js:94
+msgid "Close"
+msgstr "Tanca"
+
+#: src/analytics-chat.js:101
+msgid "Make visits per day a line chart"
+msgstr "Converteix les visites per dia en un gràfic de línies"
+
+#: src/analytics-chat.js:102
+msgid "Add a donut of devices for the last 7 days"
+msgstr "Afegeix un gràfic d'anell amb els dispositius dels darrers 7 dies"
+
+#: src/analytics-chat.js:103
+msgid "Which pages do visits from search engines open first?"
+msgstr "Quines pàgines obren primer les visites que arriben des dels motors de cerca?"
+
+#: src/analytics-chat.js:107
+msgid "Show the busiest hours"
+msgstr "Mostra les hores de més activitat"
+
+#: src/analytics-chat.js:119
+msgid "Your message"
+msgstr "El teu missatge"
+
+#: src/analytics-chat.js:126
+msgid "Ask about your visitors, or describe a chart…"
+msgstr "Pregunta pels teus visitants o descriu un gràfic…"
+
+#: src/analytics-chat.js:134
+msgid "Send"
+msgstr "Envia"
+
+#: src/analytics-chat.js:175
+msgid "You"
+msgstr "Tu"
+
+#: src/analytics-chat.js:217
+msgid "Undone"
+msgstr "Desfet"
+
+#: src/analytics-chat.js:281
+msgid "Counting…"
+msgstr "Comptant…"
+
+#: src/analytics-chat.js:311
+#: src/Analyst.php:414
+msgid "Mody is not available right now. Please try again in a moment."
+msgstr "Mody no està disponible ara mateix. Torna-ho a provar d'aquí a un moment."
+
+#: src/analytics-chat.js:399
+msgid "Undo is off: the board changed since"
+msgstr "Desfés ja no està disponible: el tauler ha canviat des d'aleshores"
+
+#. Plugin Name of the plugin
+#: mody-dashboard.php
+msgid "Mody Dashboard"
+msgstr ""
+
+#. Description of the plugin
+#: mody-dashboard.php
+msgid "Every site's Dashboard: the site at a glance, its visitors on a board of charts, Mody's work, and the account's sites and plan; other Mody plugins add their own sections."
+msgstr "El Tauler de cada lloc: el lloc d'un cop d'ull, els seus visitants en un tauler de gràfics, la feina de Mody i els llocs i el pla del compte; altres extensions de Mody afegeixen les seves pròpies seccions."
+
+#. Author of the plugin
+#: mody-dashboard.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Analyst.php:189
+msgid "Count visitors"
+msgstr ""
+
+#: src/Analyst.php:222
+msgid "Change the analytics board"
+msgstr ""
+
+#: src/Analyst.php:367
+msgid "Ask me about your visitors, or tell me which chart you would like."
+msgstr "Pregunta'm pels teus visitants o digues-me quin gràfic voldries."
+
+#: src/Analyst.php:381
+msgid "I changed the board."
+msgstr "He canviat el tauler."
+
+#: src/Analyst.php:382
+msgid "I could not finish this. Please try again, or say it differently."
+msgstr "No ho he pogut acabar. Torna-ho a provar o digues-ho d'una altra manera."
+
+#: src/Analyst.php:402
+msgid "This took too long and was stopped. Please try again."
+msgstr "Això ha trigat massa i s'ha aturat. Torna-ho a provar."
+
+#: src/Analyst.php:514
+msgid "Mody stopped before finishing, but the board may already have changed."
+msgstr "Mody s'ha aturat abans d'acabar, però pot ser que el tauler ja hagi canviat."
+
+#: src/Analyst.php:814
+msgid "Mody is still answering your previous message. Please wait for it to finish."
+msgstr "Mody encara està responent al teu missatge anterior. Espera que acabi."
+
+#: src/Board.php:123
+#: src/DashboardPage.php:485
+#: src/DashboardPage.php:497
+#: src/DashboardPage.php:498
+#: src/DashboardPage.php:501
+#: src/DashboardPage.php:507
+#: src/DashboardPage.php:531
+#: src/DashboardPage.php:819
+#: src/DashboardPage.php:829
+#: src/DashboardPage.php:1424
+msgid "Visits"
+msgstr "Visites"
+
+#: src/Board.php:124
+#: src/DashboardPage.php:486
+#: src/DashboardPage.php:820
+#: src/DashboardPage.php:830
+#: src/DashboardPage.php:1424
+msgid "Page views"
+msgstr "Pàgines vistes"
+
+#: src/Board.php:125
+#: src/DashboardPage.php:487
+#: src/DashboardPage.php:821
+msgid "Pages per visit"
+msgstr "Pàgines per visita"
+
+#: src/Board.php:126
+#: src/DashboardPage.php:488
+msgid "Single-page visits"
+msgstr "Visites d'una sola pàgina"
+
+#: src/Board.php:129
+#: src/DashboardPage.php:1404
+msgid "Visits per day"
+msgstr "Visites per dia"
+
+#: src/Board.php:140
+#: src/DashboardPage.php:531
+msgid "Journeys"
+msgstr "Recorreguts"
+
+#: src/Board.php:149
+#: src/DashboardPage.php:386
+#: src/DashboardPage.php:496
+msgid "Pages"
+msgstr "Pàgines"
+
+#: src/Board.php:150
+#: src/DashboardPage.php:497
+msgid "Entry pages"
+msgstr "Pàgines d'entrada"
+
+#: src/Board.php:151
+#: src/DashboardPage.php:498
+msgid "Exit pages"
+msgstr "Pàgines de sortida"
+
+#: src/Board.php:152
+#: src/DashboardPage.php:500
+msgid "Sources"
+msgstr "Orígens"
+
+#: src/Board.php:153
+#: src/DashboardPage.php:506
+msgid "Devices"
+msgstr "Dispositius"
+
+#: src/Board.php:154
+msgid "Countries"
+msgstr "Països"
+
+#: src/Board.php:155
+msgid "Cities"
+msgstr "Ciutats"
+
+#. translators: %d: a number of days.
+#: src/Board.php:473
+#, php-format
+msgid "Last %d days"
+msgstr "Darrers %d dies"
+
+#: src/Board.php:600
+msgid "The board changed after this reply, so this Undo would undo something else. Use “Undo the last change” on the board."
+msgstr "El tauler ha canviat després d'aquesta resposta, així que aquest Desfés desfaria una altra cosa. Fes servir “Desfés l'últim canvi” al tauler."
+
+#. translators: %s: a chart's title.
+#: src/Board.php:644
+#, php-format
+msgid "You removed “%s”."
+msgstr "Has eliminat “%s”."
+
+#. translators: 1: a chart's title, 2: its position, 3: the number of charts.
+#: src/Board.php:651
+#, php-format
+msgid "You moved “%1$s” to position %2$d of %3$d."
+msgstr "Has mogut “%1$s” a la posició %2$d de %3$d."
+
+#: src/Board.php:653
+msgid "You went back to the default board."
+msgstr "Has tornat al tauler per defecte."
+
+#: src/Board.php:655
+msgid "You undid the last change to the board."
+msgstr "Has desfet l'últim canvi del tauler."
+
+#: src/DashboardPage.php:199
+msgid "Overview"
+msgstr "Resum"
+
+#: src/DashboardPage.php:201
+msgid "Visitors"
+msgstr "Visitants"
+
+#: src/DashboardPage.php:204
+msgid "Mody's work"
+msgstr "La feina de Mody"
+
+#: src/DashboardPage.php:207
+msgid "Your sites"
+msgstr "Els teus llocs"
+
+#: src/DashboardPage.php:208
+#: src/DashboardPage.php:734
+msgid "Plan & billing"
+msgstr "Pla i facturació"
+
+#: src/DashboardPage.php:208
+#: src/DashboardPage.php:734
+#: src/DashboardPage.php:931
+#: src/DashboardPage.php:990
+msgid "Your plan"
+msgstr "El teu pla"
+
+#: src/DashboardPage.php:248
+msgid "Dashboard sections"
+msgstr "Seccions del Tauler"
+
+#: src/DashboardPage.php:268
+msgid "Period"
+msgstr "Període"
+
+#. translators: %d: a number of days.
+#: src/DashboardPage.php:274
+#, php-format
+msgid "%d days"
+msgstr "%d dies"
+
+#: src/DashboardPage.php:285
+msgid "Work in progress"
+msgstr "Feina en curs"
+
+#: src/DashboardPage.php:333
+msgid "The site"
+msgstr "El lloc"
+
+#: src/DashboardPage.php:339
+msgid "(no name yet)"
+msgstr "(encara sense nom)"
+
+#: src/DashboardPage.php:346
+msgid "Visit site"
+msgstr "Visita el lloc"
+
+#: src/DashboardPage.php:348
+#: src/DashboardPage.php:789
+msgid "Edit site"
+msgstr "Edita el lloc"
+
+#: src/DashboardPage.php:351
+msgid "Download your site"
+msgstr "Descarrega el teu lloc"
+
+#: src/DashboardPage.php:376
+msgid "Search engines"
+msgstr "Motors de cerca"
+
+#: src/DashboardPage.php:379
+msgid "Visible: search engines may list the site."
+msgstr "Visible: els motors de cerca poden mostrar el lloc als seus resultats."
+
+#: src/DashboardPage.php:379
+msgid "Hidden: search engines are asked not to list the site."
+msgstr "Ocult: es demana als motors de cerca que no mostrin el lloc."
+
+#: src/DashboardPage.php:381
+msgid "Change"
+msgstr "Canvia"
+
+#. translators: 1: published pages, 2: draft pages.
+#. translators: 1: published posts, 2: draft posts.
+#: src/DashboardPage.php:390
+#: src/DashboardPage.php:402
+#, php-format
+msgid "%1$s published, %2$s drafts"
+msgstr "%1$s publicades, %2$s esborranys"
+
+#: src/DashboardPage.php:393
+#: src/DashboardPage.php:405
+msgid "See them"
+msgstr "Veure-les"
+
+#: src/DashboardPage.php:398
+msgid "Posts"
+msgstr "Entrades"
+
+#: src/DashboardPage.php:411
+msgid "Storage"
+msgstr "Espai"
+
+#: src/DashboardPage.php:421
+msgid "Your brand"
+msgstr "La teva marca"
+
+#. translators: 1: sections filled in, 2: all sections.
+#: src/DashboardPage.php:425
+#, php-format
+msgid "%1$d of %2$d sections filled in. Mody reads them with every request."
+msgstr "%1$d de %2$d seccions omplertes. Mody les llegeix amb cada petició."
+
+#: src/DashboardPage.php:427
+msgid "Fill in"
+msgstr "Omple"
+
+#: src/DashboardPage.php:427
+msgid "Open"
+msgstr "Obre"
+
+#: src/DashboardPage.php:433
+msgid "Created"
+msgstr "Creat"
+
+#. translators: %s: a link to DB-IP.
+#: src/DashboardPage.php:460
+#, php-format
+msgid "Countries and cities are worked out on our own server from %s (CC BY 4.0); visitors' addresses are never kept. A city with fewer than 5 visits in a period is counted under its country."
+msgstr "Els països i les ciutats es calculen al nostre propi servidor a partir de %s (CC BY 4.0); les adreces dels visitants no es desen mai. Una ciutat amb menys de 5 visites en un període es compta dins del seu país."
+
+#: src/DashboardPage.php:488
+msgid "Left from the page they came in on"
+msgstr "Van sortir des de la pàgina per on van entrar"
+
+#: src/DashboardPage.php:496
+msgid "Views"
+msgstr "Vistes"
+
+#: src/DashboardPage.php:503
+msgid "Direct, or no source given"
+msgstr "Directe, o sense origen indicat"
+
+#: src/DashboardPage.php:510
+msgid "Phone"
+msgstr "Mòbil"
+
+#: src/DashboardPage.php:511
+msgid "Tablet"
+msgstr "Tauleta"
+
+#: src/DashboardPage.php:512
+msgid "Computer"
+msgstr "Ordinador"
+
+#: src/DashboardPage.php:513
+msgid "Unknown"
+msgstr "Desconegut"
+
+#: src/DashboardPage.php:517
+msgid "Counted by this site itself, without cookies and without keeping anyone's address or name: only visits and the pages they saw, in order. A visit ends after 30 minutes without a new page. Everyone who reads the site counts, you included when you are logged in."
+msgstr "Ho compta el mateix lloc, sense galetes i sense desar l'adreça ni el nom de ningú: només les visites i les pàgines que van veure, per ordre. Una visita acaba després de 30 minuts sense cap pàgina nova. Compta tothom qui llegeix el lloc, tu inclòs quan has iniciat la sessió."
+
+#: src/DashboardPage.php:566
+msgid "Design"
+msgstr "Disseny"
+
+#: src/DashboardPage.php:566
+msgid "Pages, templates, the design and the styles"
+msgstr "Pàgines, plantilles, el disseny i els estils"
+
+#: src/DashboardPage.php:567
+msgid "Configuration"
+msgstr "Configuració"
+
+#: src/DashboardPage.php:567
+msgid "Settings, the menu, publishing, opening screens"
+msgstr "Opcions, el menú, la publicació, obrir pantalles"
+
+#: src/DashboardPage.php:568
+msgid "Questions and answers"
+msgstr "Preguntes i respostes"
+
+#: src/DashboardPage.php:568
+msgid "Messages that changed nothing"
+msgstr "Missatges que no van canviar res"
+
+#: src/DashboardPage.php:569
+msgid "Analytics"
+msgstr "Analítica"
+
+#: src/DashboardPage.php:569
+msgid "Questions and charts on the Visitors section"
+msgstr "Preguntes i gràfics a la secció Visitants"
+
+#: src/DashboardPage.php:575
+msgid "Messages to Mody"
+msgstr "Missatges a Mody"
+
+#: src/DashboardPage.php:576
+#: src/DashboardPage.php:604
+#: src/DashboardPage.php:624
+msgid "Tokens"
+msgstr "Tokens"
+
+#: src/DashboardPage.php:577
+msgid "Tokens on design"
+msgstr "Tokens en disseny"
+
+#: src/DashboardPage.php:578
+msgid "Tokens on configuration"
+msgstr "Tokens en configuració"
+
+#. translators: 1: tokens used this month, such as 1.2 M, 2: the month's allowance, such as 5.0 M, 3: a date.
+#: src/DashboardPage.php:590
+#, php-format
+msgid "This month: %1$s of the site's %2$s tokens. The count starts again on %3$s."
+msgstr "Aquest mes: %1$s dels %2$s tokens del lloc. El recompte torna a començar el %3$s."
+
+#: src/DashboardPage.php:602
+msgid "Work"
+msgstr "Feina"
+
+#: src/DashboardPage.php:603
+msgid "Messages"
+msgstr "Missatges"
+
+#: src/DashboardPage.php:624
+msgid "What Mody worked on most"
+msgstr "En què ha treballat més Mody"
+
+#: src/DashboardPage.php:626
+msgid "Nothing yet: pages and templates show here when you ask Mody with them open in the editor."
+msgstr "Encara res: les pàgines i les plantilles apareixen aquí quan demanes alguna cosa a Mody amb elles obertes a l'editor."
+
+#. translators: %s: a number of messages.
+#: src/DashboardPage.php:637
+#, php-format
+msgid "%s message"
+msgid_plural "%s messages"
+msgstr[0] "%s missatge"
+msgstr[1] "%s missatges"
+
+#: src/DashboardPage.php:650
+msgid "A token is a piece of a word: the unit the AI model reads and writes in. A message counts what Mody read (your request, your brand, the page) and what it wrote back."
+msgstr "Un token és un tros de paraula: la unitat en què el model d'IA llegeix i escriu. Un missatge compta el que Mody va llegir (la teva petició, la teva marca, la pàgina) i el que va escriure com a resposta."
+
+#. translators: %s: a date.
+#: src/DashboardPage.php:655
+#, php-format
+msgid "Counted since %s."
+msgstr "Comptat des de %s."
+
+#. translators: %s: millions, such as 1.2.
+#: src/DashboardPage.php:673
+#, php-format
+msgid "%s M"
+msgstr "%s M"
+
+#. translators: %s: thousands, such as 45.
+#: src/DashboardPage.php:677
+#, php-format
+msgid "%s k"
+msgstr "%s k"
+
+#: src/DashboardPage.php:689
+msgid "Saved. Nothing is charged yet."
+msgstr "Desat. Encara no es cobra res."
+
+#: src/DashboardPage.php:691
+msgid "That could not be saved. Try again."
+msgstr "No s'ha pogut desar. Torna-ho a provar."
+
+#. translators: %d: sites the account has (more than its plan includes: a trial account from before 2026-11-13).
+#: src/DashboardPage.php:714
+#, php-format
+msgid "%d site used"
+msgid_plural "%d sites used"
+msgstr[0] "%d lloc utilitzat"
+msgstr[1] "%d llocs utilitzats"
+
+#. translators: 1: sites used, 2: sites the plan includes.
+#: src/DashboardPage.php:716
+#, php-format
+msgid "%1$d of %2$d site used"
+msgid_plural "%1$d of %2$d sites used"
+msgstr[0] "%1$d de %2$d lloc utilitzat"
+msgstr[1] "%1$d de %2$d llocs utilitzats"
+
+#: src/DashboardPage.php:722
+msgid "New site"
+msgstr "Nou lloc"
+
+#: src/DashboardPage.php:729
+msgid "The free plan includes one site."
+msgstr "El pla gratuït inclou un lloc."
+
+#. translators: %d: the most sites an account can have.
+#: src/DashboardPage.php:731
+#, php-format
+msgid "An account can have %d sites."
+msgstr "Un compte pot tenir %d llocs."
+
+#: src/DashboardPage.php:742
+msgid "No site yet."
+msgstr "Encara no hi ha cap lloc."
+
+#: src/DashboardPage.php:750
+msgid "This site"
+msgstr "Aquest lloc"
+
+#. translators: 1: a date, 2: space used, 3: space the site has.
+#: src/DashboardPage.php:759
+#, php-format
+msgid "Created %1$s · %2$s of %3$s used"
+msgstr "Creat el %1$s · %2$s de %3$s en ús"
+
+#. translators: 1: visits, 2: page views, 3: a number of days.
+#: src/DashboardPage.php:775
+#, php-format
+msgid "%1$s visits · %2$s page views in %3$d days"
+msgstr "%1$s visites · %2$s pàgines vistes en %3$d dies"
+
+#: src/DashboardPage.php:787
+msgid "Visit"
+msgstr "Visita"
+
+#: src/DashboardPage.php:791
+msgid "Download"
+msgstr "Descarrega"
+
+#: src/DashboardPage.php:816
+msgid "Visitors across your sites"
+msgstr "Visitants a tots els teus llocs"
+
+#: src/DashboardPage.php:824
+msgid "Visits per day, all your sites"
+msgstr "Visites per dia, tots els teus llocs"
+
+#: src/DashboardPage.php:828
+msgid "Site"
+msgstr "Lloc"
+
+#: src/DashboardPage.php:831
+msgid "Most viewed page"
+msgstr "Pàgina més vista"
+
+#: src/DashboardPage.php:908
+msgid "a year"
+msgstr "a l'any"
+
+#: src/DashboardPage.php:908
+msgid "a month"
+msgstr "al mes"
+
+#: src/DashboardPage.php:932
+msgid "Free: one site, no card needed."
+msgstr "Gratuït: un lloc, sense necessitat de targeta."
+
+#: src/DashboardPage.php:935
+msgid "Included"
+msgstr "Inclòs"
+
+#. translators: 1: space per site, such as 500 MB, 2: Mody's tokens a month, such as 5,000,000.
+#: src/DashboardPage.php:941
+#, php-format
+msgid "%1$s of space, the full Site Editor, everything built in, and your own Mody with %2$s tokens a month."
+msgstr "%1$s d'espai, l'Editor del lloc complet, tot integrat i el teu propi Mody amb %2$s tokens al mes."
+
+#: src/DashboardPage.php:951
+msgid "Paid plans with more will come later. You can download your whole site at any time, under Download your site."
+msgstr "Més endavant arribaran plans de pagament amb més. Pots descarregar tot el teu lloc en qualsevol moment, a Descarrega el teu lloc."
+
+#. translators: 1: number of sites, 2: a site's price, 3: "a month" or "a year", 4: the total.
+#: src/DashboardPage.php:980
+#, php-format
+msgid "%1$d site × %2$s %3$s: %4$s, VAT included"
+msgid_plural "%1$d sites × %2$s %3$s: %4$s, VAT included"
+msgstr[0] "%1$d lloc × %2$s %3$s: %4$s, IVA inclòs"
+msgstr[1] "%1$d llocs × %2$s %3$s: %4$s, IVA inclòs"
+
+#. translators: 1: a date, 2: days left.
+#: src/DashboardPage.php:998
+#, php-format
+msgid "Launch offer: one site, free until %1$s (%2$d day left)."
+msgid_plural "Launch offer: one site, free until %1$s (%2$d days left)."
+msgstr[0] "Oferta de llançament: un lloc, gratis fins al %1$s (queda %2$d dia)."
+msgstr[1] "Oferta de llançament: un lloc, gratis fins al %1$s (queden %2$d dies)."
+
+#: src/DashboardPage.php:999
+msgid "Launch offer: one site, free."
+msgstr "Oferta de llançament: un lloc, gratis."
+
+#: src/DashboardPage.php:1009
+msgid "After the free months"
+msgstr "Després dels mesos gratuïts"
+
+#: src/DashboardPage.php:1014
+msgid "Next payment"
+msgstr "Proper pagament"
+
+#. translators: 1: an amount, 2: a date.
+#: src/DashboardPage.php:1019
+#, php-format
+msgid "%1$s on %2$s, once you add a card"
+msgstr "%1$s el %2$s, quan afegeixis una targeta"
+
+#. translators: 1: an amount, 2: a date.
+#: src/DashboardPage.php:1022
+#, php-format
+msgid "%1$s on %2$s"
+msgstr "%1$s el %2$s"
+
+#: src/DashboardPage.php:1024
+msgid "None planned"
+msgstr "Cap de previst"
+
+#: src/DashboardPage.php:1030
+msgid "Payment method"
+msgstr "Mètode de pagament"
+
+#: src/DashboardPage.php:1043
+msgid "How you pay"
+msgstr "Com pagues"
+
+#: src/DashboardPage.php:1049
+msgid "Yearly"
+msgstr "Anual"
+
+#: src/DashboardPage.php:1049
+msgid "Monthly"
+msgstr "Mensual"
+
+#. translators: %s: "a month" or "a year".
+#: src/DashboardPage.php:1052
+#, php-format
+msgid "per site %s"
+msgstr "per lloc %s"
+
+#. translators: %s: an amount saved.
+#: src/DashboardPage.php:1059
+#, php-format
+msgid "Ten months' price for twelve: you save %s per site."
+msgstr "El preu de deu mesos per dotze: estalvies %s per lloc."
+
+#: src/DashboardPage.php:1060
+msgid "Cancel at the end of any month."
+msgstr "Cancel·la al final de qualsevol mes."
+
+#: src/DashboardPage.php:1065
+msgid "Your choice"
+msgstr "La teva elecció"
+
+#: src/DashboardPage.php:1071
+msgid "Choose"
+msgstr "Tria"
+
+#. translators: 1: space per site, such as 500 MB, 2: Mody's tokens a month, such as 5 million.
+#: src/DashboardPage.php:1082
+#, php-format
+msgid "Every site has the same: %1$s of space, every plugin in our market, the full Site Editor and its own Mody, with %2$s tokens a month. Prices in euros, VAT included."
+msgstr "Tots els llocs tenen el mateix: %1$s d'espai, totes les extensions del nostre mercat, l'Editor del lloc complet i el seu propi Mody, amb %2$s tokens al mes. Preus en euros, IVA inclòs."
+
+#: src/DashboardPage.php:1101
+msgid "Your card is added. We sent you the terms by email."
+msgstr "S'ha afegit la teva targeta. T'hem enviat les condicions per correu electrònic."
+
+#: src/DashboardPage.php:1102
+msgid "Your card check is still being processed. This page shows it once it is done."
+msgstr "La comprovació de la teva targeta encara s'està processant. Aquesta pàgina ho mostrarà quan hagi acabat."
+
+#: src/DashboardPage.php:1103
+msgid "The card check did not go through, so no card was added. Try again, or use another card."
+msgstr "La comprovació de la targeta no ha anat bé, així que no s'ha afegit cap targeta. Torna-ho a provar o fes servir una altra targeta."
+
+#: src/DashboardPage.php:1104
+msgid "The card check could not start. Please try again in a moment."
+msgstr "No s'ha pogut iniciar la comprovació de la targeta. Torna-ho a provar d'aquí a un moment."
+
+#: src/DashboardPage.php:1105
+msgid "To add a card, tick the box to accept the terms."
+msgstr "Per afegir una targeta, marca la casella per acceptar les condicions."
+
+#: src/DashboardPage.php:1106
+msgid "To withdraw, tick the box to confirm."
+msgstr "Per desistir, marca la casella per confirmar."
+
+#: src/DashboardPage.php:1107
+msgid "You have withdrawn. Your payment goes back to your card in full, and nothing more will be charged."
+msgstr "Has desistit. El teu pagament torna a la teva targeta íntegrament i no es cobrarà res més."
+
+#: src/DashboardPage.php:1108
+msgid "The withdrawal did not work. Please try again, or reply to any of our emails."
+msgstr "El desistiment no ha funcionat. Torna-ho a provar o respon a qualsevol dels nostres correus."
+
+#: src/DashboardPage.php:1109
+msgid "To cancel, tick the box to confirm."
+msgstr "Per cancel·lar, marca la casella per confirmar."
+
+#: src/DashboardPage.php:1110
+msgid "Cancelled: nothing more will be charged. We sent you the details by email."
+msgstr "Cancel·lat: no es cobrarà res més. T'hem enviat els detalls per correu electrònic."
+
+#: src/DashboardPage.php:1111
+msgid "Your plan goes on as before."
+msgstr "El teu pla continua com abans."
+
+#: src/DashboardPage.php:1112
+msgid "That did not work. Please reload the page and try again."
+msgstr "Això no ha funcionat. Recarrega la pàgina i torna-ho a provar."
+
+#. translators: 1: a card's brand, such as Visa, 2: its last digits.
+#: src/DashboardPage.php:1133
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s acabada en %2$s"
+
+#. translators: 1: a card's brand, such as Visa, 2: its last digits.
+#: src/DashboardPage.php:1133
+msgid "Card"
+msgstr "Targeta"
+
+#: src/DashboardPage.php:1134
+msgid "A card is on file."
+msgstr "Hi ha una targeta desada."
+
+#. translators: 1: a date, 2: a date.
+#: src/DashboardPage.php:1144
+#, php-format
+msgid "This card expires on %1$s, before your next payment on %2$s. Change it below so the payment goes through."
+msgstr "Aquesta targeta caduca el %1$s, abans del teu proper pagament del %2$s. Canvia-la a sota perquè el pagament es dugui a terme."
+
+#: src/DashboardPage.php:1156
+msgid "None yet."
+msgstr "Cap encara."
+
+#: src/DashboardPage.php:1157
+msgid "Card payments open soon. You add your card here before your free months end, and nothing is charged before then. Without a card by then, your site becomes read-only for 60 days and is then deleted; you can download it at any time."
+msgstr "Els pagaments amb targeta s'obriran aviat. Hi afegeixes la teva targeta abans que s'acabin els teus mesos gratuïts i no es cobra res abans. Sense targeta per aleshores, el teu lloc passa a només lectura durant 60 dies i després se suprimeix; el pots descarregar en qualsevol moment."
+
+#: src/DashboardPage.php:1166
+msgid "None yet. Add your card before your free months end: nothing is charged before then, but a small card check."
+msgstr "Cap encara. Afegeix la teva targeta abans que s'acabin els teus mesos gratuïts: no es cobra res abans, només una petita comprovació de la targeta."
+
+#: src/DashboardPage.php:1172
+msgid "Change card"
+msgstr "Canvia la targeta"
+
+#: src/DashboardPage.php:1172
+msgid "Add your card"
+msgstr "Afegeix la teva targeta"
+
+#: src/DashboardPage.php:1174
+msgid "Test mode: no real money moves."
+msgstr "Mode de prova: no es mou diners reals."
+
+#: src/DashboardPage.php:1192
+#: src/DashboardPage.php:1208
+msgid "Withdraw from the contract"
+msgstr "Desistir del contracte"
+
+#. translators: 1: a date, 2: an amount.
+#: src/DashboardPage.php:1198
+#, php-format
+msgid "Until %1$s you can withdraw without giving a reason and get your first payment, %2$s, back in full. Nothing more is charged, and your site stays online, read-only, for 60 days before it is deleted."
+msgstr "Fins al %1$s pots desistir sense donar cap motiu i recuperar íntegre el teu primer pagament, %2$s. No es cobra res més i el teu lloc continua en línia, en només lectura, durant 60 dies abans de suprimir-se."
+
+#: src/DashboardPage.php:1207
+msgid "I withdraw from my contract."
+msgstr "Desisteixo del meu contracte."
+
+#: src/DashboardPage.php:1224
+msgid "Your plan ends soon"
+msgstr "El teu pla acaba aviat"
+
+#. translators: 1: a date, 2: days.
+#: src/DashboardPage.php:1230
+#, php-format
+msgid "You cancelled, so nothing more is charged and your plan ends on %1$s. After that your site is read-only for %2$d days, then deleted."
+msgstr "Has cancel·lat, així que no es cobra res més i el teu pla acaba el %1$s. Després el teu lloc queda en només lectura durant %2$d dies i després se suprimeix."
+
+#: src/DashboardPage.php:1239
+msgid "Keep my plan"
+msgstr "Mantén el meu pla"
+
+#: src/DashboardPage.php:1249
+msgid "Cancel your plan"
+msgstr "Cancel·la el teu pla"
+
+#. translators: 1: a date, 2: days.
+#: src/DashboardPage.php:1256
+#, php-format
+msgid "Nothing more is charged, and your plan ends on %1$s, the end of what is already paid for (or of your free months). After that your site is read-only for %2$d days, then deleted; you can download it at any time."
+msgstr "No es cobra res més i el teu pla acaba el %1$s, quan s'acaba el que ja està pagat (o els teus mesos gratuïts). Després el teu lloc queda en només lectura durant %2$d dies i després se suprimeix; el pots descarregar en qualsevol moment."
+
+#: src/DashboardPage.php:1265
+msgid "I cancel my plan at the end of the period."
+msgstr "Cancel·lo el meu pla al final del període."
+
+#: src/DashboardPage.php:1266
+msgid "Cancel my plan"
+msgstr "Cancel·la el meu pla"
+
+#: src/DashboardPage.php:1283
+msgid "Paid"
+msgstr "Pagat"
+
+#: src/DashboardPage.php:1284
+msgid "Failed"
+msgstr "Fallit"
+
+#: src/DashboardPage.php:1285
+msgid "Canceled"
+msgstr "Cancel·lat"
+
+#: src/DashboardPage.php:1286
+msgid "Expired"
+msgstr "Caducat"
+
+#: src/DashboardPage.php:1289
+msgid "Payments"
+msgstr "Pagaments"
+
+#: src/DashboardPage.php:1293
+msgid "Date"
+msgstr "Data"
+
+#: src/DashboardPage.php:1294
+msgid "For"
+msgstr "Concepte"
+
+#: src/DashboardPage.php:1295
+msgid "Amount"
+msgstr "Import"
+
+#: src/DashboardPage.php:1296
+msgid "Status"
+msgstr "Estat"
+
+#: src/DashboardPage.php:1307
+msgid "Card check"
+msgstr "Comprovació de targeta"
+
+#. translators: 1: number of sites, 2: a date, 3: a date.
+#: src/DashboardPage.php:1310
+#, php-format
+msgid "%1$d site, %2$s to %3$s"
+msgid_plural "%1$d sites, %2$s to %3$s"
+msgstr[0] "%1$d lloc, del %2$s al %3$s"
+msgstr[1] "%1$d llocs, del %2$s al %3$s"
+
+#: src/DashboardPage.php:1321
+msgid "Processing"
+msgstr "Processant"
+
+#: src/DashboardPage.php:1323
+msgid "Taken back by the bank"
+msgstr "Retornat pel banc"
+
+#. translators: %s: an amount.
+#: src/DashboardPage.php:1327
+#, php-format
+msgid "Refunded %s"
+msgstr "Reemborsat %s"
+
+#: src/DashboardPage.php:1328
+msgid "Refunded"
+msgstr "Reemborsat"
+
+#: src/DashboardPage.php:1347
+msgid "Plans are not available on this site."
+msgstr "Els plans no estan disponibles en aquest lloc."
+
+#. translators: 1: a date, 2: visits, 3: page views.
+#: src/DashboardPage.php:1411
+#, php-format
+msgid "%1$s: %2$s visits, %3$s page views"
+msgstr "%1$s: %2$s visites, %3$s pàgines vistes"
+
+#: src/DashboardPage.php:1424
+msgid "Day"
+msgstr "Dia"
+
+#. translators: %s: space used, such as 1.2 GB.
+#: src/DashboardPage.php:1473
+#: src/DashboardPage.php:1483
+#, php-format
+msgid "%s used. This site has no limit."
+msgstr "%s en ús. Aquest lloc no té límit."
+
+#. translators: 1: space used, 2: space the site has, such as 1 GB.
+#: src/DashboardPage.php:1491
+#, php-format
+msgid "%1$s of %2$s used"
+msgstr "%1$s de %2$s en ús"
+
+#: src/DashboardPage.php:1495
+msgid "Your uploads: images, videos, documents and fonts."
+msgstr "Els teus fitxers pujats: imatges, vídeos, documents i tipus de lletra."
+
+#: src/Usage.php:137
+msgid "(deleted)"
+msgstr "(eliminat)"
+
+#: src/Usage.php:139
+msgid "(no title)"
+msgstr "(sense títol)"

@@ -39,6 +39,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_filter( 'insert_user_meta', array( AdminColors::class, 'new_user_scheme' ), 10, 4 );
 add_filter( 'get_user_option_admin_color', array( AdminColors::class, 'default_scheme' ) );
 if ( is_multisite() ) {

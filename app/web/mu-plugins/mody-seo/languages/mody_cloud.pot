@@ -1,0 +1,72 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody SEO 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-seo.php
+msgid "Mody SEO"
+msgstr ""
+
+#. Description of the plugin
+#: mody-seo.php
+msgid "How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used."
+msgstr ""
+
+#. Author of the plugin
+#: mody-seo.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: assets/seo-panel.js:28
+msgid "(no title)"
+msgstr ""
+
+#. translators: 1: a number of characters, 2: advice on the length.
+#: assets/seo-panel.js:41
+#, js-format
+msgid "%1$d characters. %2$s"
+msgstr ""
+
+#: assets/seo-panel.js:67
+msgid "Search engines"
+msgstr ""
+
+#: assets/seo-panel.js:69
+msgid "SEO title"
+msgstr ""
+
+#: assets/seo-panel.js:76
+msgid "Search results show about 60."
+msgstr ""
+
+#: assets/seo-panel.js:77
+msgid "Empty: search results show the one in grey, made from the title."
+msgstr ""
+
+#: assets/seo-panel.js:84
+msgid "SEO description"
+msgstr ""
+
+#: assets/seo-panel.js:92
+msgid "70 to 160 work best."
+msgstr ""
+
+#: assets/seo-panel.js:94
+msgid "Empty: search results show the excerpt, in grey."
+msgstr ""
+
+#: assets/seo-panel.js:95
+msgid "Empty, with no excerpt: search engines pick a snippet of the text."
+msgstr ""

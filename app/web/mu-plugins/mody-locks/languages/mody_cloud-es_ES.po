@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Locks 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-locks.php
+msgid "Mody Locks"
+msgstr ""
+
+#. Description of the plugin
+#: mody-locks.php
+msgid "What members may not do on a network: install plugins, change themes, open the Plugins or Connectors screens, change the ai plugin, delete their site."
+msgstr "Lo que los miembros no pueden hacer en una red: instalar plugins, cambiar temas, abrir las pantallas de Plugins o Conectores, cambiar el plugin ai, borrar su sitio."
+
+#. Author of the plugin
+#: mody-locks.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/AiPlugin.php:171
+#: src/HiddenScreens.php:130
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Lo siento, no tienes permisos para acceder a esta página."
+
+#: src/AiPlugin.php:192
+msgid "This is not available on your site."
+msgstr "Esto no está disponible en tu sitio."
+
+#: src/HiddenScreens.php:125
+#: src/HiddenScreens.php:201
+#: src/Isolation.php:95
+msgid "This is not available."
+msgstr "Esto no está disponible."
+
+#: src/Isolation.php:126
+msgid "Deleting a site is not available from here yet. We are building it so that you can download your whole site first and nothing is lost by accident. If you need your site removed in the meantime, please contact us."
+msgstr "Borrar un sitio todavía no está disponible desde aquí. Lo estamos construyendo para que puedas descargar antes todo tu sitio y no se pierda nada por accidente. Si necesitas que borremos tu sitio mientras tanto, contacta con nosotros."
+
+#: src/Isolation.php:127
+msgid "Deleting your site"
+msgstr "Borrar tu sitio"
+
+#. translators: 1: how many a day, 2: how long until another is possible, such as "5 hours".
+#: src/MemberMail.php:66
+#, php-format
+msgid "This site has asked for %1$d administration email changes today, which is the most a site can ask for in a day. You can ask again in %2$s."
+msgstr "Este sitio ha pedido hoy %1$d cambios del correo de administración, que es el máximo que un sitio puede pedir en un día. Podrás volver a pedirlo dentro de %2$s."
+
+#. translators: 1: invitations a day, 2: how long until another is possible, such as "5 hours".
+#: src/MemberMail.php:153
+#, php-format
+msgid "This site has sent %1$d invitations today, which is the most a site can send in a day: it keeps invitations from being used to send unwanted email. You can invite again in %2$s."
+msgstr "Este sitio ha enviado hoy %1$d invitaciones, que es el máximo que un sitio puede enviar en un día: así se evita que las invitaciones se usen para enviar correo no deseado. Podrás volver a invitar dentro de %2$s."
+
+#: src/MemberMail.php:158
+msgid "Invitations"
+msgstr "Invitaciones"
+
+#: src/MemberMail.php:184
+msgid "If that address has an account, an invitation email has been sent. They are added to your site when they click the link in it."
+msgstr "Si esa dirección tiene una cuenta, se ha enviado un correo de invitación. Se añadirá a tu sitio cuando haga clic en el enlace del correo."

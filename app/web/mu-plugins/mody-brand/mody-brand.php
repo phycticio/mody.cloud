@@ -49,6 +49,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_action( 'init', array( BrandSettings::class, 'migrate' ), 1 ); // Once per network: the old profile table into each site's settings, then dropped (M2-08).
 add_action( 'init', array( BrandSettings::class, 'register' ) );
 add_action( 'admin_init', array( BrandSettings::class, 'general_fields' ) );

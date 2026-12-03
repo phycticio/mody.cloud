@@ -1,0 +1,686 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Members 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-members.php
+msgid "Mody Members"
+msgstr ""
+
+#. Description of the plugin
+#: mody-members.php
+msgid "Member accounts: the signup chat, the free plan, the sites an account may have, and Invite friends."
+msgstr "Comptes de membre: el xat de registre, el pla gratuït, els llocs que pot tenir un compte i Convida els teus amics."
+
+#. Author of the plugin
+#: mody-members.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Invites.php:132
+msgid "Invite friends"
+msgstr "Convida els teus amics"
+
+#: src/Invites.php:217
+msgid "Your friends get what every new account gets: one free site, no card needed."
+msgstr "Els teus amics reben el mateix que qualsevol compte nou: un lloc gratuït, sense targeta."
+
+#: src/Invites.php:236
+msgid "Know someone who needs a website? Send them your link. When they sign up through it, they are counted as yours."
+msgstr "Coneixes algú que necessiti un lloc web? Envia-li el teu enllaç. Quan es registri amb l'enllaç, comptarà com a convidat teu."
+
+#: src/Invites.php:238
+msgid "Your invite link"
+msgstr "El teu enllaç d'invitació"
+
+#: src/Invites.php:240
+msgid "Copied"
+msgstr "Copiat"
+
+#: src/Invites.php:240
+msgid "Copy link"
+msgstr "Copia l'enllaç"
+
+#: src/Invites.php:246
+msgid "Joined through your link"
+msgstr "Registrats amb el teu enllaç"
+
+#: src/Invites.php:251
+msgid "Your points"
+msgstr "Els teus punts"
+
+#: src/Invites.php:258
+msgid "You earn a point when a friend you invited makes their first payment. Points give nothing yet: we count them now, and we will tell you before they are worth something."
+msgstr "Guanyes un punt quan un amic que has convidat fa el seu primer pagament. De moment els punts no donen res: els comptem des d'ara i t'avisarem abans que valguin alguna cosa."
+
+#: src/Members.php:229
+msgid "There is no such user."
+msgstr "No existeix aquest usuari."
+
+#: src/Members.php:232
+msgid "There is no such plan."
+msgstr "No existeix aquest pla."
+
+#: src/Members.php:235
+msgid "There is no such account status."
+msgstr "No existeix aquest estat de compte."
+
+#: src/Members.php:238
+msgid "This user already has a member account."
+msgstr "Aquest usuari ja té un compte de membre."
+
+#: src/Members.php:252
+msgid "The member account could not be saved."
+msgstr "No s'ha pogut desar el compte de membre."
+
+#: src/Members.php:286
+msgid "Sign-ups are by invitation for now: sign up through the link a member sent you."
+msgstr "De moment, el registre és només per invitació: registra't amb l'enllaç que t'ha enviat un membre."
+
+#: src/Members.php:353
+msgid "Free"
+msgstr "Gratuït"
+
+#: src/Members.php:354
+msgid "Per site"
+msgstr "Per lloc"
+
+#. translators: %s: an amount in euros, such as 7.99.
+#: src/Members.php:366
+#, php-format
+msgid "%s EUR"
+msgstr "%s EUR"
+
+#: src/Members.php:390
+msgid "This account has no plan."
+msgstr "Aquest compte no té cap pla."
+
+#: src/Members.php:393
+msgid "There is no such billing period."
+msgstr "No existeix aquest període de facturació."
+
+#: src/Members.php:430
+msgid "Finish your payment, then you can create your first site."
+msgstr "Acaba el pagament i podràs crear el teu primer web."
+
+#: src/Offers.php:70
+msgid "Sign-ups"
+msgstr "Registres"
+
+#: src/Offers.php:71
+msgid "Invites"
+msgstr "Invitacions"
+
+#: src/Offers.php:109
+#: src/Offers.php:110
+#: src/Offers.php:166
+msgid "Offers"
+msgstr "Ofertes"
+
+#: src/Offers.php:134
+msgid "Sorry, you are not allowed to change these settings."
+msgstr "Ho sento, no tens permís per canviar aquestes opcions."
+
+#: src/Offers.php:168
+msgid "Offers sections"
+msgstr "Seccions d'ofertes"
+
+#: src/Offers.php:180
+msgid "The network"
+msgstr "La xarxa"
+
+#: src/Offers.php:183
+msgid "Every new account gets one free site, with no card and no end date. Registration itself opens and closes with the network option mody_registration_open."
+msgstr "Cada compte nou rep un lloc gratuït, sense targeta i sense data de finalització. El registre en si s'obre i es tanca amb l'opció de xarxa mody_registration_open."
+
+#: src/Offers.php:187
+msgid "Settings saved. They apply to the next sign-ups."
+msgstr "Opcions desades. S'apliquen als propers registres."
+
+#: src/Offers.php:199
+msgid "Members see Invite friends on their Dashboard, and invite links record who invited"
+msgstr "Els membres veuen «Convida els teus amics» al seu Tauler, i els enllaços d'invitació registren qui ha convidat"
+
+#. translators: %d: accounts that joined through an invite.
+#: src/Offers.php:205
+#, php-format
+msgid "Joined through an invite: %d."
+msgstr "Registrats amb una invitació: %d."
+
+#: src/Offers.php:214
+msgid "Who can sign up"
+msgstr "Qui es pot registrar"
+
+#: src/Offers.php:215
+msgid "Everyone"
+msgstr "Tothom"
+
+#: src/Offers.php:216
+msgid "Invited people only: they sign up through an invite link"
+msgstr "Només persones convidades: es registren amb un enllaç d'invitació"
+
+#: src/Offers.php:217
+msgid "Your own invite link is on your Dashboard, under Invite friends. Others read that sign-ups are by invitation for now."
+msgstr "El teu propi enllaç d'invitació és al teu Tauler, a «Convida els teus amics». Els altres llegeixen que, de moment, el registre és només per invitació."
+
+#: src/Offers.php:220
+msgid "Save"
+msgstr "Desa"
+
+#: src/Registration.php:228
+msgid "Mody Cloud is open to people who live in Spain for now. Thank you for your interest!"
+msgstr "De moment, Mody Cloud està obert a qui viu a Espanya. Gràcies pel teu interès!"
+
+#: src/Registration.php:235
+msgid "I live in Spain."
+msgstr "Visc a Espanya."
+
+#: src/Registration.php:314
+#: src/Registration.php:331
+msgid "Create your site"
+msgstr "Crea el teu web"
+
+#: src/Registration.php:397
+msgid "Please enter your name."
+msgstr "Escriu el teu nom."
+
+#. translators: %d: the number of characters allowed.
+#: src/Registration.php:401
+#: src/Registration.php:414
+#, php-format
+msgid "Please use at most %d characters."
+msgstr "Fes servir com a màxim %d caràcters."
+
+#: src/Registration.php:406
+msgid "Please enter a valid email address."
+msgstr "Escriu una adreça electrònica vàlida."
+
+#: src/Registration.php:410
+msgid "Please enter the name of your project or website."
+msgstr "Escriu el nom del teu projecte o web."
+
+#: src/Registration.php:423
+msgid "Unknown question."
+msgstr "Pregunta desconeguda."
+
+#: src/Registration.php:441
+msgid "Please leave web addresses, email addresses and special characters out of this answer."
+msgstr "No posis adreces web, adreces electròniques ni caràcters especials en aquesta resposta."
+
+#: src/Registration.php:509
+#, php-format
+msgid "A few accounts have already been started from here. Please try again in %s."
+msgstr "Ja s'han començat uns quants comptes des d'aquí. Torna-ho a provar d'aquí a %s."
+
+#: src/Registration.php:515
+#: src/Registration.php:532
+#, php-format
+msgid "Many people are signing up right now. Please try again in %s."
+msgstr "Ara mateix s'hi està registrant molta gent. Torna-ho a provar d'aquí a %s."
+
+#: src/Registration.php:604
+msgid "Your account could not be created. Please try again."
+msgstr "No s'ha pogut crear el teu compte. Torna-ho a provar."
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the set-password link, 5: the login page, 6: the next payment's date.
+#: src/Registration.php:718
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Welcome to Mody Cloud! Your payment went through, and your site %2$s is ready at:\n"
+"%3$s\n"
+"\n"
+"Choose your password to step in:\n"
+"%4$s\n"
+"\n"
+"The link works for 24 hours. After that, use \"Lost your password?\" on the login page:\n"
+"%5$s\n"
+"\n"
+"Your next payment is on %6$s. Your plan and payments are on your site's Dashboard, under Plan & billing.\n"
+"\n"
+"Once your password is set, you land in your site's editor, where Mody, your AI agent, shows you around.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Et donem la benvinguda a Mody Cloud! El pagament s'ha fet i el teu web %2$s està a punt a:\n"
+"%3$s\n"
+"\n"
+"Tria la teva contrasenya per entrar:\n"
+"%4$s\n"
+"\n"
+"L'enllaç funciona durant 24 hores. Després, fes servir «Heu perdut la contrasenya?» a la pàgina d'accés:\n"
+"%5$s\n"
+"\n"
+"El teu proper pagament és el %6$s. El teu pla i els teus pagaments són al Tauler del teu web, a «Pla i facturació».\n"
+"\n"
+"Un cop triada la contrasenya, arribaràs a l'editor del teu web, on Mody, el teu agent d'IA, t'ho ensenyarà tot.\n"
+"\n"
+"Mody Cloud"
+
+#: src/Registration.php:726
+#: src/Registration.php:737
+msgid "Welcome to Mody Cloud: choose your password"
+msgstr "Et donem la benvinguda a Mody Cloud: tria la teva contrasenya"
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the set-password link, 5: the login page.
+#: src/Registration.php:730
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Welcome to Mody Cloud! Your site %2$s is ready at:\n"
+"%3$s\n"
+"\n"
+"Choose your password to step in:\n"
+"%4$s\n"
+"\n"
+"The link works for 24 hours. After that, use \"Lost your password?\" on the login page:\n"
+"%5$s\n"
+"\n"
+"Your site is free, and no card is needed. What your plan includes is on your site's Dashboard, under Your plan.\n"
+"\n"
+"Once your password is set, you land in your site's editor, where Mody, your AI agent, shows you around.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Et donem la benvinguda a Mody Cloud! El teu web %2$s està a punt a:\n"
+"%3$s\n"
+"\n"
+"Tria la teva contrasenya per entrar:\n"
+"%4$s\n"
+"\n"
+"L'enllaç funciona durant 24 hores. Després, fes servir «Heu perdut la contrasenya?» a la pàgina d'accés:\n"
+"%5$s\n"
+"\n"
+"El teu web és gratuït i no cal cap targeta. El que inclou el teu pla és al Tauler del teu web, a «El teu pla».\n"
+"\n"
+"Un cop triada la contrasenya, arribaràs a l'editor del teu web, on Mody, el teu agent d'IA, t'ho ensenyarà tot.\n"
+"\n"
+"Mody Cloud"
+
+#. translators: 1: the member's name, 2: the site's name, 3: the site's address, 4: the site's monthly price, 5: the link, 6: hours.
+#: src/Registration.php:780
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"You asked to create %2$s at %3$s on Mody Cloud. To finish, pay the first month by card: %4$s a month, VAT included. Your site is created right after.\n"
+"\n"
+"Pay and create your site (the link works for %6$d hours):\n"
+"%5$s\n"
+"\n"
+"If it was not you, ignore this email: nothing is charged, and the account is removed after a day.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Has demanat crear %2$s a %3$s amb Mody Cloud. Per acabar, paga el primer mes amb targeta: %4$s al mes, IVA inclòs. El teu web es crea tot seguit.\n"
+"\n"
+"Paga i crea el teu web (l'enllaç funciona durant %6$d hores):\n"
+"%5$s\n"
+"\n"
+"Si no has estat tu, ignora aquest correu: no es cobra res i el compte s'elimina al cap d'un dia.\n"
+"\n"
+"Mody Cloud"
+
+#: src/Registration.php:788
+msgid "Mody Cloud: pay and create your site"
+msgstr "Mody Cloud: paga i crea el teu web"
+
+#: src/Registration.php:927
+msgid "This link does not work. Sign up again, or look for a newer email from us."
+msgstr "Aquest enllaç no funciona. Registra't de nou o busca un correu més recent nostre."
+
+#: src/Registration.php:934
+msgid "Your payment is being processed. We email you as soon as your site is ready; you can close this page."
+msgstr "El teu pagament s'està processant. T'escrivim tan bon punt el teu web estigui a punt; pots tancar aquesta pàgina."
+
+#. translators: %s: the site's address.
+#: src/Registration.php:944
+#, php-format
+msgid "Paid, thank you! Your site is ready at %s. We emailed you the link to choose your password."
+msgstr "Pagat, gràcies! El teu web és a punt a %s. T'hem enviat per correu l'enllaç per triar la contrasenya."
+
+#: src/Registration.php:951
+msgid "This link has expired. Sign up again to get a new one."
+msgstr "Aquest enllaç ha caducat. Registra't de nou per obtenir-ne un de nou."
+
+#: src/Registration.php:954
+msgid "The payment did not go through. Try again, or use another card."
+msgstr "El pagament no s'ha completat. Torna-ho a provar o fes servir una altra targeta."
+
+#: src/Registration.php:955
+msgid "Tick the box to accept the terms."
+msgstr "Marca la casella per acceptar les condicions."
+
+#. translators: 1: the site's name, 2: its address, 3: a site's monthly price.
+#: src/Registration.php:964
+#, php-format
+msgid "Your site %1$s at %2$s: %3$s a month, VAT included. Your site is created as soon as the payment goes through."
+msgstr "El teu web %1$s a %2$s: %3$s al mes, IVA inclòs. El teu web es crea tan bon punt es completa el pagament."
+
+#: src/Registration.php:980
+msgid "Pay with card"
+msgstr "Paga amb targeta"
+
+#: src/Registration.php:982
+msgid "Test mode: no real money moves."
+msgstr "Mode de prova: no es mou cap diner real."
+
+#. translators: 1: the login page, 2: the lost-password page.
+#: src/Registration.php:1020
+#, php-format
+msgid ""
+"Hello,\n"
+"\n"
+"Someone, maybe you, asked to create a site on Mody Cloud with this email address. You already have an account, so nothing new was created.\n"
+"\n"
+"Log in:\n"
+"%1$s\n"
+"\n"
+"If you forgot your password, choose a new one:\n"
+"%2$s\n"
+"\n"
+"If it was not you, you can ignore this email: nobody gets into your account with it.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola:\n"
+"\n"
+"Algú, potser tu, ha demanat crear un web a Mody Cloud amb aquesta adreça electrònica. Ja tens un compte, així que no s'ha creat res de nou.\n"
+"\n"
+"Entra:\n"
+"%1$s\n"
+"\n"
+"Si has oblidat la contrasenya, tria'n una de nova:\n"
+"%2$s\n"
+"\n"
+"Si no has estat tu, pots ignorar aquest correu: ningú no entra al teu compte amb ell.\n"
+"\n"
+"Mody Cloud"
+
+#: src/Registration.php:1024
+msgid "Mody Cloud: you already have an account"
+msgstr "Mody Cloud: ja tens un compte"
+
+#: src/Registration.php:1106
+#: src/Registration.php:1214
+msgid "Registration is not open yet."
+msgstr "El registre encara no és obert."
+
+#: src/Registration.php:1116
+msgid "This page expired. Please reload it and try again."
+msgstr "Aquesta pàgina ha caducat. Torna-la a carregar i torna-ho a provar."
+
+#: src/Registration.php:1164
+#: src/Registration.php:1228
+msgid "Please confirm that you live in Spain."
+msgstr "Confirma que vius a Espanya."
+
+#: src/Registration.php:1206
+msgid "The form expired. Please try again."
+msgstr "El formulari ha caducat. Torna-ho a provar."
+
+#: src/Registration.php:1210
+msgid "You are already logged in."
+msgstr "Ja has iniciat la sessió."
+
+#. translators: 1: the site's address (not shown: the answer is the same when the email already had an account), 2: the member's email.
+#: src/Registration.php:1283
+#, php-format
+msgid "Done! I sent an email to %2$s. Open the link in it to continue, and I will show you around your editor. If you already had an account with this address, the email tells you how to log in."
+msgstr "Fet! He enviat un correu a %2$s. Obre l'enllaç que conté per continuar i et mostraré el teu editor. Si ja tenies un compte amb aquesta adreça, el correu t'explica com entrar."
+
+#: src/Registration.php:1318
+#: src/Registration.php:1566
+msgid "Cannot find it? Look in your spam folder."
+msgstr "No el trobes? Mira a la carpeta de correu brossa."
+
+#: src/Registration.php:1325
+msgid "You already have an account."
+msgstr "Ja tens un compte."
+
+#: src/Registration.php:1327
+msgid "Go to your dashboard"
+msgstr "Ves al teu tauler"
+
+#: src/Registration.php:1337
+msgid "Registration opens soon."
+msgstr "El registre obre aviat."
+
+#: src/Registration.php:1358
+#: src/Registration.php:1573
+msgid "Your name"
+msgstr "El teu nom"
+
+#: src/Registration.php:1363
+#: src/Registration.php:1556
+msgid "Email"
+msgstr "Correu electrònic"
+
+#: src/Registration.php:1368
+msgid "Name of your project or website"
+msgstr "Nom del teu projecte o web"
+
+#: src/Registration.php:1373
+msgid "Your site's address"
+msgstr "L'adreça del teu web"
+
+#: src/Registration.php:1378
+msgid "Lowercase letters and numbers, at least 4."
+msgstr "Lletres minúscules i números, com a mínim 4."
+
+#: src/Registration.php:1386
+msgid "Signing up needs JavaScript: your browser solves a small puzzle that shows you are not a robot. Please turn JavaScript on and reload this page."
+msgstr "Per registrar-te cal JavaScript: el teu navegador resol un petit repte que demostra que no ets un robot. Activa JavaScript i torna a carregar aquesta pàgina."
+
+#: src/Registration.php:1392
+msgid "Continue"
+msgstr "Continua"
+
+#: src/Registration.php:1392
+msgid "Create my free site"
+msgstr "Crea el meu web gratuït"
+
+#. translators: 1: a link to the terms of service, 2: a link to the privacy policy.
+#: src/Registration.php:1400
+#, php-format
+msgid "By creating your site you accept the %1$s and the %2$s."
+msgstr "En crear el teu web acceptes les %1$s i la %2$s."
+
+#: src/Registration.php:1401
+msgid "terms of service"
+msgstr "condicions del servei"
+
+#: src/Registration.php:1402
+msgid "privacy policy"
+msgstr "política de privadesa"
+
+#: src/Registration.php:1499
+#: src/Registration.php:1541
+msgid "Mody"
+msgstr "Mody"
+
+#: src/Registration.php:1500
+#: src/Registration.php:1542
+msgid "You"
+msgstr "Tu"
+
+#: src/Registration.php:1501
+#: src/Registration.php:1543
+msgid "What's your name?"
+msgstr "Com et dius?"
+
+#: src/Registration.php:1502
+msgid "Lina"
+msgstr "Lina"
+
+#. translators: %s: the visitor's name.
+#: src/Registration.php:1504
+#: src/Registration.php:1545
+#, php-format
+msgid "Nice to meet you, %s! What's your email address? I'll send your login link there."
+msgstr "Encantat, %s! Quina és la teva adreça electrònica? T'hi enviaré l'enllaç per entrar."
+
+#: src/Registration.php:1505
+#: src/Registration.php:1574
+msgid "you@example.com"
+msgstr "tu@example.com"
+
+#: src/Registration.php:1506
+#: src/Registration.php:1568
+msgid "Send"
+msgstr "Envia"
+
+#: src/Registration.php:1507
+msgid "The registration chat works only on the main site. Here it shows nothing."
+msgstr "El xat de registre només funciona al lloc principal. Aquí no mostra res."
+
+#: src/Registration.php:1508
+msgid "Registration is closed, so visitors see \"Registration opens soon.\" instead of the chat."
+msgstr "El registre és tancat, així que els visitants veuen «El registre obre aviat.» en lloc del xat."
+
+#. translators: %s: a site's monthly price, such as 7.99 EUR.
+#: src/Registration.php:1519
+#, php-format
+msgid "Hi! I'm Mody. Answer four quick questions, then pay the first month by card: %s a month per site, VAT included. Your site is ready right after."
+msgstr "Hola! Soc Mody. Respon quatre preguntes ràpides i paga el primer mes amb targeta: %s al mes per web, IVA inclòs. El teu web estarà a punt tot seguit."
+
+#: src/Registration.php:1521
+msgid "Hi! I'm Mody. Answer four quick questions and your free website is ready, no card needed. Mody Cloud is open to people who live in Spain for now."
+msgstr "Hola! Soc Mody. Respon quatre preguntes ràpides i el teu web gratuït estarà a punt, sense targeta. De moment, Mody Cloud està obert a qui viu a Espanya."
+
+#: src/Registration.php:1546
+msgid "What's the name of your project or website?"
+msgstr "Com es diu el teu projecte o web?"
+
+#. translators: 1: a suggested address, such as bakery.mody.cloud, 2: the part every address ends with, such as .mody.cloud.
+#: src/Registration.php:1548
+#, php-format
+msgid "Your site's address will be %1$s. Keep it, or type the part you want before %2$s."
+msgstr "L'adreça del teu web serà %1$s. Queda-te-la o escriu la part que vulguis abans de %2$s."
+
+#. translators: %s: the part every address ends with, such as .mody.cloud.
+#: src/Registration.php:1550
+#, php-format
+msgid "Now choose your site's address: type the part before %s. Lowercase letters and numbers, at least 4."
+msgstr "Ara tria l'adreça del teu web: escriu la part abans de %s. Lletres minúscules i números, com a mínim 4."
+
+#. translators: %s: an address, such as bakery.mody.cloud.
+#: src/Registration.php:1552
+#, php-format
+msgid "Keep %s"
+msgstr "Quedar-me %s"
+
+#: src/Registration.php:1553
+msgid "Here is what I have. Mody Cloud is open to people who live in Spain for now: if you do, shall I create your account and your site?"
+msgstr "Això és el que tinc. De moment, Mody Cloud està obert a qui viu a Espanya: si és el teu cas, creo el teu compte i el teu web?"
+
+#: src/Registration.php:1555
+msgid "Name"
+msgstr "Nom"
+
+#: src/Registration.php:1557
+msgid "Project"
+msgstr "Projecte"
+
+#: src/Registration.php:1558
+msgid "Address"
+msgstr "Adreça"
+
+#: src/Registration.php:1560
+msgid "I live in Spain: create my site"
+msgstr "Visc a Espanya: crea el meu web"
+
+#: src/Registration.php:1561
+msgid "Change something"
+msgstr "Canviar alguna cosa"
+
+#: src/Registration.php:1562
+msgid "What would you like to change?"
+msgstr "Què vols canviar?"
+
+#: src/Registration.php:1563
+msgid "Creating your account and your site… This takes a few seconds."
+msgstr "Creant el teu compte i el teu web… Triga uns segons."
+
+#: src/Registration.php:1567
+msgid "Log in"
+msgstr "Entra"
+
+#: src/Registration.php:1569
+msgid "Checking…"
+msgstr "Comprovant…"
+
+#: src/Registration.php:1570
+msgid "Something went wrong. Please try again."
+msgstr "Alguna cosa ha fallat. Torna-ho a provar."
+
+#: src/Registration.php:1571
+msgid "The connection failed. Check your connection and try again."
+msgstr "La connexió ha fallat. Comprova la connexió i torna-ho a provar."
+
+#: src/Registration.php:1575
+msgid "For example: Lina's Bakery"
+msgstr "Per exemple: Forn de la Lina"
+
+#: src/Registration.php:1576
+msgid "yourname"
+msgstr "elteunom"
+
+#: assets/register-block.js:95
+msgid "Registration"
+msgstr "Registre"
+
+#: blocks/register/block.json
+msgctxt "block title"
+msgid "Mody registration"
+msgstr "Registre de Mody"
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr "registrar-se"
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr "registre"
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "trial"
+msgstr "prova"
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "account"
+msgstr "compte"
+
+#: blocks/register/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr "xat"
+
+#: blocks/register/block.json
+msgctxt "block description"
+msgid "The chat that creates a free member account and its first site. It works only on the main site."
+msgstr "El xat que crea un compte gratuït de membre i el seu primer lloc. Només funciona al lloc principal."

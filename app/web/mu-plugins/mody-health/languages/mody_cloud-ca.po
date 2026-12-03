@@ -1,0 +1,215 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Health 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-health.php
+msgid "Mody Health"
+msgstr ""
+
+#. Description of the plugin
+#: mody-health.php
+msgid "How the platform is doing at a glance, for super admins: accounts and sign-ups, sites and space, Mody's tokens this month and what they cost, and what failed."
+msgstr "Com va la plataforma d'un cop d'ull, per a superadministradors: comptes i registres, llocs i espai, els tokens de Mody aquest mes i el que costen, i el que ha fallat."
+
+#. Author of the plugin
+#: mody-health.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/HealthPage.php:34
+msgid "Mody's tokens this month"
+msgstr "Els tokens de Mody aquest mes"
+
+#: src/HealthPage.php:35
+#: src/HealthPage.php:207
+msgid "Accounts"
+msgstr "Comptes"
+
+#: src/HealthPage.php:36
+msgid "Sites and space"
+msgstr "Llocs i espai"
+
+#: src/HealthPage.php:37
+msgid "What failed"
+msgstr "El que ha fallat"
+
+#: src/HealthPage.php:46
+#: src/HealthPage.php:118
+msgid "Health"
+msgstr "Salut"
+
+#: src/HealthPage.php:120
+msgid "Health sections"
+msgstr "Seccions de Salut"
+
+#: src/HealthPage.php:132
+msgid "The network"
+msgstr "La xarxa"
+
+#: src/HealthPage.php:135
+msgid "How the platform is doing, read live from the database. Nothing here changes anything."
+msgstr "Com va la plataforma, llegit en directe de la base de dades. Aquí no es pot canviar res."
+
+#: src/HealthPage.php:173
+msgid "Mody Agent is not active."
+msgstr "Mody Agent no està actiu."
+
+#: src/HealthPage.php:178
+msgid "Used so far"
+msgstr "Utilitzat fins ara"
+
+#. translators: %s: an amount in EUR.
+#: src/HealthPage.php:178
+#: src/HealthPage.php:179
+#, php-format
+msgid "(about %s EUR)"
+msgstr "(uns %s EUR)"
+
+#. translators: %s: an amount in EUR.
+#: src/HealthPage.php:179
+msgid "At this pace, the month"
+msgstr "Amb aquest ritme, el mes sencer"
+
+#: src/HealthPage.php:183
+msgid "The sites that used the most"
+msgstr "Els llocs que més n'han fet servir"
+
+#: src/HealthPage.php:183
+msgid "Site"
+msgstr "Lloc"
+
+#: src/HealthPage.php:183
+msgid "Tokens"
+msgstr "Tokens"
+
+#: src/HealthPage.php:183
+msgid "Of its month"
+msgstr "Del límit del mes"
+
+#: src/HealthPage.php:186
+msgid "near its allowance"
+msgstr "a prop del seu límit"
+
+#. translators: %s: EUR per million tokens.
+#: src/HealthPage.php:191
+#, php-format
+msgid "Every request counts, super admins' too. Cost estimated at %s EUR a million tokens (Infomaniak's price with our mix of prompt and answer tokens)."
+msgstr "Cada petició compta, també les dels superadministradors. Cost estimat en %s EUR per milió de tokens (el preu d'Infomaniak amb la nostra barreja de tokens d'entrada i de resposta)."
+
+#: src/HealthPage.php:201
+msgid "Mody Members is not active."
+msgstr "Mody Members no està actiu."
+
+#: src/HealthPage.php:208
+msgid "By status"
+msgstr "Per estat"
+
+#: src/HealthPage.php:209
+msgid "New in the last day, week, 30 days"
+msgstr "Nous en l'últim dia, setmana, 30 dies"
+
+#: src/HealthPage.php:210
+msgid "Joined through an invite"
+msgstr "S'han unit amb una invitació"
+
+#: src/HealthPage.php:211
+msgid "Sign-ups"
+msgstr "Registres"
+
+#: src/HealthPage.php:211
+msgid "Open, to invited people only"
+msgstr "Oberts, només per a persones convidades"
+
+#: src/HealthPage.php:211
+msgid "Open to everyone"
+msgstr "Oberts a tothom"
+
+#: src/HealthPage.php:211
+msgid "Closed"
+msgstr "Tancats"
+
+#: src/HealthPage.php:225
+msgid "Member sites"
+msgstr "Llocs de membres"
+
+#: src/HealthPage.php:226
+msgid "Space used in all"
+msgstr "Espai utilitzat en total"
+
+#: src/HealthPage.php:227
+msgid "At 80% of their space or more"
+msgstr "Al 80% del seu espai o més"
+
+#: src/HealthPage.php:227
+#: src/HealthPage.php:246
+msgid "None"
+msgstr "Cap"
+
+#: src/HealthPage.php:240
+msgid "Site creations failed, last 30 days"
+msgstr "Creacions de llocs fallides, últims 30 dies"
+
+#: src/HealthPage.php:243
+msgid "Mody's answers that ended in an error, last 7 days"
+msgstr "Respostes de Mody que han acabat en error, últims 7 dies"
+
+#. translators: 1: errors, 2: all answers.
+#: src/HealthPage.php:243
+#, php-format
+msgid "%1$s of %2$s"
+msgstr "%1$s de %2$s"
+
+#: src/HealthPage.php:246
+msgid "Custom domains"
+msgstr "Dominis propis"
+
+#: src/HealthPage.php:250
+msgid "Payments"
+msgstr "Pagaments"
+
+#: src/HealthPage.php:251
+msgid "Offered to members"
+msgstr "Oferts als membres"
+
+#: src/HealthPage.php:251
+msgid "Off: members are offered nothing"
+msgstr "Desactivats: no s'ofereix res als membres"
+
+#. translators: 1: on or off, 2: live, test or none.
+#: src/HealthPage.php:253
+#, php-format
+msgid "switch %1$s, key %2$s"
+msgstr "interruptor %1$s, clau %2$s"
+
+#. translators: 1: on or off, 2: live, test or none.
+#: src/HealthPage.php:253
+msgid "on"
+msgstr "activat"
+
+#. translators: 1: on or off, 2: live, test or none.
+#: src/HealthPage.php:253
+msgid "off"
+msgstr "desactivat"
+
+#: src/HealthPage.php:257
+msgid "Nothing to report: the plugins this reads are not active."
+msgstr "Res a informar: les extensions que això llegeix no estan actives."
+
+#. translators: %d: a site's ID.
+#: src/Report.php:162
+#, php-format
+msgid "deleted site #%d"
+msgstr "lloc esborrat #%d"

@@ -1,0 +1,343 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Styles 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-styles.php
+msgid "Mody Styles"
+msgstr ""
+
+#. Description of the plugin
+#: mody-styles.php
+msgid "Writes a site's Global Styles for the plugins that change them: the design presets (the theme's style variations), palette colors, and a guarded patch of the rest."
+msgstr ""
+
+#. Author of the plugin
+#: mody-styles.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Screens.php:49
+msgid "the Style Book"
+msgstr ""
+
+#: src/Screens.php:53
+msgid "Styles"
+msgstr ""
+
+#: src/Screens.php:54
+msgid "Styles → Browse styles"
+msgstr ""
+
+#: src/Screens.php:55
+msgid "Styles → Colors"
+msgstr ""
+
+#: src/Screens.php:56
+msgid "Styles → Colors → Palette"
+msgstr ""
+
+#: src/Screens.php:57
+msgid "Styles → Typography"
+msgstr ""
+
+#: src/Screens.php:58
+msgid "Styles → Layout"
+msgstr ""
+
+#: src/Screens.php:59
+msgid "Styles → Blocks"
+msgstr ""
+
+#: src/Screens.php:60
+msgid "Styles → Revisions"
+msgstr ""
+
+#: src/SiteDesign.php:84
+msgid "No color to change."
+msgstr ""
+
+#. translators: %s: the rejected value.
+#: src/SiteDesign.php:89
+#, php-format
+msgid "\"%s\" is not a six-digit hex color such as #ff7f50."
+msgstr ""
+
+#. translators: %s: the preset names.
+#: src/SiteDesign.php:142
+#: src/SiteDesign.php:270
+#, php-format
+msgid "There is no such preset. The presets are: %s."
+msgstr ""
+
+#: src/SiteDesign.php:181
+msgid "The site's styles could not be loaded."
+msgstr ""
+
+#: src/SiteDesign.php:217
+msgid "The site's styles could not be saved. Please try again."
+msgstr ""
+
+#: src/SiteDesign.php:238
+msgid "The site's styles were saved, but the new colors do not show. Please check the styles in the Site Editor."
+msgstr ""
+
+#: src/SiteDesign.php:264
+msgid "Give either a preset or colors, not both."
+msgstr ""
+
+#: src/SiteDesign.php:274
+msgid "Give a preset, or at least one of the primary, secondary and accent colors."
+msgstr ""
+
+#: src/SiteDesign.php:298
+msgid "See the new colors"
+msgstr ""
+
+#: src/SiteStyles.php:101
+msgid "Give `changes`: an object with `styles` and/or `settings`."
+msgstr ""
+
+#. translators: %d: a number of bytes.
+#: src/SiteStyles.php:105
+#, php-format
+msgid "The changes are too large (at most %d bytes). Change fewer styles at a time."
+msgstr ""
+
+#. translators: %s: the refused keys.
+#: src/SiteStyles.php:110
+#, php-format
+msgid "Only `styles` and `settings` can change, not: %s."
+msgstr ""
+
+#: src/SiteStyles.php:132
+msgid "`styles` must be an object."
+msgstr ""
+
+#. translators: %s: style paths.
+#: src/SiteStyles.php:158
+#, php-format
+msgid "WordPress does not know these styles: %s."
+msgstr ""
+
+#: src/SiteStyles.php:163
+msgid "Nothing changed: the site's styles already have these values."
+msgstr ""
+
+#. translators: %s: style paths.
+#: src/SiteStyles.php:185
+#, php-format
+msgid "The styles were saved, but these changes did not survive WordPress's safety filter: %s. Check Styles → Revisions in the Site Editor."
+msgstr ""
+
+#: src/SiteStyles.php:202
+msgid "See the new styles"
+msgstr ""
+
+#: src/SiteStyles.php:288
+msgid "`settings` must be an object."
+msgstr ""
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:315
+#, php-format
+msgid "`settings.%s` must be a CSS width such as 800px."
+msgstr ""
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:372
+#, php-format
+msgid "`%s` must be a list of entries with a slug."
+msgstr ""
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:387
+#, php-format
+msgid "Every entry of `%s` needs a slug of lowercase letters, digits and hyphens."
+msgstr ""
+
+#. translators: %s: a font slug.
+#: src/SiteStyles.php:396
+#, php-format
+msgid "The theme's font \"%s\" cannot change. Install another family in the Font Library and use it instead."
+msgstr ""
+
+#. translators: 1: a slug, 2: a settings path.
+#: src/SiteStyles.php:401
+#, php-format
+msgid "\"%1$s\" is one of the theme's presets in `%2$s`: it stays, only its value changes."
+msgstr ""
+
+#. translators: %s: a slug.
+#: src/SiteStyles.php:447
+#, php-format
+msgid "The name of \"%s\" must be plain text (no &, quotes or tags), at most 60 characters."
+msgstr ""
+
+#. translators: 1: a slug, 2: the value key, such as color.
+#: src/SiteStyles.php:452
+#, php-format
+msgid "The new preset \"%1$s\" needs its %2$s."
+msgstr ""
+
+#. translators: %s: a color slug.
+#: src/SiteStyles.php:510
+#, php-format
+msgid "The color \"%s\" must be a six-digit hex code such as #ff7f50."
+msgstr ""
+
+#. translators: %s: a preset slug.
+#: src/SiteStyles.php:520
+#, php-format
+msgid "The size of \"%s\" must be a CSS size such as 1.5rem."
+msgstr ""
+
+#. translators: 1: a gradient slug, 2: why it is refused.
+#: src/SiteStyles.php:540
+#, php-format
+msgid "The gradient \"%1$s\" %2$s Write it as linear-gradient(135deg, var:preset|color|primary 0%%, var:preset|color|accent 100%%) or radial-gradient(circle, var:preset|color|base 0%%, var:preset|color|primary 100%%), with the palette's colors only."
+msgstr ""
+
+#: src/SiteStyles.php:544
+msgid "is not a linear or radial gradient."
+msgstr ""
+
+#. translators: %d: the most stops.
+#: src/SiteStyles.php:556
+#, php-format
+msgid "needs 2 to %d color stops."
+msgstr ""
+
+#. translators: %s: a color stop.
+#: src/SiteStyles.php:562
+#, php-format
+msgid "has the color stop \"%s\", which is not a palette color."
+msgstr ""
+
+#. translators: %s: a color slug.
+#: src/SiteStyles.php:567
+#, php-format
+msgid "uses \"%s\", which is not in the palette."
+msgstr ""
+
+#: src/SiteStyles.php:570
+msgid "has a stop beyond 100%."
+msgstr ""
+
+#. translators: %s: a font size slug.
+#: src/SiteStyles.php:593
+#, php-format
+msgid "The fluid size of \"%s\" must be false, or min and max sizes."
+msgstr ""
+
+#. translators: 1: a font slug, 2: the installed font slugs.
+#: src/SiteStyles.php:682
+#, php-format
+msgid "The font \"%1$s\" is not installed on this site. Fonts come only from the Font Library (Styles → Typography → Fonts), where the owner can install it. Installed: %2$s."
+msgstr ""
+
+#. translators: 1: a font slug, 2: the installed font slugs.
+#. translators: 1: a preset type, 2: a slug, 3: the slugs that exist.
+#: src/SiteStyles.php:682
+#: src/SiteStyles.php:864
+msgid "none"
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:705
+#: src/SiteStyles.php:767
+#, php-format
+msgid "`%s` must be an object."
+msgstr ""
+
+#. translators: 1: an element name, 2: the element names.
+#: src/SiteStyles.php:723
+#, php-format
+msgid "There is no \"%1$s\" element. The elements are: %2$s."
+msgstr ""
+
+#. translators: %s: a block name.
+#: src/SiteStyles.php:732
+#, php-format
+msgid "There is no \"%s\" block."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:761
+#, php-format
+msgid "`%s` must be a shadow preset, such as var:preset|shadow|natural, or none."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:792
+#, php-format
+msgid "`%s` has characters or a URL that styles may not contain."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:796
+#, php-format
+msgid "`%s` must name one of the site's gradient presets, such as var:preset|gradient|primary-to-accent."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:801
+#, php-format
+msgid "`%s` must name a palette color, such as var:preset|color|accent. To use a new color, add it to settings.color.palette first."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:805
+#, php-format
+msgid "`%s` contains a color code. Styles name palette colors, such as var(--wp--preset--color--accent)."
+msgstr ""
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:808
+#, php-format
+msgid "`%s` must name a font family preset, such as var:preset|font-family|inter."
+msgstr ""
+
+#. translators: 1: a preset slug, 2: a style path.
+#: src/SiteStyles.php:861
+#, php-format
+msgid "\"%1$s\" cannot be removed: `%2$s` still uses it. Change that style too."
+msgstr ""
+
+#. translators: 1: a preset type, 2: a slug, 3: the slugs that exist.
+#: src/SiteStyles.php:864
+#, php-format
+msgid "There is no %1$s preset \"%2$s\". The site has: %3$s."
+msgstr ""
+
+#. translators: 1: a color slug, 2: a gradient slug.
+#: src/SiteStyles.php:874
+#, php-format
+msgid "\"%1$s\" cannot be removed: the gradient \"%2$s\" still uses it. Change or remove that gradient too."
+msgstr ""
+
+#: src/SiteStyles.php:1179
+msgid "Nothing was saved."
+msgstr ""
+
+#: src/SiteStyles.php:1182
+msgid "Styles take color, typography, spacing, border, shadow and dimensions, in styles, elements and blocks. Settings take the palette, font sizes, font families, spacing sizes and the layout widths. No CSS."
+msgstr ""
+
+#. translators: %s: a style or settings path.
+#: src/SiteStyles.php:1194
+#, php-format
+msgid "`%s` cannot be changed."
+msgstr ""

@@ -57,6 +57,9 @@ use Mody\Styles\SiteDesign;
 use Mody\Agent\Site\SiteSettings;
 use Mody\Agent\SiteEditor;
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;

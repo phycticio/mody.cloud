@@ -38,6 +38,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_action( 'enqueue_block_editor_assets', array( PaletteOnly::class, 'enqueue' ) );
 
 // WordPress's update notice from mody.cloud, when installed as a normal plugin (never on Mody Cloud's network).
