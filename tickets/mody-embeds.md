@@ -1,6 +1,6 @@
-# Mody Embeds: custom embeds, first a Mixcloud channel
+# Mody Embeds: custom embeds (a Mixcloud channel, Beatport)
 
-**Builds on:** the embeds decision of 2026-11-11 (embeds are the member's choice), [independent Mody plugins](independent-mody-plugins.md), [Spanish by default](spanish-by-default.md) · **Feeds:** members' sites, first `www.phycticio.com` · **Status:** built on 2026-12-05, not deployed · **Issue:** [#58](https://github.com/phycticio/mody.cloud/issues/58)
+**Builds on:** the embeds decision of 2026-11-11 (embeds are the member's choice), [independent Mody plugins](independent-mody-plugins.md), [Spanish by default](spanish-by-default.md) · **Feeds:** members' sites, first `www.phycticio.com` · **Status:** part 1 (Mixcloud) deployed 2026-12-05 in `43f3375`; part 2 (Beatport) built 2026-12-05, not deployed · **Issues:** [#58](https://github.com/phycticio/mody.cloud/issues/58) (Mixcloud), [#60](https://github.com/phycticio/mody.cloud/issues/60) (Beatport)
 
 ## Goal (maintainer, 2026-12-05)
 > Quiero crear un bloque de embed de mixcloud para phycticio.com para embeber mi canal de mixcloud en la web. Pero no quiero instalar un plugin para ello, podrias agregar un plugin de mody llamado mody-embeds para todos los custom embeds que puedan aparecer?
@@ -37,12 +37,27 @@ Asked what the block shows, the maintainer chose **the latest show's player and 
 
 **Inference:** Mixcloud is in the United Kingdom, in Europe but outside the EU. The server's request is made because a member chose to embed their channel, so it falls under the embeds decision of 2026-11-11 and not under rule 1. The visitor's browser loads Mixcloud's player anyway, as with any embed.
 
+## Part 2: Beatport (maintainer, 2026-12-05)
+> Now I want to embed the beatport player and inserting this as HTML is not working properly <iframe src="https://embed.beatport.com/?id=911195&amp;type=chart" width="100%" height="362" frameborder="0" scrolling="no"></iframe>
+
+**Why the HTML does not work:**
+- **The iframe is removed on save.** The Custom HTML block on the page was empty, in the page and in its revisions. On a multisite only super admins have `unfiltered_html`, and the site's administrator is not one, so WordPress strips the `<iframe>` (checked on production, 2026-12-05).
+- **That is right for members:** they do not get to save raw HTML.
+
+**The plan:** Beatport has no oEmbed, so Mody Embeds writes the player:
+- **An embed handler** for a Beatport chart's, release's or track's address, or the player's own address. Only the number and the type reach the iframe.
+- **A "Beatport" variation** of WordPress's own Embed block.
+- **The editor's preview** is answered without fetching Beatport.
+- **No request from our server** to Beatport.
+
 ## Open questions
 - Q1. Which other embeds belong here when they come up. Each one is added to this plugin, not to a new plugin.
 
 ## Results
 
-**Built on 2026-12-05** (`feature/#58-mody-embeds`), not deployed.
+### Part 1: the Mixcloud channel
+
+**Built on 2026-12-05** (`feature/#58-mody-embeds`). **Deployed 2026-12-05 in `43f3375`** (#59): the block is registered on `www.phycticio.com`, production reads Mixcloud's API; the maintainer put the block on the site ("that worked flawlessly").
 
 - **The plugin `mody-embeds`:**
   - **Files:** `app/web/mu-plugins/mody-embeds/` with its loader, `TextDomain`, `Mixcloud` (the channel and its shows) and `MixcloudChannel` (the block).
@@ -62,5 +77,22 @@ Asked what the block shows, the maintainer chose **the latest show's player and 
   - `scripts/mody-translations-test.php`: passes.
   - `scripts/export-portable-test.sh`: 55 of 55 pass, and Mody Embeds activates on a plain WordPress.
   - **Headless browser, local member site:** the editor (the address form, a wrong address, the preview) and the page at desktop and phone width (no sideways scroll). Clicking a show plays it. No JavaScript errors.
-- **Not done:** the block on `www.phycticio.com` (after the deploy, in the editor: Insert → Mixcloud channel, then paste the channel's address).
+
+### Part 2: Beatport
+
+**Built on 2026-12-05** (`feature/#60-beatport-embed`), not deployed.
+
+- **`Beatport` (src/Beatport.php):**
+  - **Two embed handlers:**
+    - a page: `beatport.com/<chart|release|track>/<name>/<id>`, with or without a language prefix such as `/es/` or `/pt-br/`;
+    - the player's address: `embed.beatport.com/?id=…&type=…`, in any order, `&amp;` too.
+  - **Each gives Beatport's player** with a title: 362 pixels for a chart or a release, which list their tracks, and 162 for a track. A bad number or type stays a link.
+  - **The editor's preview:** the oEmbed proxy answers with the player at once for a Beatport address (`rest_dispatch_request`, after the route's permission check), instead of WordPress fetching the page first to look for oEmbed. Logged out, the proxy still refuses.
+- **`assets/beatport-variation.js`:** "Beatport" in the inserter, a variation of the Embed block. Pasting a Beatport address picks it, and the sidebar names the block "Beatport". Plain JS, no build step.
+- **Words:** 6 new texts, in Spanish and Catalan (Claude's).
+- **Tests:**
+  - **`scripts/embeds-test.php`, part 4:** the addresses, the heights, other addresses untouched, bad numbers and types, an Embed block on the page, the editor's preview for both kinds of address, logged out refused, and no request to Beatport. All checks pass.
+  - **`scripts/mody-translations-test.php`:** passes.
+  - **Headless browser, local member site (as the member, not a super admin):** a saved Embed block shows Beatport's player on the page (chart 911195, 362 pixels). In the editor, the variation is offered, the preview shows the player, and pasting the player's own address (`embed.beatport.com/?id=911195&type=chart`) picks Beatport. No JavaScript errors.
+- **Not done:** the block on `www.phycticio.com`'s page 45. After the deploy, put an Embed block (or "Beatport") where the Custom HTML block is, and paste `https://embed.beatport.com/?id=911195&type=chart`.
 

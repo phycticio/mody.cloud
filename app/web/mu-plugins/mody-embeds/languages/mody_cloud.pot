@@ -21,12 +21,24 @@ msgstr ""
 
 #. Description of the plugin
 #: mody-embeds.php
-msgid "Embeds WordPress does not cover well, as blocks. The first: a Mixcloud channel, with its latest show's player and a list of its recent shows."
+msgid "Embeds WordPress does not cover well: a Mixcloud channel, with its latest show's player and a list of its recent shows, and Beatport's player for a chart, a release or a track."
 msgstr ""
 
 #. Author of the plugin
 #: mody-embeds.php
 msgid "Mody Cloud"
+msgstr ""
+
+#: src/Beatport.php:169
+msgid "Beatport player: a track"
+msgstr ""
+
+#: src/Beatport.php:170
+msgid "Beatport player: a release"
+msgstr ""
+
+#: src/Beatport.php:171
+msgid "Beatport player: a chart"
 msgstr ""
 
 #. translators: %s: a Mixcloud channel's name.
@@ -45,6 +57,18 @@ msgstr ""
 #: src/MixcloudChannel.php:121
 #, php-format
 msgid "Recent shows of %s"
+msgstr ""
+
+#: assets/beatport-variation.js:22
+msgid "music"
+msgstr ""
+
+#: assets/beatport-variation.js:22
+msgid "chart"
+msgstr ""
+
+#: assets/beatport-variation.js:23
+msgid "Embed a Beatport chart, release or track: paste its address."
 msgstr ""
 
 #: assets/mixcloud-channel-block.js:14

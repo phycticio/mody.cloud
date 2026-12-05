@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Mody Embeds
- * Description:       Embeds WordPress does not cover well, as blocks. The first: a Mixcloud channel, with its latest show's player and a list of its recent shows.
+ * Description:       Embeds WordPress does not cover well: a Mixcloud channel, with its latest show's player and a list of its recent shows, and Beatport's player for a chart, a release or a track.
  * Version:           1.0.0
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
@@ -24,6 +24,13 @@
  *   API for the channel's newest shows (Mixcloud, cached for an hour and
  *   shared by every site) and shows the newest in Mixcloud's player, with
  *   the recent ones listed below; a click plays one in the same player.
+ *
+ * - **Beatport** (Beatport, 2026-12-05): Beatport has no oEmbed and its
+ *   embed code is an iframe, which WordPress removes when a member saves it.
+ *   An embed handler turns a Beatport chart's, release's or track's address
+ *   into its player, in WordPress's own Embed block ("Beatport" in the
+ *   inserter) or alone on its line. Nothing is asked of Beatport by our
+ *   server.
  *
  * It names no other Mody plugin.
  *
@@ -52,3 +59,4 @@ spl_autoload_register(
 TextDomain::register( __DIR__ );
 
 MixcloudChannel::register();
+Beatport::register();

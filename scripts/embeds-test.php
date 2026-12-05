@@ -13,8 +13,12 @@
  * 3. The block: registered, the player with the newest show, the list, the
  *    count, light or dark, the link without shows, nothing without a channel,
  *    everything escaped.
+ * 4. Beatport: the addresses that give its player (alone on a line, in the
+ *    Embed block, in the editor's preview through the oEmbed proxy), what
+ *    reaches the iframe, and the addresses that stay links.
  */
 
+use Mody\Embeds\Beatport;
 use Mody\Embeds\Mixcloud;
 use Mody\Embeds\MixcloudChannel;
 
@@ -183,6 +187,78 @@ $check( 'No channel: nothing', '' === $render( array( 'url' => 'https://example.
 $requests = array();
 $render( array( 'url' => 'https://example.com/x' ) );
 $check( 'No channel: no request', array() === $requests );
+
+// 4. Beatport.
+$section( '4. Beatport' );
+$any_request = array();
+$spy         = static function ( $preempt, $args, $url ) use ( &$any_request ) {
+	$any_request[] = $url;
+	return $preempt;
+};
+add_filter( 'pre_http_request', $spy, -1, 3 );
+$embed = static fn( string $url ): string => (string) $GLOBALS['wp_embed']->autoembed( "\n$url\n" );
+$cases = array(
+	'https://www.beatport.com/chart/the-after-office/911195'          => array( 'chart', '911195' ),
+	'https://beatport.com/es/chart/the-after-office/911195/'          => array( 'chart', '911195' ),
+	'https://www.beatport.com/release/some-release/4123456?foo=1'     => array( 'release', '4123456' ),
+	'http://www.beatport.com/pt-br/track/some-track/18234567'         => array( 'track', '18234567' ),
+	'https://embed.beatport.com/?id=911195&amp;type=chart'            => array( 'chart', '911195' ),
+	'https://embed.beatport.com/?type=track&id=18234567'              => array( 'track', '18234567' ),
+);
+$wrong = array();
+foreach ( $cases as $url => [ $type, $id ] ) {
+	$html = $embed( $url );
+	$src  = 'src="https://embed.beatport.com/?id=' . $id . '&#038;type=' . $type . '"';
+	if ( ! str_contains( $html, $src ) || ! str_contains( $html, 'height="' . Beatport::HEIGHTS[ $type ] . '"' ) ) {
+		$wrong[] = "$url: " . trim( $html );
+	}
+}
+$check( sprintf( 'Pages and player addresses give the player (%d cases)', count( $cases ) ), array() === $wrong, implode( ' | ', $wrong ) );
+$check( 'A chart gets 362 pixels, a track 162', str_contains( $embed( 'https://www.beatport.com/chart/x/1' ), 'height="362"' ) && str_contains( $embed( 'https://www.beatport.com/track/x/1' ), 'height="162"' ) );
+$check( 'The player has a title', str_contains( $embed( 'https://www.beatport.com/chart/x/1' ), 'title="Beatport player: a chart"' ) );
+$untouched = array(
+	'https://www.beatport.com/label/some-label/123',
+	'https://www.beatport.com/chart/x/12a',
+	'https://evil.example/www.beatport.com/chart/x/1',
+	'https://www.beatport.com.evil.example/chart/x/1',
+);
+$wrong = array();
+foreach ( $untouched as $url ) {
+	if ( str_contains( $embed( $url ), 'embed.beatport.com' ) ) {
+		$wrong[] = $url;
+	}
+}
+$check( 'Other addresses are not Beatport\'s player', array() === $wrong, implode( ' ', $wrong ) );
+// WordPress never hands an address with quotes or tags to a handler; the handler checks anyway.
+$html = Beatport::embed_player( array( '', 'id=1"onload="alert(1)&type=chart' ), array(), 'https://embed.beatport.com/?id=1"onload="alert(1)&type=chart', array() );
+$check( 'A player address with a bad number stays a link, escaped', ! str_contains( $html, '<iframe' ) && ! str_contains( $html, '"onload' ) && str_starts_with( $html, '<a href=' ) );
+$html = Beatport::embed_player( array( '', 'id=1&type=x"><script>' ), array(), 'https://embed.beatport.com/?id=1&type=x"><script>', array() );
+$check( 'A player address with a bad type gives no player', ! str_contains( $html, '<iframe' ) && ! str_contains( $html, '<script' ) );
+$block = '<!-- wp:embed {"url":"https://www.beatport.com/chart/the-after-office/911195","providerNameSlug":"beatport","responsive":false} -->' . "\n"
+	. '<figure class="wp-block-embed is-provider-beatport wp-block-embed-beatport"><div class="wp-block-embed__wrapper">' . "\n"
+	. 'https://www.beatport.com/chart/the-after-office/911195' . "\n</div></figure>\n<!-- /wp:embed -->";
+$html  = apply_filters( 'the_content', $block );
+$check( 'In an Embed block, the page shows the player', str_contains( $html, 'wp-block-embed-beatport' ) && str_contains( $html, 'src="https://embed.beatport.com/?id=911195&#038;type=chart"' ), substr( $html, 0, 300 ) );
+$admins = get_users( array( 'role' => 'administrator', 'number' => 1 ) );
+$admin  = $admins[0] ?? null;
+if ( $admin ) {
+	wp_set_current_user( $admin->ID );
+	$request = new WP_REST_Request( 'GET', '/oembed/1.0/proxy' );
+	$request->set_param( 'url', 'https://www.beatport.com/chart/the-after-office/911195' );
+	$response = rest_do_request( $request );
+	$data     = (array) $response->get_data();
+	$check( 'The editor\'s preview (the oEmbed proxy) gives the player', 200 === $response->get_status() && str_contains( (string) ( $data['html'] ?? '' ), 'embed.beatport.com/?id=911195' ), $response->get_status() . ' ' . wp_json_encode( $data ) );
+	$request = new WP_REST_Request( 'GET', '/oembed/1.0/proxy' );
+	$request->set_param( 'url', 'https://embed.beatport.com/?id=911195&type=chart' );
+	$data = (array) rest_do_request( $request )->get_data();
+	$check( 'And for the player\'s own address', str_contains( (string) ( $data['html'] ?? '' ), 'height="362"' ) );
+	wp_set_current_user( 0 );
+	$request = new WP_REST_Request( 'GET', '/oembed/1.0/proxy' );
+	$request->set_param( 'url', 'https://www.beatport.com/chart/the-after-office/911195' );
+	$check( 'Logged out, the proxy still refuses', 401 === rest_do_request( $request )->get_status() );
+}
+$check( 'Nothing is asked of Beatport by our server, for its addresses', array() === array_filter( $any_request, static fn( $u ) => Beatport::matches( (string) $u ) ), implode( ' ', $any_request ) );
+remove_filter( 'pre_http_request', $spy, -1 );
 
 remove_filter( 'pre_http_request', $fake, 0 );
 foreach ( array( 'testchannel', 'brokenchannel', 'nochannel' ) as $channel ) {

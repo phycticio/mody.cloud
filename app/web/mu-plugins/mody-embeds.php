@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Mody Embeds
- * Description: Embeds WordPress does not cover well, as blocks: a Mixcloud channel's latest show and its recent shows. Always active.
+ * Description: Embeds WordPress does not cover well: a Mixcloud channel's latest show and its recent shows, Beatport's player. Always active.
  * Author:      Mody Cloud
  * License:     GPL-2.0-or-later
  *
