@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mody SEO 1.0.0\n"
+"Project-Id-Version: Mody SEO 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Description of the plugin
 #: mody-seo.php
-msgid "How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used."
+msgid "How each page and post shows in search results and in shared links: an SEO title and an SEO description in the editor's sidebar, printed in the page's head with Open Graph tags and the featured image. Without them, the page's title and excerpt are used."
 msgstr ""
 
 #. Author of the plugin

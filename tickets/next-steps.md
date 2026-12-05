@@ -2,7 +2,7 @@
 
 The ordered list of what comes next. Each item links to its ticket, and the details live there. Update this list whenever a ticket is finished or the order changes.
 
-**Last updated:** 2026-12-05: deploys recorded. Production runs `ed9701c` (deployed 2026-12-05: Mody Embeds' Beatport player, #60 (#61)). Before: 2026-12-05, `43f3375`, Mody Embeds' Mixcloud channel block, #58 (#59); 2026-12-05, `01b506d`, every Mody screen in Spanish and Catalan, #54 parts 5 and 6 (#57), and wp-admin's menu fully Spanish; 2026-12-01, `9d8c0c3`, Spanish by default, #54 parts 1 to 4 (#55), with #51 to #53; 2026-11-26, the first real signup (aliris.mody.cloud) and two-step login on production; 2026-11-22, the plugins' zips on mody.cloud and Nginx restarted; 2026-11-21, nine deploys (`3a39a7b` to `bf80931`, Mody Security replacing Wordfence among them). Each ticket's Results hold the details.
+**Last updated:** 2026-12-05: Open Graph and the share image built in Mody SEO 1.1.0 ([#63](https://github.com/phycticio/mody.cloud/issues/63), not deployed); the Mody Embeds deploys recorded. Production runs `ed9701c` (deployed 2026-12-05: Mody Embeds' Beatport player, #60 (#61)). Before: 2026-12-05, `43f3375`, Mody Embeds' Mixcloud channel block, #58 (#59); 2026-12-05, `01b506d`, every Mody screen in Spanish and Catalan, #54 parts 5 and 6 (#57), and wp-admin's menu fully Spanish; 2026-12-01, `9d8c0c3`, Spanish by default, #54 parts 1 to 4 (#55), with #51 to #53; 2026-11-26, the first real signup (aliris.mody.cloud) and two-step login on production; 2026-11-22, the plugins' zips on mody.cloud and Nginx restarted; 2026-11-21, nine deploys (`3a39a7b` to `bf80931`, Mody Security replacing Wordfence among them). Each ticket's Results hold the details.
 
 ## Now: the launch
 Mody Cloud launches as a free service ([free-mvp.md](free-mvp.md), deployed 2026-11-20 in `990aa62`): one free site per account, 500 MB, Mody's 5 million tokens a month, sign-ups from Spain only, no payments. The checklist is [M5-01](M5-01-hardening-launch.md) ([#10](https://github.com/phycticio/mody.cloud/issues/10)).
@@ -17,6 +17,7 @@ Mody Cloud launches as a free service ([free-mvp.md](free-mvp.md), deployed 2026
    - Beatport's player from its address in the Embed block, in `ed9701c`.
 
    **The maintainer's:** the Beatport block on `www.phycticio.com`'s page 45, in place of the empty Custom HTML block.
+8. **Shared links show the page** ([seo.md](seo.md), [#63](https://github.com/phycticio/mody.cloud/issues/63)): Open Graph and `twitter:card` in Mody SEO 1.1.0, with the featured image (else the site logo, else the site icon). Built and tested 2026-12-05; then a merge and a deploy. **The maintainer's:** the 1.1.0 zip on mody.cloud (`./bin/package --upload=prod seo`).
 
 ## Waiting on the maintainer
 - **The legal pages:** published in Spanish (the version that prevails), Catalan and English since 2026-12-01; the adviser's read, Spanish first ([legal-pages.md](legal-pages.md)).

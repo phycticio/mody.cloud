@@ -97,7 +97,7 @@ Every Mody plugin, all loaded as MU plugins (since 2026-11-17 there is no `mody-
 | `mody-patterns` | The Mody pattern collection and placeholders | Yes |
 | `mody-profiles` | Profile pictures, initials, one network profile | Yes |
 | `mody-security` | ALTCHA, rate limits, secrets, hardening | No |
-| `mody-seo` | A page's search appearance | Yes |
+| `mody-seo` | A page's search appearance and its shared links (Open Graph, 2026-12-05) | Yes |
 | `mody-sites` | The New site wizard, provisioning, the quota | No |
 | `mody-spectra` | Spectra without its outside connections | Yes |
 | `mody-storage` | 500 MB per site | No |

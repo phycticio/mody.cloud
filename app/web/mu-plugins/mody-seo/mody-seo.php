@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       Mody SEO
- * Description:       How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used.
- * Version:           1.0.0
+ * Description:       How each page and post shows in search results and in shared links: an SEO title and an SEO description in the editor's sidebar, printed in the page's head with Open Graph tags and the featured image. Without them, the page's title and excerpt are used.
+ * Version:           1.1.0
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
  * Requires PHP:      8.1
@@ -24,9 +24,14 @@
  *   WordPress's own ("Page title – Site"). The SEO description is the
  *   `<meta name="description">`; without one, the page's excerpt; with
  *   neither, no tag (search engines pick a snippet).
+ * - **Shared links** (OpenGraph, 2026-12-05): Open Graph and `twitter:card`
+ *   tags, the same title and description, and the featured image (else the
+ *   site logo, else the site icon), so a link shared in a social network or
+ *   a chat shows the page.
  *
  * It names no other Mody plugin's class except, when present, Mody
- * Languages' Translations. Mody's agent changes the fields through
+ * Languages' Translations and Head (a page's language and its published
+ * translations, for Open Graph). Mody's agent changes the fields through
  * `mody/update-seo`, in Mody Agent.
  *
  * @package Mody\Seo
@@ -55,6 +60,7 @@ TextDomain::register( __DIR__ );
 
 Fields::register();
 Head::register();
+OpenGraph::register();
 Panel::register();
 
 // WordPress's update notice from mody.cloud, when installed as a normal plugin (never on Mody Cloud's network).

@@ -29,7 +29,7 @@
 		"seo": {
 			"name": "Mody SEO",
 			"line": "An SEO title and an SEO description for every page and post, in the editor's sidebar.",
-			"version": "1.0.0",
+			"version": "1.1.0",
 			"ready": true,
 			"page": {
 				"seo_title": "Mody SEO: a free, simple SEO plugin for WordPress | Mody Cloud",
@@ -112,7 +112,7 @@
 					"Open a page in the editor: the Search engines panel is in the sidebar."
 				],
 				"install_cli_label": "With WP-CLI:",
-				"install_cli": "wp plugin install mody-seo-1.0.0.zip --activate",
+				"install_cli": "wp plugin install mody-seo-1.1.0.zip --activate",
 				"mody_heading": "Built into every Mody Cloud site",
 				"mody_text": "On Mody Cloud, Mody SEO is already on, and Mody, your site's AI agent, writes the SEO title and description for you when you ask. Free: one site, no card, for people who live in Spain.",
 				"mody_button": "Create your free site",
