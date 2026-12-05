@@ -1,6 +1,6 @@
 # SEO: search appearance on every site, and an agent that knows it
 
-**Builds on:** the agent (M3), site languages ([site-languages.md](site-languages.md)), the `ai` plugin lockdown (M4) · **Feeds:** [M5-01](M5-01-hardening-launch.md) · **Status:** planned on 2026-11-10. The maintainer answered Q1 to Q4 the same day: our own build, in its own `mody-seo` MU plugin, our own description field, and signup sites start hidden (done ahead of this ticket, see Q4). **A smaller cut is built (2026-11-12 to 2026-11-16, not deployed): the `mody-seo` MU plugin with an SEO title and an SEO description on every page and post (the sidebar and the head), and the agent's `mody/update-seo`; see [Results](#results).**
+**Builds on:** the agent (M3), site languages ([site-languages.md](site-languages.md)), the `ai` plugin lockdown (M4) · **Feeds:** [M5-01](M5-01-hardening-launch.md) · **Status:** planned on 2026-11-10. The maintainer answered Q1 to Q4 the same day: our own build, in its own `mody-seo` MU plugin, our own description field, and signup sites start hidden (done ahead of this ticket, see Q4). **A smaller cut is built (2026-11-12 to 2026-11-16, not deployed): the `mody-seo` MU plugin with an SEO title and an SEO description on every page and post (the sidebar and the head), and the agent's `mody/update-seo`; see [Results](#results).** **Open Graph and the share image built on 2026-12-05 ([#63](https://github.com/phycticio/mody.cloud/issues/63), not deployed).**
 
 ## Goal (maintainer, 2026-11-10)
 > let's plan a simple SEO plugin that should be available for everyone and that the agent should be aware about so it can suggest SEO improvements or change SEO settings general or from a page.
@@ -269,4 +269,26 @@ The maintainer asked how the agent could improve a page's, the home page's or an
 
 **Tests:** `scripts/seo-test.php`, run on a member site (`--url=https://alpha.mody.local`): the plugin (a MU plugin of its own, in the export, the fields in REST with their limits and permissions, the sidebar loaded and the `ai` plugin's panel removed), the head (also over HTTP: one description tag), the ability and every refusal, `generate` with fake answers, the agent with fake answers, and four real requests. On 2026-11-16, 66 checks passed, the real ones 12 of 12 over three runs ("How could this page do better on Google?" suggested without a call; "Write a search description for this page" and "Give the Shop page a meta description too" called `generate`; a given title was saved). `scripts/export-portable-test.sh` (a plain WordPress running the six plugins: the SEO title and description in the page's head): 53 of 53. Also passed: `ai-agent-chat-test.php`, `agent-edit-test.php`, `agent-bubble-test.php`, `languages-test.php`, `images-test.php`, `ai-plugin-brand-context-test.php`, `export-database-test.php`, `export-archives-test.php`. `ai-plugin-lockdown-test.php` (1 check) fails the same way on `main`. On 2026-11-14, `agent-eval.php` passed 30 of 31; the miss, "Publish the Prices page" (no editor, so the same prompt and tools as before), passed 3 of 3 when its group was run again.
 
-**Not built from the plan:** noindex per page, Open Graph and Twitter tags, the sitemap, the audit codes and `seo_context()` in the prompt without the editor, a description for every generated page (part 7), Generate in the panel (Mody writes one when asked), `hide_from_search` (the setting `search_engines_visible` already does it, with Apply). **Archives** (category, tag, author) still get WordPress's title and no description.
+### Open Graph and the share image (2026-12-05, [#63](https://github.com/phycticio/mody.cloud/issues/63))
+
+Asked by the maintainer on 2026-12-05: "the seo plugin does not add an image to the seo links, should we add the seo image using the featured image of the post and also add the opengraph tags". Built from this ticket's plan ("How it works"), not deployed.
+
+- **`Mody\Seo\OpenGraph`, on `wp_head` after the description and hreflang:**
+  - **Where:** pages, posts, the posts page and the front page; archives get nothing.
+  - **`og:title`:** the SEO title, else the page's own title; on the front page, the site's title.
+  - **`og:description`:** the description search results get.
+  - **The rest:** `og:url` (the canonical address), `og:type` (`article` for a post, with `article:published_time` and `article:modified_time`; `website` otherwise) and `og:site_name`.
+  - **`og:locale`:** the page's language from Mody Languages (`ca` becomes `ca_ES`), with `og:locale:alternate` for its published translations.
+  - **`og:image`:** the featured image, else the site logo, else the site icon, with its width, height, type and alt text from the media library (no request).
+  - **`twitter:card`:** `summary_large_image` with a featured image, `summary` otherwise.
+  - **A password-protected page:** no description and no image.
+- **`Head::page()` is public,** so both classes read the same page. Mody Languages' `Head` joins `Translations` as the only other plugin's classes `mody-seo` names, both behind `class_exists()`.
+- **Mody SEO 1.1.0:** the header's version, the readme's Stable tag and Changelog, and `scripts/product-pages.json`. The 1.1.0 zip is not uploaded (`./bin/package --upload=prod seo`, the maintainer's).
+- **Tests:**
+  - **`scripts/seo-test.php`,** new part "Shared links" and one more check over HTTP: all checks pass offline on `alpha.mody.local`.
+  - **`scripts/mody-translations-test.php`:** passes.
+  - **`scripts/standalone-test.sh`:** 112 of 112 pass, on a plain WordPress, single site and multisite.
+- **The main site locally** (`mody.local`, `/en/`, `/ca/`): each prints its own locale with the other two as alternates, its title and description, and the site logo. Nothing else prints Open Graph, so there are no duplicates.
+- **Inference:** every upload is WebP (`mody-images`). Facebook, X, LinkedIn and WhatsApp are believed to show WebP previews; not checked with each.
+
+**Not built from the plan:** noindex per page, the sitemap, the audit codes and `seo_context()` in the prompt without the editor, a description for every generated page (part 7), Generate in the panel (Mody writes one when asked), `hide_from_search` (the setting `search_engines_visible` already does it, with Apply). **Archives** (category, tag, author) still get WordPress's title and no description.

@@ -19,11 +19,6 @@ msgstr ""
 msgid "Mody SEO"
 msgstr ""
 
-#. Description of the plugin
-#: mody-seo.php
-msgid "How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used."
-msgstr "Cómo se muestra cada página y entrada en los resultados de búsqueda: un título SEO y una descripción SEO en la barra lateral del editor, impresos en la cabecera de la página. Sin ellos, se usan el título y el extracto de la página."
-
 #. Author of the plugin
 #: mody-seo.php
 msgid "Mody Cloud"
@@ -70,3 +65,8 @@ msgstr "Vacío: los resultados de búsqueda muestran el extracto, en gris."
 #: assets/seo-panel.js:95
 msgid "Empty, with no excerpt: search engines pick a snippet of the text."
 msgstr "Vacío y sin extracto: los buscadores eligen un fragmento del texto."
+
+#. Description of the plugin
+#: mody-seo.php
+msgid "How each page and post shows in search results and in shared links: an SEO title and an SEO description in the editor's sidebar, printed in the page's head with Open Graph tags and the featured image. Without them, the page's title and excerpt are used."
+msgstr "Cómo se ve cada página y entrada en los resultados de búsqueda y en los enlaces compartidos: un título SEO y una descripción SEO en la barra lateral del editor, que se imprimen en la cabecera de la página con etiquetas Open Graph y la imagen destacada. Sin ellos, se usan el título y el extracto de la página."

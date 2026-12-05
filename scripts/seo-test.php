@@ -42,6 +42,7 @@ use Mody\Export\Portable;
 use Mody\Agent\Site\SeoTool;
 use Mody\Seo\Fields;
 use Mody\Seo\Head;
+use Mody\Seo\OpenGraph;
 use Mody\Seo\Panel;
 
 if ( 'production' === wp_get_environment_type() ) {
@@ -199,8 +200,8 @@ $named = array();
 foreach ( array_merge( array( $dir . '/mody-seo.php' ), glob( $dir . '/src/*.php' ) ) as $file ) {
 	$named = array_merge( $named, Portable::class_names( (string) file_get_contents( $file ) ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 }
-$foreign = array_filter( array_unique( $named ), static fn( string $name ): bool => str_starts_with( ltrim( $name, '\\' ), 'Mody\\' ) && ! str_starts_with( ltrim( $name, '\\' ), 'Mody\\Seo\\' ) && 'Mody\\Languages\\Translations' !== ltrim( $name, '\\' ) );
-$check( '... names no other Mody class (Translations only if there)', ! $foreign, implode( ', ', $foreign ) );
+$foreign = array_filter( array_unique( $named ), static fn( string $name ): bool => str_starts_with( ltrim( $name, '\\' ), 'Mody\\' ) && ! str_starts_with( ltrim( $name, '\\' ), 'Mody\\Seo\\' ) && ! in_array( ltrim( $name, '\\' ), array( 'Mody\\Languages\\Translations', 'Mody\\Languages\\Head' ), true ) );
+$check( '... names no other Mody class (Translations and Languages\\Head, only if there)', ! $foreign, implode( ', ', $foreign ) );
 $check( '... the downloaded site carries it, active', 'mody-seo.php' === ( Portable::PLUGINS['mody-seo'] ?? '' ) && in_array( 'mody-seo/mody-seo.php', Portable::active_plugins(), true ) );
 $check( 'the fields on pages and posts, not on media', array( 'post', 'page' ) === array_values( array_intersect( array( 'post', 'page' ), Fields::post_types() ) ) && ! in_array( 'attachment', Fields::post_types(), true ) );
 $registered = get_registered_meta_keys( 'post', 'page' );
@@ -284,6 +285,88 @@ update_option( 'show_on_front', 'posts' );
 $check( '... or the latest posts', str_contains( SeoTool::home_page(), 'latest posts' ) );
 update_option( 'show_on_front', $reading['show_on_front'] );
 
+// Shared links: Open Graph and twitter:card (2026-12-05).
+echo "\nShared links\n";
+$og = static function (): array {
+	$tags = array();
+	foreach ( OpenGraph::tags() as [ , $key, $value ] ) {
+		$tags[ $key ][] = $value;
+	}
+	return $tags;
+};
+$one = static fn( array $tags, string $key ): string => (string) ( $tags[ $key ][0] ?? '' );
+// An image in the media library: a 1200x630 WebP, made here.
+$uploads = wp_upload_dir();
+$picture = $uploads['path'] . "/og-test-{$suffix}.webp";
+$canvas  = imagecreatetruecolor( 1200, 630 );
+imagewebp( $canvas, $picture );
+imagedestroy( $canvas );
+$image = (int) wp_insert_attachment( array( 'post_mime_type' => 'image/webp', 'post_title' => 'OG test', 'post_status' => 'inherit' ), $picture );
+wp_update_attachment_metadata( $image, wp_generate_attachment_metadata( $image, $picture ) );
+update_post_meta( $image, '_wp_attachment_image_alt', 'A repaired city bike' );
+$created[] = $image;
+$branding  = array( 'site_logo' => get_option( 'site_logo' ), 'site_icon' => get_option( 'site_icon' ), 'custom_logo' => get_theme_mod( 'custom_logo' ) );
+register_shutdown_function(
+	static function () use ( $branding ): void {
+		update_option( 'site_logo', $branding['site_logo'] );
+		update_option( 'site_icon', $branding['site_icon'] );
+		set_theme_mod( 'custom_logo', $branding['custom_logo'] );
+	}
+);
+update_option( 'site_logo', 0 );
+update_option( 'site_icon', 0 );
+remove_theme_mod( 'custom_logo' );
+
+$visit( '?page_id=' . $about );
+$tags = $og();
+$check( 'a page: og:title is its SEO title', 'Bike repairs in Bilbao | Test' === $one( $tags, 'og:title' ), $one( $tags, 'og:title' ) );
+$check( '... og:description, the same as search results', Head::description() === $one( $tags, 'og:description' ) && '' !== $one( $tags, 'og:description' ) );
+$check( '... og:url, the canonical address', get_permalink( $about ) === $one( $tags, 'og:url' ) );
+$check( '... og:type website, og:site_name, og:locale', 'website' === $one( $tags, 'og:type' ) && $one( $tags, 'og:site_name' ) === wp_strip_all_tags( html_entity_decode( get_bloginfo( 'name' ), ENT_QUOTES ) ) && 1 === preg_match( '/^[a-z]{2}_[A-Z]{2}$/', $one( $tags, 'og:locale' ) ), $one( $tags, 'og:locale' ) );
+$check( '... no image anywhere: no og:image, twitter:card summary', ! isset( $tags['og:image'] ) && 'summary' === $one( $tags, 'twitter:card' ) );
+set_post_thumbnail( $about, $image );
+$tags = $og();
+$check( 'with a featured image: og:image, its size, type and alt', str_ends_with( $one( $tags, 'og:image' ), "og-test-{$suffix}.webp" ) && '1200' === $one( $tags, 'og:image:width' ) && '630' === $one( $tags, 'og:image:height' ) && 'image/webp' === $one( $tags, 'og:image:type' ) && 'A repaired city bike' === $one( $tags, 'og:image:alt' ), wp_json_encode( $tags ) );
+$check( '... and twitter:card summary_large_image', 'summary_large_image' === $one( $tags, 'twitter:card' ) );
+delete_post_thumbnail( $about );
+update_option( 'site_icon', $image );
+$tags = $og();
+$check( 'no featured image: the site icon', str_ends_with( $one( $tags, 'og:image' ), "og-test-{$suffix}.webp" ) && 'summary' === $one( $tags, 'twitter:card' ) );
+update_option( 'site_icon', 0 );
+update_option( 'site_logo', $image );
+$check( '... the site logo before it', str_ends_with( $one( $og(), 'og:image' ), "og-test-{$suffix}.webp" ) );
+$visit( '?page_id=' . $plain );
+$check( 'no SEO title: the page\'s own title', 'Plain ' . $suffix === $one( $og(), 'og:title' ), $one( $og(), 'og:title' ) );
+set_post_thumbnail( $locked, $image );
+$visit( '?page_id=' . $locked );
+$tags = $og();
+$check( 'a password-protected page: no description, no image', ! isset( $tags['og:description'] ) && ! isset( $tags['og:image'] ) && 'Locked ' . $suffix === $one( $tags, 'og:title' ), wp_json_encode( $tags ) );
+$visit( '?p=' . $news );
+$tags = $og();
+$check( 'a post: og:type article, with its dates', 'article' === $one( $tags, 'og:type' ) && get_post_time( 'c', true, $news ) === $one( $tags, 'article:published_time' ) && '' !== $one( $tags, 'article:modified_time' ) );
+$visit( '?p=' . $copy );
+$check( 'a translation: its own language', ! class_exists( '\Mody\Languages\Translations' ) || 'es_ES' === $one( $og(), 'og:locale' ), $one( $og(), 'og:locale' ) );
+$check( 'locales in Open Graph\'s form', 'ca_ES' === OpenGraph::og_locale( 'ca' ) && 'es_ES' === OpenGraph::og_locale( 'es_ES' ) && 'de_DE' === OpenGraph::og_locale( 'de_DE_formal' ) && 'pt_BR' === OpenGraph::og_locale( 'pt_BR' ) );
+update_option( 'show_on_front', 'page' );
+update_option( 'page_on_front', $plain );
+$visit( '?page_id=' . $plain );
+$check( 'the front page: the site\'s title without an SEO title', $one( $og(), 'og:title' ) === wp_strip_all_tags( html_entity_decode( get_bloginfo( 'name' ), ENT_QUOTES ) ) );
+update_option( 'show_on_front', 'posts' );
+$visit( '?paged=1' ); // An empty query sets nothing.
+$tags = $og();
+$check( 'a front page of latest posts: the site, its address', is_front_page() && home_url( '/' ) === $one( $tags, 'og:url' ) && 'website' === $one( $tags, 'og:type' ) && str_ends_with( $one( $tags, 'og:image' ), "og-test-{$suffix}.webp" ), wp_json_encode( $tags ) );
+foreach ( $reading as $option => $value ) {
+	update_option( $option, $value );
+}
+$visit( '?cat=1' );
+$check( 'an archive: nothing', array() === OpenGraph::tags() );
+$visit( '?page_id=' . $about );
+ob_start();
+OpenGraph::print_tags();
+$printed = (string) ob_get_clean();
+$check( 'printed as meta tags, escaped', str_contains( $printed, '<meta property="og:title" content="Bike repairs in Bilbao | Test" />' ) && str_contains( $printed, '<meta name="twitter:card" content="summary' ) );
+set_post_thumbnail( $about, $image );
+
 // Over HTTP: what a visitor's browser gets.
 $web = gethostbyname( 'mody.local' );
 add_action(
@@ -301,6 +384,7 @@ $response = wp_remote_get( get_permalink( $about ), array( 'sslverify' => false,
 $html     = (string) wp_remote_retrieve_body( $response );
 $check( 'over HTTP: one description tag, the SEO description', 1 === substr_count( $html, '<meta name="description"' ) && str_contains( $html, 'content="Same-day city bike repairs in Bilbao, with parts from local makers."' ), wp_remote_retrieve_response_code( $response ) . ', ' . substr_count( $html, '<meta name="description"' ) . ' tag(s)' );
 $check( '... and the SEO title', str_contains( $html, '<title>Bike repairs in Bilbao | Test</title>' ) );
+$check( '... and Open Graph once, with the featured image', 1 === substr_count( $html, '<meta property="og:title"' ) && str_contains( $html, '<meta property="og:image" content="' ) && str_contains( $html, "og-test-{$suffix}.webp" ) && str_contains( $html, 'summary_large_image' ) );
 
 // 3. The ability -------------------------------------------------------------------------
 

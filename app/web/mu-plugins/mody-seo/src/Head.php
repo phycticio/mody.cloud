@@ -74,8 +74,9 @@ final class Head {
 
 	/**
 	 * The page or post being shown, if one is; on the posts page, that page.
+	 * OpenGraph reads the same page.
 	 */
-	private static function page(): ?\WP_Post {
+	public static function page(): ?\WP_Post {
 		if ( is_home() && ! is_front_page() && get_option( 'page_for_posts' ) ) {
 			$post = get_post( (int) get_option( 'page_for_posts' ) );
 			return $post instanceof \WP_Post && 'publish' === $post->post_status ? $post : null;
