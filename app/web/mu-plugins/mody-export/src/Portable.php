@@ -40,6 +40,7 @@ final class Portable {
 		'antispam-bee'      => 'antispam_bee.php',
 		'mody-admin-colors' => 'mody-admin-colors.php',
 		'mody-antispam'     => 'mody-antispam.php',
+		'mody-embeds'       => 'mody-embeds.php',
 		'mody-images'       => 'mody-images.php',
 		'mody-languages'    => 'mody-languages.php',
 		'mody-login'        => 'mody-login.php',
