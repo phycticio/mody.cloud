@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mody/mixcloud-channel",
+	"title": "Mixcloud channel",
+	"category": "embed",
+	"icon": "format-audio",
+	"description": "A Mixcloud channel: its latest show in Mixcloud's player and its recent shows listed below. A new show appears by itself.",
+	"keywords": [ "mixcloud", "music", "dj", "radio", "podcast", "embed" ],
+	"textdomain": "mody_cloud",
+	"attributes": {
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"count": {
+			"type": "integer",
+			"default": 5,
+			"minimum": 0,
+			"maximum": 10
+		},
+		"light": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"link": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"editorScript": "mody-mixcloud-channel-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js"
+}

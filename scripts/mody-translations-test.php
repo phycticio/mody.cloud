@@ -40,6 +40,7 @@ const ENGLISH_ON_PURPOSE = array();
 /** Scripts with their own JSON: plugin => handles. */
 const SCRIPTS = array(
 	'mody-seo'       => array( 'mody-seo-panel' ),
+	'mody-embeds'    => array( 'mody-mixcloud-channel-editor' ),
 	'mody-languages' => array( 'mody-language-switcher-editor', 'mody-admin-language' ),
 	'mody-members'   => array( 'mody-register-block' ),
 	'mody-dashboard' => array( 'mody-analytics-board' ),

@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Embeds 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-embeds.php
+msgid "Mody Embeds"
+msgstr ""
+
+#. Description of the plugin
+#: mody-embeds.php
+msgid "Embeds WordPress does not cover well, as blocks. The first: a Mixcloud channel, with its latest show's player and a list of its recent shows."
+msgstr "Incrustaciones que WordPress no resuelve bien, como bloques. La primera: un canal de Mixcloud, con el reproductor de su último show y la lista de sus shows recientes."
+
+#. Author of the plugin
+#: mody-embeds.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: %s: a Mixcloud channel's name.
+#: src/MixcloudChannel.php:85
+#, php-format
+msgid "Listen to %s on Mixcloud"
+msgstr "Escucha a %s en Mixcloud"
+
+#. translators: %s: the show's name.
+#: src/MixcloudChannel.php:102
+#, php-format
+msgid "Mixcloud player: %s"
+msgstr "Reproductor de Mixcloud: %s"
+
+#. translators: %s: a Mixcloud channel's name.
+#: src/MixcloudChannel.php:121
+#, php-format
+msgid "Recent shows of %s"
+msgstr "Shows recientes de %s"
+
+#: assets/mixcloud-channel-block.js:14
+msgid "Your channel’s address, for example https://www.mixcloud.com/yourname/"
+msgstr "La dirección de tu canal, por ejemplo https://www.mixcloud.com/tunombre/"
+
+#: assets/mixcloud-channel-block.js:22
+msgid "Mixcloud channel"
+msgstr "Canal de Mixcloud"
+
+#: assets/mixcloud-channel-block.js:23
+msgid "Paste your Mixcloud channel’s address. The block shows its latest show and lists the recent ones; a new show appears by itself."
+msgstr "Pega la dirección de tu canal de Mixcloud. El bloque muestra su último show y lista los recientes; un show nuevo aparece solo."
+
+#: assets/mixcloud-channel-block.js:38
+#: assets/mixcloud-channel-block.js:61
+msgid "Channel address"
+msgstr "Dirección del canal"
+
+#: assets/mixcloud-channel-block.js:47
+msgid "Embed"
+msgstr "Incrustar"
+
+#: assets/mixcloud-channel-block.js:59
+msgid "Settings"
+msgstr "Ajustes"
+
+#: assets/mixcloud-channel-block.js:70
+msgid "Shows in the list"
+msgstr "Shows en la lista"
+
+#: assets/mixcloud-channel-block.js:71
+msgid "The latest show plays first; a click on another plays it. 0 shows only the player."
+msgstr "El último show suena primero; al hacer clic en otro, suena ese. Con 0 solo se ve el reproductor."
+
+#: assets/mixcloud-channel-block.js:81
+msgid "Light player"
+msgstr "Reproductor claro"
+
+#: assets/mixcloud-channel-block.js:114
+msgid "This is not a Mixcloud channel’s address. Paste one like https://www.mixcloud.com/yourname/"
+msgstr "Esta no es la dirección de un canal de Mixcloud. Pega una como https://www.mixcloud.com/tunombre/"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block title"
+msgid "Mixcloud channel"
+msgstr "Canal de Mixcloud"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block description"
+msgid "A Mixcloud channel: its latest show in Mixcloud's player and its recent shows listed below. A new show appears by itself."
+msgstr "Un canal de Mixcloud: su último show en el reproductor de Mixcloud y sus shows recientes debajo. Un show nuevo aparece solo."
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "mixcloud"
+msgstr "mixcloud"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "music"
+msgstr "música"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "dj"
+msgstr "dj"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "radio"
+msgstr "radio"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "podcast"
+msgstr "pódcast"
+
+#: blocks/mixcloud-channel/block.json
+msgctxt "block keyword"
+msgid "embed"
+msgstr "incrustar"
