@@ -1,0 +1,1090 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Agent 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-agent.php
+#: src/AgentSettings.php:63
+#: src/AgentSettings.php:64
+#: src/AgentSettings.php:141
+#: src/AgentSettings.php:155
+#: src/AgentSettings.php:157
+msgid "Mody Agent"
+msgstr ""
+
+#. Description of the plugin
+#: mody-agent.php
+msgid "Mody, the site's AI agent: the chat in the editors, the pages it writes in the site's brand, and its tools, through a European model (Infomaniak AI Services)."
+msgstr "Mody, el agente de IA del sitio: el chat en los editores, las páginas que escribe con la marca del sitio y sus herramientas, a través de un modelo europeo (Infomaniak AI Services)."
+
+#. Author of the plugin
+#: mody-agent.php
+#: src/Abilities.php:46
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Abilities.php:47
+msgid "Actions of the Mody Cloud agent on a member site, always faithful to the site's brand: its settings and styles."
+msgstr ""
+
+#: src/Abilities.php:63
+msgid "Generate page"
+msgstr ""
+
+#: src/Abilities.php:64
+msgid "Generates a new page from a description, in the site's brand identity, and saves it as a draft."
+msgstr ""
+
+#: src/Abilities.php:71
+msgid "What the page should contain, in the member's words. The page is written in the language of this text."
+msgstr ""
+
+#: src/Abilities.php:77
+msgid "Optional page title."
+msgstr ""
+
+#: src/Abilities.php:116
+msgid "Open the editor"
+msgstr ""
+
+#: src/Abilities.php:118
+msgid "Opens a Site Editor screen for the owner. Changes nothing."
+msgstr ""
+
+#: src/Abilities.php:196
+msgid "Update the design"
+msgstr ""
+
+#. translators: %s: the preset names.
+#: src/Abilities.php:198
+#, php-format
+msgid "Changes the site's colors: a Mody design preset (%s), or new primary, secondary or accent colors as hex codes."
+msgstr ""
+
+#: src/Abilities.php:257
+msgid "Update the styles"
+msgstr ""
+
+#: src/Abilities.php:258
+msgid "Changes the site's styles: `changes`, a partial theme.json merged into them."
+msgstr ""
+
+#: src/Abilities.php:313
+msgid "Update settings"
+msgstr ""
+
+#: src/Abilities.php:314
+msgid "Changes the site's settings: `changes`, setting name => new value."
+msgstr ""
+
+#: src/Abilities.php:355
+msgid "Update the menu"
+msgstr ""
+
+#: src/Abilities.php:356
+msgid "Replaces the site's menu: `items`, all its links in order."
+msgstr ""
+
+#: src/Abilities.php:397
+msgid "Update search appearance"
+msgstr ""
+
+#: src/Abilities.php:398
+msgid "Changes a page or post's title and description in search results; generate writes the description from its text."
+msgstr ""
+
+#: src/Abilities.php:452
+msgid "Publish page"
+msgstr ""
+
+#: src/Abilities.php:453
+msgid "Publishes a draft page of this site as it is now, found by ID or exact title."
+msgstr ""
+
+#: src/Abilities.php:507
+msgid "Update site settings"
+msgstr ""
+
+#: src/Abilities.php:508
+msgid "Changes the site's identity: title, tagline, mission, tone."
+msgstr ""
+
+#: src/Agent.php:150
+msgid "Writing the page…"
+msgstr "Escribiendo la página…"
+
+#: src/Agent.php:151
+msgid "Changing the colors…"
+msgstr "Cambiando los colores…"
+
+#: src/Agent.php:152
+msgid "Changing the styles…"
+msgstr "Cambiando los estilos…"
+
+#: src/Agent.php:153
+msgid "Publishing the page…"
+msgstr "Publicando la página…"
+
+#: src/Agent.php:154
+#: src/Agent.php:155
+msgid "Changing the settings…"
+msgstr "Cambiando los ajustes…"
+
+#: src/Agent.php:156
+msgid "Changing the menu…"
+msgstr "Cambiando el menú…"
+
+#: src/Agent.php:157
+msgid "Opening the screen…"
+msgstr "Abriendo la pantalla…"
+
+#: src/Agent.php:158
+msgid "Changing how the page shows in search results…"
+msgstr "Cambiando cómo aparece la página en los resultados de búsqueda…"
+
+#: src/Agent.php:360
+msgid "Tell me what you would like to do."
+msgstr "Dime qué te gustaría hacer."
+
+#: src/Agent.php:375
+#: src/ChatController.php:448
+#: src/Hardening.php:85
+msgid "This took too long and was stopped. Please try again."
+msgstr "Esto ha tardado demasiado y se ha detenido. Inténtalo de nuevo."
+
+#: src/Agent.php:392
+msgid "The assistant stopped before it could finish, but part of your request may already be done. Check your site before asking again."
+msgstr "El asistente se ha detenido antes de terminar, pero puede que parte de tu petición ya esté hecha. Revisa tu sitio antes de volver a pedirlo."
+
+#: src/Agent.php:393
+msgid "The assistant is not available right now. Please try again in a moment."
+msgstr "El asistente no está disponible ahora mismo. Inténtalo de nuevo en un momento."
+
+#: src/Agent.php:433
+msgid "I could not finish this request. Please try again, or say it differently."
+msgstr "No he podido terminar esta petición. Inténtalo de nuevo, o dímelo con otras palabras."
+
+#: src/Agent.php:536
+msgid "I cannot do that here. I can create and publish pages, change the site's styles and settings, and open the editor for you."
+msgstr "Eso no puedo hacerlo aquí. Puedo crear y publicar páginas, cambiar los estilos y los ajustes del sitio, y abrirte el editor."
+
+#: src/Agent.php:817
+msgid "Changing the selected block…"
+msgstr "Cambiando el bloque seleccionado…"
+
+#: src/Agent.php:817
+msgid "Changing the page…"
+msgstr "Cambiando la página…"
+
+#. translators: 1: section number, 2: its heading.
+#: src/Agent.php:910
+#, php-format
+msgid "Changing section %1$d: %2$s…"
+msgstr "Cambiando la sección %1$d: %2$s…"
+
+#. translators: 1: how many sections, 2: how many at a time.
+#: src/Agent.php:912
+#, php-format
+msgid "Changing %1$d sections, %2$d at a time…"
+msgstr "Cambiando %1$d secciones, %2$d a la vez…"
+
+#. translators: 1: sections done, 2: all of them, 3: the last one's heading.
+#: src/Agent.php:925
+#, php-format
+msgid "%1$d of %2$d sections done (last: %3$s)…"
+msgstr "%1$d de %2$d secciones hechas (última: %3$s)…"
+
+#. translators: %s: the change, such as "search_engines_visible false".
+#: src/Agent.php:1056
+#, php-format
+msgid "This change needs your confirmation before I make it: %s. Shall I apply it?"
+msgstr "Este cambio necesita tu confirmación antes de que lo haga: %s. ¿Quieres que lo aplique?"
+
+#: src/Agent.php:1058
+msgid "The page you have open was written by someone else, so I do not change the site because of it without asking you first."
+msgstr "La página que tienes abierta la ha escrito otra persona, así que no hago cambios en el sitio a raíz de ella sin preguntarte antes."
+
+#. translators: 1: "the styles" or "the site settings", 2: the change, such as "primary color #2e8b57".
+#: src/Agent.php:1060
+#, php-format
+msgid "You have unsaved changes to %1$s in the editor, so I have not made this change yet: %2$s. What should I do with your changes first?"
+msgstr "Tienes cambios sin guardar en el editor (%1$s), así que todavía no he hecho este cambio: %2$s. ¿Qué hago primero con tus cambios?"
+
+#: src/Agent.php:1061
+msgid "the site settings"
+msgstr "los ajustes del sitio"
+
+#: src/Agent.php:1061
+msgid "the menu"
+msgstr "el menú"
+
+#: src/Agent.php:1061
+msgid "the styles"
+msgstr "los estilos"
+
+#. translators: %s: a design preset, such as "Forest".
+#: src/Agent.php:1098
+#, php-format
+msgid "the %s preset"
+msgstr "el diseño %s"
+
+#. translators: 1: primary, secondary or accent, 2: a hex color.
+#: src/Agent.php:1103
+#, php-format
+msgid "%1$s color %2$s"
+msgstr "color %1$s %2$s"
+
+#. translators: 1: a setting's name, 2: its new value.
+#. translators: 1: a path in the styles, such as "styles.color.background", 2: its new value.
+#: src/Agent.php:1112
+#: src/Agent.php:1288
+#, php-format
+msgid "%1$s → \"%2$s\""
+msgstr "%1$s → \"%2$s\""
+
+#. translators: %s: the menu's items, such as "Home, About, Contact".
+#: src/Agent.php:1117
+#, php-format
+msgid "the menu becomes: %s"
+msgstr "el menú pasa a ser: %s"
+
+#. translators: %s: addresses, such as "https://example.com".
+#: src/Agent.php:1122
+#, php-format
+msgid "new links to: %s"
+msgstr "nuevos enlaces a: %s"
+
+#. translators: 1: title, tagline, mission or tone, 2: the new value.
+#: src/Agent.php:1130
+#, php-format
+msgid "%1$s \"%2$s\""
+msgstr "%1$s \"%2$s\""
+
+#: src/Agent.php:1139
+msgid "a change to the site's settings"
+msgstr "un cambio en los ajustes del sitio"
+
+#: src/Agent.php:1141
+msgid "a change to the site's identity (title, tagline, mission or tone)"
+msgstr "un cambio en la identidad del sitio (título, descripción corta, misión o tono)"
+
+#: src/Agent.php:1144
+msgid "a change to the site's styles"
+msgstr "un cambio en los estilos del sitio"
+
+#: src/Agent.php:1146
+msgid "a change to the site's menu"
+msgstr "un cambio en el menú del sitio"
+
+#: src/Agent.php:1148
+msgid "a change to how a page shows in search results"
+msgstr "un cambio en cómo aparece una página en los resultados de búsqueda"
+
+#: src/Agent.php:1150
+msgid "a change to the site"
+msgstr "un cambio en el sitio"
+
+#. translators: 1: a page title, 2: the new search title.
+#: src/Agent.php:1166
+#, php-format
+msgid "the search title of \"%1$s\" → \"%2$s\""
+msgstr "el título de búsqueda de \"%1$s\" → \"%2$s\""
+
+#. translators: 1: a page title, 2: the new description.
+#: src/Agent.php:1168
+#, php-format
+msgid "the search description of \"%1$s\" → \"%2$s\""
+msgstr "la descripción de búsqueda de \"%1$s\" → \"%2$s\""
+
+#: src/Agent.php:1172
+msgid "automatic"
+msgstr "automático"
+
+#. translators: %s: a page title.
+#: src/Agent.php:1177
+#, php-format
+msgid "a new search description for \"%s\", written from its text"
+msgstr "una nueva descripción de búsqueda para \"%s\", escrita a partir de su texto"
+
+#. translators: 1: a page's title, 2: its ID.
+#: src/Agent.php:1225
+#, php-format
+msgid "publish the page \"%1$s\" (ID %2$d)"
+msgstr "publicar la página \"%1$s\" (ID %2$d)"
+
+#. translators: %d: a page's ID.
+#: src/Agent.php:1231
+#, php-format
+msgid "publish page %d, which I cannot find"
+msgstr "publicar la página %d, que no encuentro"
+
+#. translators: %s: a page's title.
+#: src/Agent.php:1235
+#, php-format
+msgid "publish a page titled \"%s\", which I cannot find"
+msgstr "publicar una página titulada \"%s\", que no encuentro"
+
+#: src/Agent.php:1237
+msgid "publish a page"
+msgstr "publicar una página"
+
+#. translators: %d: how many more changes there are.
+#: src/Agent.php:1261
+#, php-format
+msgid "and %d more"
+msgstr "y %d más"
+
+#. translators: 1: a path in the styles, such as "settings.color.palette", 2: how many entries it gets.
+#: src/Agent.php:1282
+#, php-format
+msgid "%1$s (%2$d entry)"
+msgid_plural "%1$s (%2$d entries)"
+msgstr[0] "%1$s (%2$d elemento)"
+msgstr[1] "%1$s (%2$d elementos)"
+
+#: src/Agent.php:1323
+msgid "Save my changes, then apply"
+msgstr "Guardar mis cambios y aplicar"
+
+#: src/Agent.php:1324
+msgid "Discard my changes, then apply"
+msgstr "Descartar mis cambios y aplicar"
+
+#: src/Agent.php:1325
+msgid "Apply"
+msgstr "Aplicar"
+
+#: src/Agent.php:1326
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/Agent.php:1354
+msgid "This change is no longer waiting. Ask me again."
+msgstr "Este cambio ya no está pendiente. Pídemelo de nuevo."
+
+#: src/Agent.php:1361
+msgid "Cancelled: nothing was changed."
+msgstr "Cancelado: no se ha cambiado nada."
+
+#. translators: %s: why the change failed.
+#: src/Agent.php:1376
+#, php-format
+msgid "The change could not be made: %s"
+msgstr "No se ha podido hacer el cambio: %s"
+
+#: src/Agent.php:1382
+msgid "Done: the change is made."
+msgstr "Hecho: el cambio está aplicado."
+
+#. translators: %s: page title.
+#: src/Agent.php:1435
+#, php-format
+msgid "Open \"%s\" in the Site Editor"
+msgstr "Abrir \"%s\" en el Editor del sitio"
+
+#: src/AgentSettings.php:54
+msgid "Agent events"
+msgstr "Eventos del agente"
+
+#: src/AgentSettings.php:103
+msgid "Sorry, you are not allowed to change these settings."
+msgstr "Lo siento, no tienes permiso para cambiar estos ajustes."
+
+#: src/AgentSettings.php:143
+msgid "Mody Agent sections"
+msgstr "Secciones de Mody Agent"
+
+#: src/AgentSettings.php:158
+msgid "Settings for Mody on every site of the network."
+msgstr "Ajustes de Mody en todos los sitios de la red."
+
+#. translators: %d: number of events deleted.
+#: src/AgentSettings.php:167
+#, php-format
+msgid "Settings saved. %d old event was deleted."
+msgid_plural "Settings saved. %d old events were deleted."
+msgstr[0] "Ajustes guardados. Se ha eliminado %d evento antiguo."
+msgstr[1] "Ajustes guardados. Se han eliminado %d eventos antiguos."
+
+#: src/AgentSettings.php:182
+msgid "Keep agent events for"
+msgstr "Conservar los eventos del agente durante"
+
+#: src/AgentSettings.php:187
+msgid "days"
+msgstr "días"
+
+#. translators: %d: default number of days.
+#: src/AgentSettings.php:194
+#, php-format
+msgid "Every chat request and tool call of the agent, on every site, is recorded with the member's message. Older events are deleted once a day. Default: %d days."
+msgstr "Cada petición del chat y cada llamada a una herramienta del agente, en todos los sitios, se registra con el mensaje del miembro. Los eventos más antiguos se eliminan una vez al día. Por defecto: %d días."
+
+#. translators: 1: number of events, 2: date and time of the oldest one.
+#: src/AgentSettings.php:205
+#, php-format
+msgid "The log holds %1$d event. The oldest is from %2$s."
+msgid_plural "The log holds %1$d events. The oldest is from %2$s."
+msgstr[0] "El registro contiene %1$d evento. El más antiguo es de %2$s."
+msgstr[1] "El registro contiene %1$d eventos. El más antiguo es de %2$s."
+
+#: src/AgentSettings.php:206
+msgid "The log is empty."
+msgstr "El registro está vacío."
+
+#: src/AgentSettings.php:211
+msgid "Save"
+msgstr "Guardar"
+
+#: src/AI/PageGenerator.php:69
+msgid "Describe the page you want."
+msgstr "Describe la página que quieres."
+
+#. translators: %d: number of attempts.
+#: src/AI/PageGenerator.php:78
+#, php-format
+msgid "The page could not be generated: the AI returned invalid content %d times."
+msgstr "No se ha podido generar la página: la IA ha devuelto contenido no válido %d veces."
+
+#: src/AI/PageGenerator.php:105
+#: src/AI/PageGenerator.php:146
+#: src/AI/PageGenerator.php:222
+msgid "Say what to change."
+msgstr "Di qué quieres cambiar."
+
+#. translators: %d: number of attempts.
+#: src/AI/PageGenerator.php:119
+#: src/AI/PageGenerator.php:158
+#, php-format
+msgid "The change could not be made: the AI returned invalid content %d times."
+msgstr "No se ha podido hacer el cambio: la IA ha devuelto contenido no válido %d veces."
+
+#. translators: %s: page title.
+#: src/AI/PageGenerator.php:449
+#: src/SiteEditor.php:211
+#: src/SiteEditor.php:459
+#, php-format
+msgid "the page \"%s\""
+msgstr "la página \"%s\""
+
+#: src/AI/PageGenerator.php:574
+msgid "New page"
+msgstr "Página nueva"
+
+#: src/Budget.php:137
+msgid "This site is read-only until its plan is paid, so Mody cannot work on it. The owner can sort it out on Plan & billing."
+msgstr "Este sitio es de solo lectura hasta que se pague su plan, así que Mody no puede trabajar en él. El propietario puede resolverlo en Plan y facturación."
+
+#. translators: %s: a date and time.
+#: src/Budget.php:232
+#, php-format
+msgid "Mody has done this month's share of work for this site. Your site and the editor keep working as usual, and Mody is back on %s."
+msgstr "Mody ha hecho su parte de trabajo de este mes en este sitio. Tu sitio y el editor siguen funcionando como siempre, y Mody vuelve el %s."
+
+#. translators: %s: a date and time.
+#: src/Budget.php:234
+#, php-format
+msgid "Mody has done its share of work for this site today, to keep the service fair for everyone. Your site and the editor keep working as usual, and Mody is back on %s."
+msgstr "Mody ha hecho su parte de trabajo de hoy en este sitio, para que el servicio sea justo para todos. Tu sitio y el editor siguen funcionando como siempre, y Mody vuelve el %s."
+
+#: src/ChatController.php:170
+#: src/ChatController.php:184
+#: src/ChatController.php:345
+msgid "I am still working on your previous message. Please wait for it to finish."
+msgstr "Sigo trabajando en tu mensaje anterior. Espera a que termine."
+
+#: src/ChatController.php:242
+msgid "This request is unknown or expired."
+msgstr "Esta petición no existe o ha caducado."
+
+#: src/ChatController.php:314
+msgid "Something went wrong. Please try again."
+msgstr "Algo ha salido mal. Inténtalo de nuevo."
+
+#: src/EditorBubble.php:110
+msgid "Ask Mody"
+msgstr "Pregunta a Mody"
+
+#: src/EditorBubble.php:111
+msgid "Close"
+msgstr "Cerrar"
+
+#: src/EditorBubble.php:112
+#: src/EditorBubble.php:155
+msgid "Mody"
+msgstr "Mody"
+
+#: src/EditorBubble.php:113
+msgid "New conversation"
+msgstr "Nueva conversación"
+
+#: src/EditorBubble.php:114
+msgid "Send"
+msgstr "Enviar"
+
+#: src/EditorBubble.php:115
+msgid "Message"
+msgstr "Mensaje"
+
+#: src/EditorBubble.php:116
+msgid "For example: make this paragraph shorter, or create an About page"
+msgstr "Por ejemplo: acorta este párrafo, o crea una página Sobre nosotros"
+
+#: src/EditorBubble.php:117
+msgid "Undo this change"
+msgstr "Deshacer este cambio"
+
+#: src/EditorBubble.php:118
+msgid "Another page is open now, so the change was not applied. Open the page again and ask once more."
+msgstr "Ahora hay otra página abierta, así que no se ha aplicado el cambio. Abre la página de nuevo y vuelve a pedírmelo."
+
+#: src/EditorBubble.php:119
+msgid "The selected block is no longer there, so the change was not applied."
+msgstr "El bloque seleccionado ya no está, así que no se ha aplicado el cambio."
+
+#. translators: %s: a Site Editor screen, such as "Styles → Colors".
+#: src/EditorBubble.php:121
+#, php-format
+msgid "Opened %s."
+msgstr "He abierto %s."
+
+#: src/EditorBubble.php:122
+msgid "Go back"
+msgstr "Volver"
+
+#: src/EditorBubble.php:124
+msgid "You also have unsaved changes here. Where they overlap with this change, the editor shows yours, and saving keeps them."
+msgstr "Aquí también tienes cambios sin guardar. Donde coinciden con este cambio, el editor muestra los tuyos, y al guardar se conservan."
+
+#: src/EditorBubble.php:128
+msgid "Your changes could not be saved, so I made no change. Save them with the editor's Save button, then ask me again."
+msgstr "No se han podido guardar tus cambios, así que no he hecho ningún cambio. Guárdalos con el botón Guardar del editor y vuelve a pedírmelo."
+
+#: src/EditorBubble.php:154
+msgid "You"
+msgstr "Tú"
+
+#: src/EditorBubble.php:156
+msgid "Working on it…"
+msgstr "Trabajando en ello…"
+
+#: src/EditorBubble.php:157
+msgid "Still working. Creating a page can take a minute."
+msgstr "Sigo trabajando. Crear una página puede tardar un minuto."
+
+#: src/EditorBubble.php:158
+msgid "The request failed. Reload the page and try again."
+msgstr "La petición ha fallado. Recarga la página e inténtalo de nuevo."
+
+#: src/EditorBubble.php:159
+msgid "Hello! Tell me what you would like to do with your site. I can create pages (as drafts) and publish them when you ask, change its styles and settings, and open the editor for you."
+msgstr "¡Hola! Dime qué te gustaría hacer con tu sitio. Puedo crear páginas (como borradores) y publicarlas cuando me lo pidas, cambiar sus estilos y ajustes, y abrirte el editor."
+
+#: src/EditorBubble.php:171
+msgid "Create an About page"
+msgstr "Crea una página Sobre nosotros"
+
+#: src/EditorBubble.php:172
+msgid "Create a Contact page"
+msgstr "Crea una página de Contacto"
+
+#: src/EditorBubble.php:173
+msgid "Change the colors"
+msgstr "Cambia los colores"
+
+#: src/EditorBubble.php:174
+msgid "What can you do?"
+msgstr "¿Qué puedes hacer?"
+
+#: src/EditorContext.php:73
+msgid "The template open in the editor was not found."
+msgstr "No se ha encontrado la plantilla abierta en el editor."
+
+#: src/EditorContext.php:76
+msgid "You may not edit the site's templates."
+msgstr "No tienes permiso para editar las plantillas del sitio."
+
+#: src/EditorContext.php:84
+msgid "The page open in the editor was not found."
+msgstr "No se ha encontrado la página abierta en el editor."
+
+#: src/EditorContext.php:87
+msgid "You may not edit the page open in the editor."
+msgstr "No tienes permiso para editar la página abierta en el editor."
+
+#: src/EditorContext.php:98
+msgid "This page is too large for the assistant to read."
+msgstr "Esta página es demasiado grande para que el asistente la lea."
+
+#: src/EditorContext.php:108
+msgid "The selected block could not be read."
+msgstr "No se ha podido leer el bloque seleccionado."
+
+#. translators: %d: the most items.
+#: src/Site/Menu.php:184
+#, php-format
+msgid "A menu has at most %d items."
+msgstr "Un menú tiene como máximo %d elementos."
+
+#. translators: %d: the longest label.
+#: src/Site/Menu.php:194
+#, php-format
+msgid "A menu label has at most %d characters."
+msgstr "La etiqueta de un menú tiene como máximo %d caracteres."
+
+#. translators: %s: a page title.
+#: src/Site/Menu.php:200
+#, php-format
+msgid "Only published pages can be in the menu; \"%s\" is not one."
+msgstr "Solo las páginas publicadas pueden estar en el menú; \"%s\" no es una."
+
+#: src/Site/Menu.php:213
+msgid "Each menu item is a published page's title, or a link with a label and an address (https://…, /path, #anchor, mailto: or tel:)."
+msgstr "Cada elemento del menú es el título de una página publicada, o un enlace con una etiqueta y una dirección (https://…, /path, #anchor, mailto: o tel:)."
+
+#: src/Site/Menu.php:223
+msgid "Submenus can have only one level."
+msgstr "Los submenús solo pueden tener un nivel."
+
+#: src/Site/Menu.php:247
+msgid "Give the menu's items, in order."
+msgstr "Indica los elementos del menú, en orden."
+
+#: src/Site/Menu.php:251
+msgid "This site has no menu yet. Open the header in the Site Editor to add one."
+msgstr "Este sitio aún no tiene menú. Abre la cabecera en el Editor del sitio para añadir uno."
+
+#: src/Site/Menu.php:276
+msgid "Open the menu in the Site Editor"
+msgstr "Abrir el menú en el Editor del sitio"
+
+#: src/Site/PagePublisher.php:49
+msgid "Say which page to publish."
+msgstr "Indica qué página publicar."
+
+#: src/Site/PagePublisher.php:62
+msgid "You cannot publish this page."
+msgstr "No puedes publicar esta página."
+
+#. translators: %s: page title.
+#: src/Site/PagePublisher.php:68
+#, php-format
+msgid "The page \"%s\" is already published."
+msgstr "La página \"%s\" ya está publicada."
+
+#. translators: 1: page title, 2: its status, such as "private".
+#: src/Site/PagePublisher.php:74
+#, php-format
+msgid "The page \"%1$s\" is not a draft (it is %2$s). Only drafts can be published here."
+msgstr "La página \"%1$s\" no es un borrador (su estado es %2$s). Aquí solo se pueden publicar borradores."
+
+#: src/Site/PagePublisher.php:87
+msgid "The page could not be published. Please try again, or use the Publish button in the Site Editor."
+msgstr "No se ha podido publicar la página. Inténtalo de nuevo, o usa el botón Publicar del Editor del sitio."
+
+#. translators: %s: page title.
+#: src/Site/PagePublisher.php:96
+#, php-format
+msgid "View \"%s\""
+msgstr "Ver \"%s\""
+
+#. translators: %d: a page ID.
+#: src/Site/SeoTool.php:61
+#, php-format
+msgid "There is no page or post %d on this site."
+msgstr "No hay ninguna página ni entrada %d en este sitio."
+
+#: src/Site/SeoTool.php:93
+msgid "Say which page to change: its ID or its title."
+msgstr "Indica qué página cambiar: su ID o su título."
+
+#: src/Site/SeoTool.php:99
+msgid "Give a description or generate one, not both."
+msgstr "Da una descripción o genera una, pero no las dos cosas."
+
+#: src/Site/SeoTool.php:102
+msgid "Nothing to change: give a title, a description, or generate one."
+msgstr "No hay nada que cambiar: da un título, una descripción, o genera una."
+
+#: src/Site/SeoTool.php:110
+msgid "You may not change this page."
+msgstr "No tienes permiso para cambiar esta página."
+
+#: src/Site/SeoTool.php:166
+msgid "Writing a description is not available on this site. Write one from the page's text, or ask the owner for it."
+msgstr "Escribir una descripción no está disponible en este sitio. Escribe una a partir del texto de la página, o pídesela al propietario."
+
+#: src/Site/SeoTool.php:170
+msgid "The page has no saved text yet to describe. Nothing was changed. Save it first, or give the description."
+msgstr "La página aún no tiene texto guardado que describir. No se ha cambiado nada. Guárdala primero, o indica la descripción."
+
+#: src/Site/SeoTool.php:173
+#: src/Site/SeoTool.php:177
+msgid "The description could not be written right now. Nothing was changed."
+msgstr "No se ha podido escribir la descripción ahora mismo. No se ha cambiado nada."
+
+#: src/Site/Settings.php:224
+msgid "The administration email is changed by the owner in Settings → General, with a confirmation email."
+msgstr "El propietario cambia el correo de administración en Ajustes → Generales, con un correo de confirmación."
+
+#: src/Site/Settings.php:225
+msgid "The site's default language is set when the site is created. Other languages can be added (other_languages)."
+msgstr "El idioma por defecto del sitio se fija al crearlo. Se pueden añadir otros idiomas (other_languages)."
+
+#: src/Site/Settings.php:226
+msgid "The site's address cannot be changed here."
+msgstr "La dirección del sitio no se puede cambiar aquí."
+
+#: src/Site/Settings.php:227
+msgid "Users and roles are managed on the Users screen, not by Mody."
+msgstr "Los usuarios y los roles se gestionan en la pantalla Usuarios, no con Mody."
+
+#: src/Site/Settings.php:228
+msgid "Plugins are managed by the platform."
+msgstr "Los plugins los gestiona la plataforma."
+
+#: src/Site/Settings.php:229
+msgid "Posting by email is not available."
+msgstr "Publicar por correo electrónico no está disponible."
+
+#: src/Site/Settings.php:230
+msgid "The logo and the site icon are set on the Identity screen."
+msgstr "El logotipo y el icono del sitio se configuran en la pantalla Identidad."
+
+#. translators: 1: a setting, 2: what it may be.
+#: src/Site/Settings.php:337
+#, php-format
+msgid "%1$s must be %2$s."
+msgstr "%1$s debe ser %2$s."
+
+#: src/Site/Settings.php:357
+#: src/Site/SiteSettings.php:86
+msgid "The site title cannot be empty."
+msgstr "El título del sitio no puede estar vacío."
+
+#. translators: 1: a setting, 2: a page title.
+#: src/Site/Settings.php:374
+#, php-format
+msgid "%1$s must be a published page; \"%2$s\" is not one."
+msgstr "%1$s debe ser una página publicada; \"%2$s\" no lo es."
+
+#: src/Site/Settings.php:407
+msgid "Give the settings to change and their new values."
+msgstr "Indica los ajustes que cambiar y sus nuevos valores."
+
+#. translators: %s: a setting's name.
+#: src/Site/Settings.php:417
+#, php-format
+msgid "There is no setting \"%s\" Mody can change."
+msgstr "No hay ningún ajuste \"%s\" que Mody pueda cambiar."
+
+#: src/Site/Settings.php:428
+msgid "Nothing was changed."
+msgstr "No se ha cambiado nada."
+
+#. translators: %s: a setting's name.
+#: src/Site/Settings.php:492
+#, php-format
+msgid "%s could not be saved. Please try again."
+msgstr "No se ha podido guardar %s. Inténtalo de nuevo."
+
+#: src/Site/SiteSettings.php:76
+msgid "Give a new site title, tagline, mission or tone."
+msgstr "Indica un nuevo título del sitio, descripción corta, misión o tono."
+
+#: src/Site/SiteSettings.php:79
+msgid "The mission and tone are not available on this site."
+msgstr "La misión y el tono no están disponibles en este sitio."
+
+#. translators: %s: the tones.
+#: src/Site/SiteSettings.php:83
+#, php-format
+msgid "The tone must be one of: %s."
+msgstr "El tono debe ser uno de estos: %s."
+
+#: src/Site/SiteSettings.php:96
+msgid "The setting could not be saved. Please try again."
+msgstr "No se ha podido guardar el ajuste. Inténtalo de nuevo."
+
+#: src/SiteEditor.php:92
+msgid "the Style Book"
+msgstr "el Libro de estilos"
+
+#: src/SiteEditor.php:96
+msgid "Styles"
+msgstr "Estilos"
+
+#: src/SiteEditor.php:97
+msgid "Styles → Browse styles"
+msgstr "Estilos → Ver estilos"
+
+#: src/SiteEditor.php:98
+msgid "Styles → Colors"
+msgstr "Estilos → Colores"
+
+#: src/SiteEditor.php:99
+msgid "Styles → Colors → Palette"
+msgstr "Estilos → Colores → Paleta"
+
+#: src/SiteEditor.php:100
+msgid "Styles → Typography"
+msgstr "Estilos → Tipografía"
+
+#: src/SiteEditor.php:101
+msgid "Styles → Layout"
+msgstr "Estilos → Estructura"
+
+#: src/SiteEditor.php:102
+msgid "Styles → Blocks"
+msgstr "Estilos → Bloques"
+
+#: src/SiteEditor.php:103
+msgid "Styles → Revisions"
+msgstr "Estilos → Revisiones"
+
+#. translators: %s: block name.
+#: src/SiteEditor.php:155
+#, php-format
+msgid "There is no \"%s\" block."
+msgstr "No hay ningún bloque \"%s\"."
+
+#. translators: %s: a Styles screen, such as "Styles → Colors".
+#: src/SiteEditor.php:159
+#, php-format
+msgid "Open %s"
+msgstr "Abrir %s"
+
+#: src/SiteEditor.php:169
+msgid "Open the patterns"
+msgstr "Abrir los patrones"
+
+#: src/SiteEditor.php:169
+#: src/SiteEditor.php:450
+msgid "the Patterns screen"
+msgstr "la pantalla de Patrones"
+
+#: src/SiteEditor.php:172
+msgid "Open Identity"
+msgstr "Abrir Identidad"
+
+#: src/SiteEditor.php:172
+#: src/SiteEditor.php:452
+msgid "the Identity screen"
+msgstr "la pantalla de Identidad"
+
+#: src/SiteEditor.php:176
+msgid "This site has no Your brand page."
+msgstr "Este sitio no tiene la página Tu marca."
+
+#: src/SiteEditor.php:178
+msgid "Open Your brand"
+msgstr "Abrir Tu marca"
+
+#: src/SiteEditor.php:178
+msgid "the Your brand page"
+msgstr "la página Tu marca"
+
+#: src/SiteEditor.php:180
+msgid "Open the Site Editor"
+msgstr "Abrir el Editor del sitio"
+
+#: src/SiteEditor.php:180
+#: src/SiteEditor.php:447
+msgid "the Site Editor's start screen"
+msgstr "la pantalla de inicio del Editor del sitio"
+
+#: src/SiteEditor.php:194
+msgid "Open the pages"
+msgstr "Abrir las páginas"
+
+#: src/SiteEditor.php:194
+#: src/SiteEditor.php:448
+msgid "the Pages list"
+msgstr "la lista de Páginas"
+
+#: src/SiteEditor.php:202
+msgid "You cannot edit this page."
+msgstr "No puedes editar esta página."
+
+#. translators: %s: page title.
+#: src/SiteEditor.php:209
+#, php-format
+msgid "Edit \"%s\""
+msgstr "Editar \"%s\""
+
+#: src/SiteEditor.php:229
+msgid "Open the template parts"
+msgstr "Abrir las partes de plantilla"
+
+#: src/SiteEditor.php:229
+msgid "the Template parts list"
+msgstr "la lista de Partes de plantilla"
+
+#: src/SiteEditor.php:230
+msgid "Open the templates"
+msgstr "Abrir las plantillas"
+
+#: src/SiteEditor.php:230
+#: src/SiteEditor.php:449
+msgid "the Templates list"
+msgstr "la lista de Plantillas"
+
+#. translators: %s: template part slug.
+#: src/SiteEditor.php:240
+#, php-format
+msgid "The theme has no \"%s\" template part."
+msgstr "El tema no tiene la parte de plantilla \"%s\"."
+
+#. translators: %s: template slug.
+#: src/SiteEditor.php:242
+#, php-format
+msgid "The theme has no \"%s\" template."
+msgstr "El tema no tiene la plantilla \"%s\"."
+
+#. translators: %s: template part name.
+#: src/SiteEditor.php:252
+#, php-format
+msgid "Edit the \"%s\" template part"
+msgstr "Editar la parte de plantilla \"%s\""
+
+#. translators: %s: template name.
+#: src/SiteEditor.php:254
+#: src/SiteEditor.php:291
+#, php-format
+msgid "Edit the \"%s\" template"
+msgstr "Editar la plantilla \"%s\""
+
+#. translators: %s: template part name.
+#: src/SiteEditor.php:257
+#: src/SiteEditor.php:468
+#, php-format
+msgid "the \"%s\" template part"
+msgstr "la parte de plantilla \"%s\""
+
+#. translators: %s: template name.
+#: src/SiteEditor.php:259
+#: src/SiteEditor.php:466
+#, php-format
+msgid "the \"%s\" template"
+msgstr "la plantilla \"%s\""
+
+#. translators: %s: list key.
+#: src/SiteEditor.php:273
+#, php-format
+msgid "This site has no \"%s\" list."
+msgstr "Este sitio no tiene la lista \"%s\"."
+
+#: src/SiteEditor.php:276
+msgid "Say which list to open."
+msgstr "Indica qué lista abrir."
+
+#. translators: 1: template name, 2: what the list shows, such as "Categories".
+#: src/SiteEditor.php:293
+#, php-format
+msgid "the \"%1$s\" template, which shows %2$s"
+msgstr "la plantilla \"%1$s\", que muestra %2$s"
+
+#. translators: %s: menu name.
+#: src/SiteEditor.php:314
+#, php-format
+msgid "the \"%s\" menu"
+msgstr "el menú \"%s\""
+
+#: src/SiteEditor.php:315
+msgid "Open the menu"
+msgstr "Abrir el menú"
+
+#: src/SiteEditor.php:317
+msgid "Open the menus"
+msgstr "Abrir los menús"
+
+#: src/SiteEditor.php:317
+#: src/SiteEditor.php:451
+msgid "the Navigation screen"
+msgstr "la pantalla de Navegación"
+
+#: src/SiteEditor.php:336
+msgid "the latest posts, on the front page"
+msgstr "las últimas entradas, en la página de inicio"
+
+#. translators: %s: page title.
+#: src/SiteEditor.php:339
+#, php-format
+msgid "the latest posts, on the \"%s\" page"
+msgstr "las últimas entradas, en la página \"%s\""
+
+#. translators: %s: post type name, plural.
+#: src/SiteEditor.php:350
+#, php-format
+msgid "the list of %s"
+msgstr "la lista de %s"
+
+#. translators: %s: taxonomy name, singular, such as "Category".
+#: src/SiteEditor.php:375
+#, php-format
+msgid "the posts of each %s"
+msgstr "las entradas de cada %s"
+
+#: src/SiteEditor.php:377
+msgid "the posts of each author"
+msgstr "las entradas de cada autor"
+
+#: src/SiteEditor.php:378
+msgid "the posts of a year, month or day"
+msgstr "las entradas de un año, mes o día"
+
+#: src/SiteEditor.php:379
+msgid "search results"
+msgstr "los resultados de búsqueda"
+
+#: src/SiteEditor.php:472
+msgid "a navigation menu"
+msgstr "un menú de navegación"
+
+#: src/SiteEditor.php:474
+msgid "a screen of the Site Editor"
+msgstr "una pantalla del Editor del sitio"
+
+#. translators: %s: what the owner called the page.
+#: src/SiteEditor.php:521
+#, php-format
+msgid "More than one page matches \"%s\"."
+msgstr "Más de una página coincide con \"%s\"."
+
+#. translators: %s: page title.
+#: src/SiteEditor.php:575
+#, php-format
+msgid "The page \"%s\" is in the trash. Restore it from the Pages screen first."
+msgstr "La página \"%s\" está en la papelera. Restáurala primero desde la pantalla Páginas."
+
+#. translators: %s: page title.
+#: src/SiteEditor.php:582
+#, php-format
+msgid "There is no page titled \"%s\" on this site."
+msgstr "No hay ninguna página con el título \"%s\" en este sitio."
+
+#. translators: %d: page ID.
+#: src/SiteEditor.php:584
+#, php-format
+msgid "There is no page %d on this site."
+msgstr "No hay ninguna página %d en este sitio."
+
+#: src/Slots.php:140
+msgid "Mody is still working on your previous request. Please wait for it to finish."
+msgstr "Mody sigue trabajando en tu petición anterior. Espera a que termine."
+
+#: src/Slots.php:183
+msgid "Mody is busy right now. Please try again in a moment."
+msgstr "Mody está ocupado ahora mismo. Inténtalo de nuevo en un momento."

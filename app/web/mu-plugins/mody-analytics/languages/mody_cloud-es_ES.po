@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Analytics 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-analytics.php
+msgid "Mody Analytics"
+msgstr ""
+
+#. Description of the plugin
+#: mody-analytics.php
+msgid "Counts the site's visitors and page views without cookies, with nothing stored in the browser and no address kept."
+msgstr "Cuenta los visitantes y las páginas vistas del sitio sin cookies, sin guardar nada en el navegador y sin conservar ninguna dirección."
+
+#. Author of the plugin
+#: mody-analytics.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Channels.php:76
+msgid "Direct"
+msgstr "Directo"
+
+#: src/Channels.php:77
+msgid "Search engines"
+msgstr "Motores de búsqueda"
+
+#: src/Channels.php:78
+msgid "Social media"
+msgstr "Redes sociales"
+
+#: src/Channels.php:79
+msgid "Other sites"
+msgstr "Otros sitios"
+
+#. translators: %s: a country.
+#: src/Geo/Locator.php:105
+#: src/Query.php:1302
+#: src/Query.php:1313
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: src/Query.php:1203
+#: src/Query.php:1282
+msgid "Other"
+msgstr "Otros"
+
+#: src/Query.php:1261
+msgid "Visits"
+msgstr "Visitas"
+
+#: src/Query.php:1262
+msgid "Page views"
+msgstr "Páginas vistas"
+
+#: src/Query.php:1263
+msgid "Pages per visit"
+msgstr "Páginas por visita"
+
+#: src/Query.php:1264
+msgid "Single-page visits (%)"
+msgstr "Visitas de una sola página (%)"
+
+#: src/Query.php:1265
+msgid "Entries"
+msgstr "Entradas"
+
+#: src/Query.php:1266
+msgid "Exits"
+msgstr "Salidas"
+
+#: src/Query.php:1267
+msgid "Visits that reached the goal"
+msgstr "Visitas que alcanzaron el objetivo"
+
+#: src/Query.php:1268
+msgid "Conversion rate (%)"
+msgstr "Tasa de conversión (%)"
+
+#: src/Query.php:1299
+msgid "Phone"
+msgstr "Móvil"
+
+#: src/Query.php:1300
+msgid "Tablet"
+msgstr "Tableta"
+
+#: src/Query.php:1301
+msgid "Computer"
+msgstr "Ordenador"
+
+#: src/Query.php:1304
+msgid "Direct, or no source given"
+msgstr "Directo, o sin origen indicado"
+
+#. translators: %s: a country.
+#: src/Query.php:1313
+#, php-format
+msgid "Other places in %s"
+msgstr "Otros lugares en %s"
+
+#. translators: 1: a city, 2: its country.
+#: src/Query.php:1317
+#, php-format
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"

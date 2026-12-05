@@ -46,6 +46,9 @@ use Mody\Members\Members;
 
 require_once ABSPATH . 'wp-admin/includes/ms.php';
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;
@@ -692,8 +695,9 @@ $available = new ReflectionProperty( $switcher, 'available_languages' );
 $was       = $available->getValue( $switcher );
 $available->setValue( $switcher, array_merge( (array) $was, array( 'es_ES' ) ) );
 $locale_before = get_locale();
-$marker        = static fn( $text, $unused, $domain ) => 'mody_cloud' === $domain && 'es_ES' === get_locale() ? '[es]' . $text : $text;
-$marker_n      = static fn( $text, $one, $many, $number, $domain ) => 'mody_cloud' === $domain && 'es_ES' === get_locale() ? '[es]' . $text : $text;
+// The marker goes on the English original, whatever Spanish translation WordPress has (Mody's own since 2026-12-02).
+$marker        = static fn( $translation, $text, $domain ) => 'mody_cloud' === $domain && 'es_ES' === get_locale() ? '[es]' . $text : $translation;
+$marker_n      = static fn( $translation, $one, $many, $number, $domain ) => 'mody_cloud' === $domain && 'es_ES' === get_locale() ? '[es]' . ( 1 === (int) $number ? $one : $many ) : $translation;
 add_filter( 'gettext', $marker, 10, 3 );
 add_filter( 'ngettext', $marker_n, 10, 5 );
 update_user_meta( $owner, 'locale', 'es_ES' ); // Olivia reads Spanish; Sam (who asks, in $done_job) reads the site's.

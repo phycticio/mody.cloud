@@ -1,0 +1,2 @@
+<?php
+return ['domain'=>'mody_cloud','plural-forms'=>'nplurals=2; plural=n != 1;','language'=>'es_ES','project-id-version'=>'Mody Palette 1.0.0','pot-creation-date'=>'','po-revision-date'=>'YEAR-MO-DA HO:MI+ZONE','x-generator'=>'WP-CLI 2.12.0','messages'=>['Color pickers offer only the site\'s palette, Spectra\'s own pickers included.'=>'Los selectores de color ofrecen solo la paleta del sitio, incluidos los selectores propios de Spectra.']];

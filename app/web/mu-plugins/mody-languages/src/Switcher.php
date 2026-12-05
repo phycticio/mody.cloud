@@ -72,6 +72,7 @@ final class Switcher {
 			file_exists( $file ) ? (string) filemtime( $file ) : '1',
 			true
 		);
+		TextDomain::script( self::EDITOR );
 		// The style's and the view script's version is their newest file's time, so proxies never keep an old copy (core uses WordPress's version).
 		$version = static function ( array $metadata ) use ( $root ): array {
 			if ( 'mody/language-switcher' === ( $metadata['name'] ?? '' ) ) {

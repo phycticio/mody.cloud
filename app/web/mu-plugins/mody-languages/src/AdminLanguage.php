@@ -328,6 +328,7 @@ final class AdminLanguage {
 		$root = dirname( __DIR__ );
 		$file = $root . '/assets/admin-language.js';
 		wp_enqueue_script( self::SCRIPT, plugins_url( 'assets/admin-language.js', $root . '/mody-languages.php' ), array( 'wp-plugins', 'wp-editor', 'wp-element', 'wp-i18n' ), (string) filemtime( $file ), true );
+		TextDomain::script( self::SCRIPT );
 		$choices = array();
 		foreach ( array_merge( Languages::site_locales(), array( self::ALL ) ) as $lang ) {
 			$choices[] = array(
@@ -453,8 +454,8 @@ final class AdminLanguage {
 			if ( $id ) {
 				$state = Translations::state( $id );
 				$edit  = (string) get_edit_post_link( $id, 'url' ); // Empty when the user cannot edit it.
-				/* translators: 1: a language's own name; 2: draft, translated or outdated. */
-				$title   = sprintf( '' !== $edit ? __( 'Edit the %1$s version (%2$s)', 'mody_cloud' ) : __( 'The %1$s version (%2$s)', 'mody_cloud' ), Languages::label( $locale ), $state );
+				/* translators: 1: a language's own name; 2: its state: Draft, Translated or Outdated. */
+				$title   = sprintf( '' !== $edit ? __( 'Edit the %1$s version (%2$s)', 'mody_cloud' ) : __( 'The %1$s version (%2$s)', 'mody_cloud' ), Languages::label( $locale ), SettingsPage::state_label( $state ) );
 				$items[] = '' !== $edit
 					? sprintf( '<a href="%s" class="mody-language is-%s" title="%s">%s ✓</a>', esc_url( $edit ), esc_attr( $state ), esc_attr( $title ), $code )
 					: sprintf( '<span class="mody-language is-%s" title="%s">%s ✓</span>', esc_attr( $state ), esc_attr( $title ), $code );

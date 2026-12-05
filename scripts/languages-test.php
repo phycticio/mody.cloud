@@ -340,7 +340,9 @@ $check( '... an unknown language is not stored', '' === Translations::sanitize_l
 // 8. Settings → Languages ------------------------------------------------------------
 
 echo "Settings → Languages\n";
-$supers = get_super_admins();
+// The screen in English, whatever the site's language: the checks read its English words.
+$english = switch_to_locale( 'en_US' );
+$supers  = get_super_admins();
 wp_set_current_user( (int) get_user_by( 'login', $supers[0] )->ID );
 ob_start();
 SettingsPage::render();
@@ -365,6 +367,9 @@ $known = (string) ob_get_clean();
 unset( $_GET['error'] );
 $check( 'errors come from a fixed list: text in the address is never shown', ! str_contains( $spoofed, 'suspended' ) && ! str_contains( $spoofed, 'notice-error' ) && str_contains( $known, 'That translation already exists.' ) );
 wp_set_current_user( 0 );
+if ( $english ) {
+	restore_previous_locale();
+}
 
 // 9. The working language in wp-admin ------------------------------------------
 

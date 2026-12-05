@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Languages 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-languages.php
+msgid "Mody Languages"
+msgstr ""
+
+#. Description of the plugin
+#: mody-languages.php
+msgid "A multilingual site: translations as ordinary pages, language prefixes in addresses (/es/), a language switcher and the translation matrix (Settings → Languages)."
+msgstr "Un lloc multilingüe: traduccions com a pàgines normals, prefixos d'idioma a les adreces (/es/), un selector d'idioma i la matriu de traduccions (Opcions → Idiomes)."
+
+#. Author of the plugin
+#: mody-languages.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/AdminLanguage.php:189
+msgid "All languages"
+msgstr "Tots els idiomes"
+
+#. translators: %s: a language's own name, or "All languages".
+#: src/AdminLanguage.php:207
+#, php-format
+msgid "Language: %s"
+msgstr "Idioma: %s"
+
+#: src/AdminLanguage.php:209
+msgid "The language of the content you see and create"
+msgstr "L'idioma del contingut que veus i crees"
+
+#: src/AdminLanguage.php:230
+msgid "You cannot change the content language."
+msgstr "No pots canviar l'idioma del contingut."
+
+#: src/AdminLanguage.php:406
+msgid "Language:"
+msgstr "Idioma:"
+
+#: src/AdminLanguage.php:425
+#: src/SettingsPage.php:48
+#: src/SettingsPage.php:69
+#: src/SettingsPage.php:328
+#: src/Switcher.php:189
+msgid "Languages"
+msgstr "Idiomes"
+
+#. translators: 1: a language's own name; 2: its state: Draft, Translated or Outdated.
+#: src/AdminLanguage.php:458
+#, php-format
+msgid "Edit the %1$s version (%2$s)"
+msgstr "Edita la versió en %1$s (%2$s)"
+
+#. translators: 1: a language's own name; 2: its state: Draft, Translated or Outdated.
+#: src/AdminLanguage.php:458
+#, php-format
+msgid "The %1$s version (%2$s)"
+msgstr "La versió en %1$s (%2$s)"
+
+#. translators: %s: a language's own name.
+#: src/AdminLanguage.php:467
+#, php-format
+msgid "Create the %s version"
+msgstr "Crea la versió en %s"
+
+#: src/Parts.php:84
+#: src/SettingsPage.php:221
+msgid "This template part cannot be translated."
+msgstr "Aquesta secció de plantilla no es pot traduir."
+
+#: src/Parts.php:87
+#: src/SettingsPage.php:219
+#: src/Translations.php:209
+msgid "This is not one of the site's other languages."
+msgstr "Aquest no és un dels altres idiomes del lloc."
+
+#: src/Parts.php:91
+msgid "This template part already has a copy in that language."
+msgstr "Aquesta secció de plantilla ja té una còpia en aquest idioma."
+
+#. translators: 1: a template part's title, such as Header; 2: a language's own name.
+#: src/Parts.php:100
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: src/SettingsPage.php:71
+msgid "Translations"
+msgstr "Traduccions"
+
+#: src/SettingsPage.php:162
+msgid "You cannot change this site's languages."
+msgstr "No pots canviar els idiomes d'aquest lloc."
+
+#: src/SettingsPage.php:187
+msgid "You cannot edit this site's template parts."
+msgstr "No pots editar les seccions de plantilla d'aquest lloc."
+
+#: src/SettingsPage.php:195
+msgid "You cannot translate this page."
+msgstr "No pots traduir aquesta pàgina."
+
+#: src/SettingsPage.php:218
+#: src/Translations.php:206
+msgid "This page cannot be translated."
+msgstr "Aquesta pàgina no es pot traduir."
+
+#: src/SettingsPage.php:220
+msgid "That translation already exists."
+msgstr "Aquesta traducció ja existeix."
+
+#: src/SettingsPage.php:222
+msgid "The translation could not be created."
+msgstr "No s'ha pogut crear la traducció."
+
+#: src/SettingsPage.php:233
+msgid "Missing"
+msgstr "Falta"
+
+#: src/SettingsPage.php:234
+msgid "Draft"
+msgstr "Esborrany"
+
+#: src/SettingsPage.php:235
+msgid "Translated"
+msgstr "Traduïda"
+
+#: src/SettingsPage.php:236
+msgid "Outdated"
+msgstr "Desactualitzada"
+
+#: src/SettingsPage.php:250
+#: src/SettingsPage.php:293
+msgid "Edit"
+msgstr "Edita"
+
+#: src/SettingsPage.php:252
+msgid "View"
+msgstr "Visualitza"
+
+#: src/SettingsPage.php:259
+msgid "Create"
+msgstr "Crea"
+
+#: src/SettingsPage.php:291
+msgid "Copy made"
+msgstr "Còpia feta"
+
+#: src/SettingsPage.php:298
+msgid "Same as the original"
+msgstr "Igual que l'original"
+
+#: src/SettingsPage.php:300
+msgid "Create a copy"
+msgstr "Crea una còpia"
+
+#: src/SettingsPage.php:330
+msgid "Languages sections"
+msgstr "Seccions d'idiomes"
+
+#: src/SettingsPage.php:342
+msgid "The site"
+msgstr "El lloc"
+
+#: src/SettingsPage.php:344
+msgid "(no name yet)"
+msgstr "(encara sense nom)"
+
+#. translators: 1: the default language, 2: the other languages with their prefixes.
+#: src/SettingsPage.php:350
+#, php-format
+msgid "In %1$s, and also in %2$s."
+msgstr "En %1$s, i també en %2$s."
+
+#. translators: %s: the default language.
+#: src/SettingsPage.php:352
+#, php-format
+msgid "In %s only."
+msgstr "Només en %s."
+
+#: src/SettingsPage.php:359
+msgid "Languages saved."
+msgstr "S'han desat els idiomes."
+
+#. translators: %s: an address prefix, such as /es/.
+#: src/SettingsPage.php:365
+#, php-format
+msgid "A page already uses the address %s, so it keeps it: that language's home page cannot be reached there. Change that page's slug to free the address."
+msgstr "Una pàgina ja fa servir l'adreça %s, així que se la queda: la pàgina d'inici d'aquest idioma no s'hi pot veure. Canvia l'àlies d'aquesta pàgina per alliberar l'adreça."
+
+#: src/SettingsPage.php:404
+msgid "Default language"
+msgstr "Idioma predeterminat"
+
+#. translators: %s: link to Settings → General.
+#: src/SettingsPage.php:409
+#, php-format
+msgid "Your pages are in this language, at addresses without a prefix. It is the Site Language in %s."
+msgstr "Les teves pàgines són en aquest idioma, en adreces sense prefix. És l'Idioma del lloc web a %s."
+
+#: src/SettingsPage.php:410
+msgid "Settings → General"
+msgstr "Opcions → General"
+
+#: src/SettingsPage.php:416
+msgid "Other languages"
+msgstr "Altres idiomes"
+
+#: src/SettingsPage.php:429
+msgid "Pages in another language live at addresses starting with its prefix, and a language switcher appears next to your menu."
+msgstr "Les pàgines en un altre idioma són en adreces que comencen pel seu prefix, i un selector d'idioma apareix al costat del teu menú."
+
+#: src/SettingsPage.php:431
+msgid "Save languages"
+msgstr "Desa els idiomes"
+
+#: src/SettingsPage.php:445
+msgid "Every page in your default language, and its translations. A translation is outdated when its original was changed after it."
+msgstr "Totes les pàgines en el teu idioma predeterminat, i les seves traduccions. Una traducció està desactualitzada quan el seu original s'ha modificat després de traduir-la."
+
+#: src/SettingsPage.php:469
+msgid "(no title)"
+msgstr "(sense títol)"
+
+#: src/SettingsPage.php:483
+msgid "template part"
+msgstr "secció de plantilla"
+
+#: src/Switcher.php:153
+msgid "Language switcher: it appears once the site has more than one language (Settings → Languages)."
+msgstr "Selector d'idioma: apareix quan el lloc té més d'un idioma (Opcions → Idiomes)."
+
+#: src/Translations.php:212
+msgid "This page already has a translation in that language."
+msgstr "Aquesta pàgina ja té una traducció en aquest idioma."
+
+#. translators: %s: a language's own name, or "All languages".
+#: assets/admin-language.js:29
+#, js-format
+msgid "Content language: %s"
+msgstr "Idioma del contingut: %s"
+
+#: assets/language-switcher-block.js:24
+msgid "Settings"
+msgstr "Opcions"
+
+#: assets/language-switcher-block.js:26
+msgid "Layout"
+msgstr "Disseny"
+
+#: assets/language-switcher-block.js:29
+msgid "Links in a row"
+msgstr "Enllaços en una fila"
+
+#: assets/language-switcher-block.js:30
+msgid "Dropdown"
+msgstr "Desplegable"
+
+#: assets/language-switcher-block.js:38
+msgid "Each language shows"
+msgstr "Cada idioma mostra"
+
+#: assets/language-switcher-block.js:41
+msgid "Its name"
+msgstr "El seu nom"
+
+#: assets/language-switcher-block.js:42
+msgid "Its flag"
+msgstr "La seva bandera"
+
+#: assets/language-switcher-block.js:43
+msgid "Its flag and name"
+msgstr "La seva bandera i el seu nom"
+
+#: assets/language-switcher-block.js:47
+msgid "Screen readers still read each language’s name, and it shows when the pointer rests on a flag."
+msgstr "Els lectors de pantalla continuen llegint el nom de cada idioma, i aquest es mostra quan el punter reposa sobre una bandera."
+
+#: assets/language-switcher-block.js:57
+msgid "List the current language too"
+msgstr "Mostra també l'idioma actual a la llista"
+
+#: assets/language-switcher-block.js:58
+msgid "Show the current language"
+msgstr "Mostra l'idioma actual"
+
+#: blocks/language-switcher/block.json
+msgctxt "block title"
+msgid "Language switcher"
+msgstr "Selector d'idioma"
+
+#: blocks/language-switcher/block.json
+msgctxt "block description"
+msgid "Links to the current page in each of the site's languages, in a row or a dropdown, as names, flags or both. It shows nothing while the site has one language."
+msgstr "Enllaços a la pàgina actual en cadascun dels idiomes del lloc, en una fila o en un desplegable, amb noms, banderes o tots dos. No mostra res mentre el lloc té un sol idioma."
+
+#: blocks/language-switcher/block.json
+msgctxt "block keyword"
+msgid "language"
+msgstr "idioma"
+
+#: blocks/language-switcher/block.json
+msgctxt "block keyword"
+msgid "translation"
+msgstr "traducció"
+
+#: blocks/language-switcher/block.json
+msgctxt "block keyword"
+msgid "multilingual"
+msgstr "multilingüe"

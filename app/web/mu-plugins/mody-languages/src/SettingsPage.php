@@ -228,7 +228,7 @@ final class SettingsPage {
 	 *
 	 * @param string $state missing, draft, translated or outdated.
 	 */
-	private static function state_label( string $state ): string {
+	public static function state_label( string $state ): string {
 		return array(
 			'missing'    => __( 'Missing', 'mody_cloud' ),
 			'draft'      => __( 'Draft', 'mody_cloud' ),

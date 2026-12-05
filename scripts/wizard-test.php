@@ -34,6 +34,9 @@ use Mody\Sites\WizardPreview;
 
 require_once ABSPATH . 'wp-admin/includes/ms.php';
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;

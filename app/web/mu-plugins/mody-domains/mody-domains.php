@@ -46,6 +46,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 if ( is_multisite() ) {
 	Domains::register();
 	HostSessions::register(); // A login counts only where it was made: the network, or one member's domain (#27).

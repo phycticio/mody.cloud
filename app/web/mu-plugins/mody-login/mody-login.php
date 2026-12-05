@@ -38,6 +38,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 LoginPage::register();
 add_action( 'admin_init', array( SettingsPage::class, 'register_setting' ) );
 add_action( 'rest_api_init', array( SettingsPage::class, 'register_setting' ) );

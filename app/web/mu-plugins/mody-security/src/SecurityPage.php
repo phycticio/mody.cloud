@@ -327,8 +327,12 @@ final class SecurityPage {
 		echo '</fieldset>';
 		$own = ClientAddress::get();
 		self::textarea( 'blocked_addresses', __( 'Blocked addresses', 'mody_cloud' ), implode( "\n", (array) Settings::get( 'blocked_addresses' ) ), __( 'One address or range per line (203.0.113.7, 203.0.113.0/24, 2001:db8::/32). They get "Request blocked" on every site.', 'mody_cloud' ) );
-		/* translators: %s: an IP address. */
-		self::textarea( 'allowed_addresses', __( 'Allowed addresses', 'mody_cloud' ), implode( "\n", (array) Settings::get( 'allowed_addresses' ) ), sprintf( __( 'Never blocked, and the rules skip them. Your address now: %s', 'mody_cloud' ), '' !== $own ? $own : __( 'unknown', 'mody_cloud' ) ) );
+		$allowed_help = sprintf(
+			/* translators: %s: an IP address. */
+			__( 'Never blocked, and the rules skip them. Your address now: %s', 'mody_cloud' ),
+			'' !== $own ? $own : __( 'unknown', 'mody_cloud' )
+		);
+		self::textarea( 'allowed_addresses', __( 'Allowed addresses', 'mody_cloud' ), implode( "\n", (array) Settings::get( 'allowed_addresses' ) ), $allowed_help );
 		self::form_end();
 	}
 

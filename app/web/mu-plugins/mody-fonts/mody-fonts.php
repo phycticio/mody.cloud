@@ -38,6 +38,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_action( 'init', array( Fonts::class, 'remove_collections' ), 20 ); // Core registers Google Fonts on `init` at 10.
 add_action( 'init', array( Fonts::class, 'register_collection' ), 20 ); // The Mody fonts collection.
 add_filter( 'wp_theme_json_data_theme', array( Fonts::class, 'theme_fonts' ) ); // Real Inter for the theme.

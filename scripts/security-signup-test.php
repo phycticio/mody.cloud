@@ -38,6 +38,9 @@ use Mody\Security\Secrets;
 require_once ABSPATH . 'wp-admin/includes/ms.php';
 require_once ABSPATH . 'wp-admin/includes/user.php';
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;
@@ -282,6 +285,7 @@ foreach ( range( 1, 20 ) as $i ) {
 			CURLOPT_SSL_VERIFYHOST => 0,
 			CURLOPT_TIMEOUT        => 60,
 			CURLOPT_HTTPHEADER     => array( 'CF-Connecting-IP: 198.51.100.' . ( 100 + $i ), 'Host: ' . $main ),
+			CURLOPT_COOKIE         => 'wp_lang=en_US', // The login screen in English, like the other requests.
 		)
 	);
 	curl_multi_add_handle( $mh, $ch );
@@ -328,7 +332,7 @@ for ( $i = 0; $i < 60; $i++ ) {
 }
 $out60 = $http( 'GET', $home . 'wp-json/mody-platform/v1/altcha', array(), null, $from( '203.0.113.60' ) );
 $out61 = $http( 'GET', $home . 'wp-json/mody-platform/v1/altcha', array(), null, $from( '203.0.113.61' ) );
-$check( 'challenges: 60 in ten minutes per address, then a kind refusal (429)', 0 === $wait && 429 === $out60['code'] && 'mody_rate_limited' === ( $out60['json']['code'] ?? '' ) && str_contains( (string) ( $out60['json']['message'] ?? '' ), 'try again in' ), (string) $out60['code'] );
+$check( 'challenges: 60 in ten minutes per address, then a kind refusal (429)', 0 === $wait && 429 === $out60['code'] && 'mody_rate_limited' === ( $out60['json']['code'] ?? '' ) && (bool) preg_match( '/try again in|Inténtalo de nuevo dentro de|Torna-ho a provar d\'aquí a/', (string) ( $out60['json']['message'] ?? '' ) ), (string) $out60['code'] ); // A REST answer speaks the site's language.
 $check( '... another address is not affected', 200 === $out61['code'] && isset( $out61['json']['signature'] ), (string) $out61['code'] );
 
 // 3. The visitor's address -----------------------------------------------------------------

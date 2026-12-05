@@ -33,6 +33,9 @@
 use Mody\Security\Altcha;
 use Mody\Antispam\AntispamBee;
 
+// Mody's words in English, whatever the site's language: the checks read them (tickets/spanish-by-default.md, part 5).
+switch_to_locale( 'en_US' );
+
 $failures = 0;
 $check    = static function ( string $label, bool $ok, string $detail = '' ) use ( &$failures ): void {
 	$failures += $ok ? 0 : 1;
@@ -52,6 +55,7 @@ if ( ! $alpha ) {
 $suffix   = strtolower( wp_generate_password( 6, false ) );
 $password = wp_generate_password( 24, false );
 $user_id  = wpmu_create_user( 'antibot' . $suffix, $password, 'antibot' . $suffix . '@mody.local' );
+update_user_meta( $user_id, 'locale', 'en_US' ); // wp-admin in English: the checks read English.
 $post_id  = 0;
 register_shutdown_function(
 	static function () use ( &$user_id, &$post_id, $alpha ): void {
@@ -82,6 +86,8 @@ add_action(
 	3
 );
 $http = static function ( string $method, string $to, array $body = array(), array $cookies = array() ): array {
+	// English on the login screen (its own language chooser's cookie) and in wp-admin (the user's language): the checks read English.
+	$cookies += array( 'wp_lang' => 'en_US' );
 	$response = wp_remote_request(
 		$to,
 		array(

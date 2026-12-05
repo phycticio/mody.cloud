@@ -60,6 +60,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 add_action( 'init', array( Altcha::class, 'register_script' ) );
 add_action( 'rest_api_init', array( Altcha::class, 'register_route' ) );
 add_filter( 'wp_kses_allowed_html', array( Altcha::class, 'allow_widget' ), 10, 2 ); // Spectra's container sanitizes its inner blocks.

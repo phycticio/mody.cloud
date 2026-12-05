@@ -45,6 +45,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 if ( is_multisite() ) {
 	add_action( 'network_admin_menu', array( HealthPage::class, 'register_menu' ), 30 ); // After the Mody menu (Mody Sites) and Offers.
 }

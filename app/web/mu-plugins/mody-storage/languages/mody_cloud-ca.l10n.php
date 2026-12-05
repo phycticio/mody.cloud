@@ -1,0 +1,2 @@
+<?php
+return ['domain'=>'mody_cloud','plural-forms'=>'nplurals=2; plural=n != 1;','language'=>'ca','project-id-version'=>'Mody Storage 1.0.0','pot-creation-date'=>'','po-revision-date'=>'YEAR-MO-DA HO:MI+ZONE','x-generator'=>'WP-CLI 2.12.0','messages'=>['The space each site of a network has, 500 MB, with WordPress\'s own upload quota; no limit on the main site.'=>'L\'espai de cada lloc d\'una xarxa, 500 MB, amb la quota de pujada pròpia de WordPress; sense límit al lloc principal.']];

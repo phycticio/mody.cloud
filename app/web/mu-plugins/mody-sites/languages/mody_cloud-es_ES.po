@@ -1,0 +1,489 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Sites 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-sites.php
+msgid "Mody Sites"
+msgstr ""
+
+#. Description of the plugin
+#: mody-sites.php
+msgid "Making a network's sites: the New site wizard, provisioning (the site, its brand, its style, a first page), and the sites an account owns."
+msgstr "Crea los sitios de una red: el asistente de Nuevo sitio, la puesta en marcha (el sitio, su marca, su estilo y una primera página) y los sitios que tiene una cuenta."
+
+#. Author of the plugin
+#: mody-sites.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Pipeline.php:113
+msgid "Unknown member."
+msgstr "Miembro desconocido."
+
+#: src/Pipeline.php:127
+msgid "The site could not be queued. Please try again."
+msgstr "No se ha podido poner el sitio en la cola. Inténtalo de nuevo."
+
+#. translators: %d: maximum number of characters.
+#: src/Pipeline.php:164
+#: src/Pipeline.php:195
+#: src/Pipeline.php:214
+#, php-format
+msgid "Use at most %d characters."
+msgstr "Usa como máximo %d caracteres."
+
+#: src/Pipeline.php:192
+msgid "Say in one sentence what you do."
+msgstr "Cuenta en una frase a qué te dedicas."
+
+#: src/Pipeline.php:200
+msgid "Choose one of the three tones."
+msgstr "Elige uno de los tres tonos."
+
+#: src/Pipeline.php:206
+msgid "Choose one of the design presets."
+msgstr "Elige uno de los diseños predefinidos."
+
+#: src/Pipeline.php:211
+#: src/WizardPage.php:329
+msgid "Describe the first page of your site."
+msgstr "Describe la primera página de tu sitio."
+
+#: src/Pipeline.php:219
+msgid "The logo must be an image you uploaded: PNG, JPEG, GIF or WebP."
+msgstr "El logotipo debe ser una imagen que hayas subido: PNG, JPEG, GIF o WebP."
+
+#: src/Pipeline.php:271
+msgid "Unknown site creation."
+msgstr "Creación de sitio desconocida."
+
+#: src/Pipeline.php:273
+msgid "This site is being created already."
+msgstr "Este sitio ya se está creando."
+
+#: src/Pipeline.php:283
+msgid "The new site no longer exists."
+msgstr "El sitio nuevo ya no existe."
+
+#: src/Pipeline.php:333
+msgid "This site's first page was generated already."
+msgstr "La primera página de este sitio ya se generó."
+
+#. translators: %s: the brand name.
+#: src/Pipeline.php:382
+#, php-format
+msgid "Hello, I'm %s"
+msgstr "Hola, soy %s"
+
+#: src/Pipeline.php:399
+msgid "Our new website is on its way. Come back soon!"
+msgstr "Nuestro nuevo sitio web está en camino. ¡Vuelve pronto!"
+
+#: src/Pipeline.php:610
+msgid "The uploaded logo could not be found."
+msgstr "No se ha encontrado el logotipo subido."
+
+#. translators: %s: the brand name.
+#: src/Pipeline.php:621
+#, php-format
+msgid "%s logo"
+msgstr "Logotipo de %s"
+
+#: src/Pipeline.php:678
+msgid "The site's theme could not be activated."
+msgstr "No se ha podido activar el tema del sitio."
+
+#: src/Pipeline.php:725
+#: src/Pipeline.php:836
+#: src/WizardPreview.php:166
+msgid "Home"
+msgstr "Inicio"
+
+#. translators: 1: the member's name, 2: the site title, 3: the site's address, 4: the Site Editor link.
+#: src/Pipeline.php:798
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Your new site %2$s is ready:\n"
+"%3$s\n"
+"\n"
+"Open it in the editor:\n"
+"%4$s\n"
+"\n"
+"Log in with your Mody Cloud account, as always.\n"
+"\n"
+"Mody Cloud"
+msgstr ""
+"Hola, %1$s:\n"
+"\n"
+"Tu nuevo sitio %2$s está listo:\n"
+"%3$s\n"
+"\n"
+"Ábrelo en el editor:\n"
+"%4$s\n"
+"\n"
+"Accede con tu cuenta de Mody Cloud, como siempre.\n"
+"\n"
+"Mody Cloud"
+
+#. translators: %s: the site title.
+#: src/Pipeline.php:806
+#, php-format
+msgid "Your site %s is ready"
+msgstr "Tu sitio %s está listo"
+
+#. translators: %d: the number of sites the plan includes.
+#: src/Quota.php:244
+#, php-format
+msgid "Your plan includes %d site, and it is in use."
+msgid_plural "Your plan includes %d sites, and all of them are in use."
+msgstr[0] "Tu plan incluye %d sitio y ya lo estás usando."
+msgstr[1] "Tu plan incluye %d sitios y los estás usando todos."
+
+#: src/WizardController.php:130
+msgid "Your previous site is still being created. Please wait for it to finish."
+msgstr "Tu sitio anterior aún se está creando. Espera a que termine."
+
+#: src/WizardController.php:202
+msgid "This site creation is not stopped."
+msgstr "Esta creación de sitio no está detenida."
+
+#: src/WizardController.php:230
+msgid "There is no page to generate again."
+msgstr "No hay ninguna página que generar de nuevo."
+
+#: src/WizardController.php:254
+msgid "Creating the site stopped before it finished. Try again to continue where it stopped."
+msgstr "La creación del sitio se detuvo antes de terminar. Inténtalo de nuevo para continuar donde se quedó."
+
+#. translators: %s: the size limit, such as "2 MB".
+#: src/WizardController.php:294
+#: src/WizardPage.php:102
+#, php-format
+msgid "The logo must be a PNG, JPEG, GIF or WebP image of at most %s."
+msgstr "El logotipo debe ser una imagen PNG, JPEG, GIF o WebP de %s como máximo."
+
+#. translators: %s: pixels on a side.
+#: src/WizardController.php:309
+#, php-format
+msgid "The logo is too large: it can be up to %s pixels on a side."
+msgstr "El logotipo es demasiado grande: puede medir hasta %s píxeles por lado."
+
+#: src/WizardController.php:372
+msgid "This site creation is unknown."
+msgstr "Esta creación de sitio es desconocida."
+
+#: src/WizardPage.php:39
+msgid "Formal"
+msgstr "Formal"
+
+#: src/WizardPage.php:39
+msgid "We provide professional sourdough services."
+msgstr "Ofrecemos servicios profesionales de masa madre."
+
+#: src/WizardPage.php:40
+msgid "Friendly"
+msgstr "Cercano"
+
+#: src/WizardPage.php:40
+msgid "We bake for your team. Come hungry!"
+msgstr "Horneamos para tu equipo. ¡Ven con hambre!"
+
+#: src/WizardPage.php:41
+msgid "Technical"
+msgstr "Técnico"
+
+#: src/WizardPage.php:41
+msgid "Precise levain management. Documented processes."
+msgstr "Gestión precisa de la masa madre. Procesos documentados."
+
+#: src/WizardPage.php:50
+#: src/WizardPage.php:58
+#: src/WizardPage.php:147
+#: src/WizardPage.php:160
+#: src/WizardPage.php:226
+msgid "New site"
+msgstr "Nuevo sitio"
+
+#: src/WizardPage.php:51
+msgid "Mody"
+msgstr "Mody"
+
+#: src/WizardPage.php:91
+msgid "Checking your plan"
+msgstr "Comprobando tu plan"
+
+#: src/WizardPage.php:92
+msgid "Creating your site"
+msgstr "Creando tu sitio"
+
+#: src/WizardPage.php:93
+msgid "Saving your brand"
+msgstr "Guardando tu marca"
+
+#: src/WizardPage.php:94
+msgid "Setting up the theme"
+msgstr "Preparando el tema"
+
+#: src/WizardPage.php:95
+msgid "Applying your colors"
+msgstr "Aplicando tus colores"
+
+#: src/WizardPage.php:96
+msgid "Writing your first page (this can take a minute)"
+msgstr "Escribiendo tu primera página (puede tardar un minuto)"
+
+#: src/WizardPage.php:97
+msgid "Sending your welcome email"
+msgstr "Enviando tu correo de bienvenida"
+
+#: src/WizardPage.php:100
+msgid "Please fill this in."
+msgstr "Rellena este campo."
+
+#: src/WizardPage.php:103
+msgid "Creating your site…"
+msgstr "Creando tu sitio…"
+
+#: src/WizardPage.php:104
+msgid "Your site is ready"
+msgstr "Tu sitio está listo"
+
+#: src/WizardPage.php:105
+msgid "Your site could not be created"
+msgstr "No se ha podido crear tu sitio"
+
+#: src/WizardPage.php:106
+msgid "Try again"
+msgstr "Intentarlo de nuevo"
+
+#: src/WizardPage.php:107
+msgid "Create a different site"
+msgstr "Crear un sitio distinto"
+
+#: src/WizardPage.php:108
+msgid "Visit your site"
+msgstr "Visitar tu sitio"
+
+#: src/WizardPage.php:109
+msgid "Open the Site Editor"
+msgstr "Abrir el Editor del sitio"
+
+#: src/WizardPage.php:110
+msgid "Go to its dashboard"
+msgstr "Ir a su escritorio"
+
+#: src/WizardPage.php:111
+msgid "Your first page could not be written this time, so the site shows a simple welcome page. You can try again now, or later ask the Mody Agent in your site's dashboard."
+msgstr "No se ha podido escribir tu primera página esta vez, así que el sitio muestra una página de bienvenida sencilla. Puedes intentarlo de nuevo ahora o pedírselo más tarde a Mody desde el escritorio de tu sitio."
+
+#: src/WizardPage.php:112
+msgid "Retry generation"
+msgstr "Reintentar la generación"
+
+#: src/WizardPage.php:113
+msgid "Writing your first page again…"
+msgstr "Escribiendo de nuevo tu primera página…"
+
+#: src/WizardPage.php:114
+msgid "It did not work this time either. Your site keeps its welcome page."
+msgstr "Esta vez tampoco ha funcionado. Tu sitio conserva su página de bienvenida."
+
+#: src/WizardPage.php:115
+msgid "The connection failed. Check your connection and try again."
+msgstr "Ha fallado la conexión. Comprueba tu conexión e inténtalo de nuevo."
+
+#: src/WizardPage.php:116
+msgid "Something went wrong. Please reload the page."
+msgstr "Algo ha salido mal. Vuelve a cargar la página."
+
+#: src/WizardPage.php:130
+msgid "Finish your payment"
+msgstr "Termina tu pago"
+
+#: src/WizardPage.php:130
+msgid "Your account is ready."
+msgstr "Tu cuenta está lista."
+
+#: src/WizardPage.php:133
+msgid "Your account is ready. To start, confirm your card with a 0.01 EUR check. Then you can create your first site."
+msgstr "Tu cuenta está lista. Para empezar, confirma tu tarjeta con una comprobación de 0,01 EUR. Después podrás crear tu primer sitio."
+
+#: src/WizardPage.php:134
+msgid "Card checks open soon."
+msgstr "La comprobación de tarjetas abrirá pronto."
+
+#: src/WizardPage.php:162
+msgid "New site sections"
+msgstr "Secciones de Nuevo sitio"
+
+#: src/WizardPage.php:174
+msgid "The network"
+msgstr "La red"
+
+#: src/WizardPage.php:214
+msgid "Home page for my business"
+msgstr "Página de inicio de mi negocio"
+
+#: src/WizardPage.php:215
+msgid "About me"
+msgstr "Sobre mí"
+
+#: src/WizardPage.php:216
+msgid "Product page"
+msgstr "Página de producto"
+
+#. translators: %d: sites the account has (more than its plan includes: a trial account from before 2026-11-13).
+#: src/WizardPage.php:223
+#, php-format
+msgid "%d site used"
+msgid_plural "%d sites used"
+msgstr[0] "%d sitio usado"
+msgstr[1] "%d sitios usados"
+
+#. translators: 1: sites in use, 2: sites the plan includes.
+#: src/WizardPage.php:225
+#, php-format
+msgid "%1$d of %2$d site used"
+msgid_plural "%1$d of %2$d sites used"
+msgstr[0] "%1$d de %2$d sitio usado"
+msgstr[1] "%1$d de %2$d sitios usados"
+
+#: src/WizardPage.php:233
+msgid "The free plan includes one site."
+msgstr "El plan gratuito incluye un sitio."
+
+#. translators: %d: the most sites an account can have.
+#: src/WizardPage.php:235
+#, php-format
+msgid "An account can have %d site, so you cannot create another one."
+msgid_plural "An account can have %d sites, so you cannot create another one."
+msgstr[0] "Una cuenta puede tener %d sitio, así que no puedes crear otro."
+msgstr[1] "Una cuenta puede tener %d sitios, así que no puedes crear otro."
+
+#: src/WizardPage.php:240
+msgid "Plan & billing"
+msgstr "Plan y facturación"
+
+#: src/WizardPage.php:247
+#: src/WizardPage.php:253
+#: src/WizardPreview.php:74
+msgid "Your brand"
+msgstr "Tu marca"
+
+#: src/WizardPage.php:248
+#: src/WizardPage.php:284
+msgid "Your design"
+msgstr "Tu diseño"
+
+#: src/WizardPage.php:249
+#: src/WizardPage.php:327
+msgid "Your first page"
+msgstr "Tu primera página"
+
+#: src/WizardPage.php:255
+msgid "Site name"
+msgstr "Nombre del sitio"
+
+#: src/WizardPage.php:260
+msgid "Address"
+msgstr "Dirección"
+
+#: src/WizardPage.php:265
+msgid "What do you do?"
+msgstr "¿A qué te dedicas?"
+
+#: src/WizardPage.php:266
+msgid "We bake sourdough bread for offices in Zurich."
+msgstr "Hacemos pan de masa madre para oficinas de Zúrich."
+
+#: src/WizardPage.php:270
+msgid "Tone of voice"
+msgstr "Tono de voz"
+
+#: src/WizardPage.php:280
+#: src/WizardPage.php:322
+msgid "Next"
+msgstr "Siguiente"
+
+#: src/WizardPage.php:286
+msgid "Colors"
+msgstr "Colores"
+
+#: src/WizardPage.php:297
+msgid "Your headline"
+msgstr "Tu titular"
+
+#: src/WizardPage.php:298
+#: src/WizardPreview.php:145
+msgid "Get in touch"
+msgstr "Ponte en contacto"
+
+#: src/WizardPage.php:305
+msgid "Logo (optional)"
+msgstr "Logotipo (opcional)"
+
+#. translators: %s: the size limit, such as "2 MB".
+#: src/WizardPage.php:310
+#, php-format
+msgid "PNG, JPEG, GIF or WebP, at most %s."
+msgstr "PNG, JPEG, GIF o WebP, como máximo %s."
+
+#: src/WizardPage.php:316
+msgid "Preview"
+msgstr "Vista previa"
+
+#: src/WizardPage.php:317
+msgid "Preview of your site"
+msgstr "Vista previa de tu sitio"
+
+#: src/WizardPage.php:319
+msgid "You can fine-tune the colors later, in the Site Editor or by asking the Mody Agent."
+msgstr "Podrás afinar los colores más tarde, en el Editor del sitio o pidiéndoselo a Mody."
+
+#: src/WizardPage.php:321
+#: src/WizardPage.php:340
+msgid "Back"
+msgstr "Volver"
+
+#: src/WizardPage.php:341
+msgid "Create my site"
+msgstr "Crear mi sitio"
+
+#: src/WizardPreview.php:52
+msgid "You may not see this preview."
+msgstr "No puedes ver esta vista previa."
+
+#: src/WizardPreview.php:75
+msgid "What you do, in one sentence."
+msgstr "Lo que haces, en una frase."
+
+#: src/WizardPreview.php:148
+msgid "What we do"
+msgstr "Qué hacemos"
+
+#: src/WizardPreview.php:149
+msgid "Your first page goes here, written in your brand's voice."
+msgstr "Tu primera página irá aquí, escrita con la voz de tu marca."
+
+#: src/WizardPreview.php:166
+msgid "About"
+msgstr "Sobre nosotros"
+
+#: src/WizardPreview.php:166
+msgid "Contact"
+msgstr "Contacto"

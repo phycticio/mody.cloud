@@ -1,0 +1,343 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Styles 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-styles.php
+msgid "Mody Styles"
+msgstr ""
+
+#. Description of the plugin
+#: mody-styles.php
+msgid "Writes a site's Global Styles for the plugins that change them: the design presets (the theme's style variations), palette colors, and a guarded patch of the rest."
+msgstr "Escriu els Estils globals d'un lloc per a les extensions que els canvien: els dissenys predefinits (les variacions d'estil del tema), els colors de la paleta i un pedaç protegit de la resta."
+
+#. Author of the plugin
+#: mody-styles.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Screens.php:49
+msgid "the Style Book"
+msgstr "el Llibre d'estils"
+
+#: src/Screens.php:53
+msgid "Styles"
+msgstr "Estils"
+
+#: src/Screens.php:54
+msgid "Styles → Browse styles"
+msgstr "Estils → Navega pels estils"
+
+#: src/Screens.php:55
+msgid "Styles → Colors"
+msgstr "Estils → Colors"
+
+#: src/Screens.php:56
+msgid "Styles → Colors → Palette"
+msgstr "Estils → Colors → Paleta"
+
+#: src/Screens.php:57
+msgid "Styles → Typography"
+msgstr "Estils → Tipografia"
+
+#: src/Screens.php:58
+msgid "Styles → Layout"
+msgstr "Estils → Disseny"
+
+#: src/Screens.php:59
+msgid "Styles → Blocks"
+msgstr "Estils → Blocs"
+
+#: src/Screens.php:60
+msgid "Styles → Revisions"
+msgstr "Estils → Revisions"
+
+#: src/SiteDesign.php:84
+msgid "No color to change."
+msgstr "No hi ha cap color per canviar."
+
+#. translators: %s: the rejected value.
+#: src/SiteDesign.php:89
+#, php-format
+msgid "\"%s\" is not a six-digit hex color such as #ff7f50."
+msgstr "\"%s\" no és un color hexadecimal de sis dígits, com #ff7f50."
+
+#. translators: %s: the preset names.
+#: src/SiteDesign.php:142
+#: src/SiteDesign.php:270
+#, php-format
+msgid "There is no such preset. The presets are: %s."
+msgstr "No existeix aquest disseny predefinit. Els dissenys predefinits són: %s."
+
+#: src/SiteDesign.php:181
+msgid "The site's styles could not be loaded."
+msgstr "No s'han pogut carregar els estils del lloc."
+
+#: src/SiteDesign.php:217
+msgid "The site's styles could not be saved. Please try again."
+msgstr "No s'han pogut desar els estils del lloc. Torna-ho a provar."
+
+#: src/SiteDesign.php:238
+msgid "The site's styles were saved, but the new colors do not show. Please check the styles in the Site Editor."
+msgstr "Els estils del lloc s'han desat, però els colors nous no es veuen. Revisa els estils a l'Editor del lloc."
+
+#: src/SiteDesign.php:264
+msgid "Give either a preset or colors, not both."
+msgstr "Indica un disseny predefinit o colors, no les dues coses."
+
+#: src/SiteDesign.php:274
+msgid "Give a preset, or at least one of the primary, secondary and accent colors."
+msgstr "Indica un disseny predefinit, o almenys un dels colors primari, secundari i d'accent."
+
+#: src/SiteDesign.php:298
+msgid "See the new colors"
+msgstr "Mira els colors nous"
+
+#: src/SiteStyles.php:101
+msgid "Give `changes`: an object with `styles` and/or `settings`."
+msgstr "Indica `changes`: un objecte amb `styles` i/o `settings`."
+
+#. translators: %d: a number of bytes.
+#: src/SiteStyles.php:105
+#, php-format
+msgid "The changes are too large (at most %d bytes). Change fewer styles at a time."
+msgstr "Els canvis són massa grans (%d bytes com a màxim). Canvia menys estils alhora."
+
+#. translators: %s: the refused keys.
+#: src/SiteStyles.php:110
+#, php-format
+msgid "Only `styles` and `settings` can change, not: %s."
+msgstr "Només poden canviar `styles` i `settings`, no: %s."
+
+#: src/SiteStyles.php:132
+msgid "`styles` must be an object."
+msgstr "`styles` ha de ser un objecte."
+
+#. translators: %s: style paths.
+#: src/SiteStyles.php:158
+#, php-format
+msgid "WordPress does not know these styles: %s."
+msgstr "WordPress no coneix aquests estils: %s."
+
+#: src/SiteStyles.php:163
+msgid "Nothing changed: the site's styles already have these values."
+msgstr "No ha canviat res: els estils del lloc ja tenen aquests valors."
+
+#. translators: %s: style paths.
+#: src/SiteStyles.php:185
+#, php-format
+msgid "The styles were saved, but these changes did not survive WordPress's safety filter: %s. Check Styles → Revisions in the Site Editor."
+msgstr "Els estils s'han desat, però aquests canvis no han superat el filtre de seguretat de WordPress: %s. Revisa Estils → Revisions a l'Editor del lloc."
+
+#: src/SiteStyles.php:202
+msgid "See the new styles"
+msgstr "Mira els estils nous"
+
+#: src/SiteStyles.php:288
+msgid "`settings` must be an object."
+msgstr "`settings` ha de ser un objecte."
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:315
+#, php-format
+msgid "`settings.%s` must be a CSS width such as 800px."
+msgstr "`settings.%s` ha de ser una amplada CSS, com 800px."
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:372
+#, php-format
+msgid "`%s` must be a list of entries with a slug."
+msgstr "`%s` ha de ser una llista d'elements amb un slug."
+
+#. translators: %s: a settings path.
+#: src/SiteStyles.php:387
+#, php-format
+msgid "Every entry of `%s` needs a slug of lowercase letters, digits and hyphens."
+msgstr "Cada element de `%s` necessita un slug de lletres minúscules, dígits i guions."
+
+#. translators: %s: a font slug.
+#: src/SiteStyles.php:396
+#, php-format
+msgid "The theme's font \"%s\" cannot change. Install another family in the Font Library and use it instead."
+msgstr "El tipus de lletra del tema \"%s\" no es pot canviar. Instal·la una altra família a la Biblioteca de tipus de lletra i fes-la servir en el seu lloc."
+
+#. translators: 1: a slug, 2: a settings path.
+#: src/SiteStyles.php:401
+#, php-format
+msgid "\"%1$s\" is one of the theme's presets in `%2$s`: it stays, only its value changes."
+msgstr "\"%1$s\" és un dels valors predefinits del tema a `%2$s`: es queda, només en canvia el valor."
+
+#. translators: %s: a slug.
+#: src/SiteStyles.php:447
+#, php-format
+msgid "The name of \"%s\" must be plain text (no &, quotes or tags), at most 60 characters."
+msgstr "El nom de \"%s\" ha de ser text sense format (sense &, cometes ni etiquetes), de 60 caràcters com a màxim."
+
+#. translators: 1: a slug, 2: the value key, such as color.
+#: src/SiteStyles.php:452
+#, php-format
+msgid "The new preset \"%1$s\" needs its %2$s."
+msgstr "El nou valor predefinit \"%1$s\" necessita el seu %2$s."
+
+#. translators: %s: a color slug.
+#: src/SiteStyles.php:510
+#, php-format
+msgid "The color \"%s\" must be a six-digit hex code such as #ff7f50."
+msgstr "El color \"%s\" ha de ser un codi hexadecimal de sis dígits, com #ff7f50."
+
+#. translators: %s: a preset slug.
+#: src/SiteStyles.php:520
+#, php-format
+msgid "The size of \"%s\" must be a CSS size such as 1.5rem."
+msgstr "La mida de \"%s\" ha de ser una mida CSS, com 1.5rem."
+
+#. translators: 1: a gradient slug, 2: why it is refused.
+#: src/SiteStyles.php:540
+#, php-format
+msgid "The gradient \"%1$s\" %2$s Write it as linear-gradient(135deg, var:preset|color|primary 0%%, var:preset|color|accent 100%%) or radial-gradient(circle, var:preset|color|base 0%%, var:preset|color|primary 100%%), with the palette's colors only."
+msgstr "El degradat \"%1$s\" %2$s Escriu-lo com linear-gradient(135deg, var:preset|color|primary 0%%, var:preset|color|accent 100%%) o radial-gradient(circle, var:preset|color|base 0%%, var:preset|color|primary 100%%), només amb els colors de la paleta."
+
+#: src/SiteStyles.php:544
+msgid "is not a linear or radial gradient."
+msgstr "no és un degradat lineal ni radial."
+
+#. translators: %d: the most stops.
+#: src/SiteStyles.php:556
+#, php-format
+msgid "needs 2 to %d color stops."
+msgstr "necessita de 2 a %d punts de color."
+
+#. translators: %s: a color stop.
+#: src/SiteStyles.php:562
+#, php-format
+msgid "has the color stop \"%s\", which is not a palette color."
+msgstr "té el punt de color \"%s\", que no és un color de la paleta."
+
+#. translators: %s: a color slug.
+#: src/SiteStyles.php:567
+#, php-format
+msgid "uses \"%s\", which is not in the palette."
+msgstr "fa servir \"%s\", que no és a la paleta."
+
+#: src/SiteStyles.php:570
+msgid "has a stop beyond 100%."
+msgstr "té un punt que passa del 100%."
+
+#. translators: %s: a font size slug.
+#: src/SiteStyles.php:593
+#, php-format
+msgid "The fluid size of \"%s\" must be false, or min and max sizes."
+msgstr "La mida fluida de \"%s\" ha de ser false, o mides mínima i màxima."
+
+#. translators: 1: a font slug, 2: the installed font slugs.
+#: src/SiteStyles.php:682
+#, php-format
+msgid "The font \"%1$s\" is not installed on this site. Fonts come only from the Font Library (Styles → Typography → Fonts), where the owner can install it. Installed: %2$s."
+msgstr "El tipus de lletra \"%1$s\" no està instal·lat en aquest lloc. Els tipus de lletra només surten de la Biblioteca de tipus de lletra (Estils → Tipografia → Tipus de lletra), on el propietari el pot instal·lar. Instal·lats: %2$s."
+
+#. translators: 1: a font slug, 2: the installed font slugs.
+#. translators: 1: a preset type, 2: a slug, 3: the slugs that exist.
+#: src/SiteStyles.php:682
+#: src/SiteStyles.php:864
+msgid "none"
+msgstr "cap"
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:705
+#: src/SiteStyles.php:767
+#, php-format
+msgid "`%s` must be an object."
+msgstr "`%s` ha de ser un objecte."
+
+#. translators: 1: an element name, 2: the element names.
+#: src/SiteStyles.php:723
+#, php-format
+msgid "There is no \"%1$s\" element. The elements are: %2$s."
+msgstr "No existeix l'element \"%1$s\". Els elements són: %2$s."
+
+#. translators: %s: a block name.
+#: src/SiteStyles.php:732
+#, php-format
+msgid "There is no \"%s\" block."
+msgstr "No existeix el bloc \"%s\"."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:761
+#, php-format
+msgid "`%s` must be a shadow preset, such as var:preset|shadow|natural, or none."
+msgstr "`%s` ha de ser un valor predefinit d'ombra, com var:preset|shadow|natural, o none."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:792
+#, php-format
+msgid "`%s` has characters or a URL that styles may not contain."
+msgstr "`%s` té caràcters o una URL que els estils no poden contenir."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:796
+#, php-format
+msgid "`%s` must name one of the site's gradient presets, such as var:preset|gradient|primary-to-accent."
+msgstr "`%s` ha de dir el nom d'un dels degradats predefinits del lloc, com var:preset|gradient|primary-to-accent."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:801
+#, php-format
+msgid "`%s` must name a palette color, such as var:preset|color|accent. To use a new color, add it to settings.color.palette first."
+msgstr "`%s` ha de dir el nom d'un color de la paleta, com var:preset|color|accent. Per fer servir un color nou, afegeix-lo abans a settings.color.palette."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:805
+#, php-format
+msgid "`%s` contains a color code. Styles name palette colors, such as var(--wp--preset--color--accent)."
+msgstr "`%s` conté un codi de color. Els estils anomenen colors de la paleta, com var(--wp--preset--color--accent)."
+
+#. translators: %s: a style path.
+#: src/SiteStyles.php:808
+#, php-format
+msgid "`%s` must name a font family preset, such as var:preset|font-family|inter."
+msgstr "`%s` ha de dir el nom d'una família de tipus de lletra predefinida, com var:preset|font-family|inter."
+
+#. translators: 1: a preset slug, 2: a style path.
+#: src/SiteStyles.php:861
+#, php-format
+msgid "\"%1$s\" cannot be removed: `%2$s` still uses it. Change that style too."
+msgstr "\"%1$s\" no es pot treure: `%2$s` encara el fa servir. Canvia també aquest estil."
+
+#. translators: 1: a preset type, 2: a slug, 3: the slugs that exist.
+#: src/SiteStyles.php:864
+#, php-format
+msgid "There is no %1$s preset \"%2$s\". The site has: %3$s."
+msgstr "No existeix cap valor predefinit de %1$s \"%2$s\". El lloc té: %3$s."
+
+#. translators: 1: a color slug, 2: a gradient slug.
+#: src/SiteStyles.php:874
+#, php-format
+msgid "\"%1$s\" cannot be removed: the gradient \"%2$s\" still uses it. Change or remove that gradient too."
+msgstr "\"%1$s\" no es pot treure: el degradat \"%2$s\" encara el fa servir. Canvia o treu també aquest degradat."
+
+#: src/SiteStyles.php:1179
+msgid "Nothing was saved."
+msgstr "No s'ha desat res."
+
+#: src/SiteStyles.php:1182
+msgid "Styles take color, typography, spacing, border, shadow and dimensions, in styles, elements and blocks. Settings take the palette, font sizes, font families, spacing sizes and the layout widths. No CSS."
+msgstr "Els estils admeten color, tipografia, espaiat, contorn, ombra i dimensions, en estils, elements i blocs. Les opcions admeten la paleta, les mides del tipus de lletra, les famílies de tipus de lletra, les mides d'espaiat i les amplades del disseny. Sense CSS."
+
+#. translators: %s: a style or settings path.
+#: src/SiteStyles.php:1194
+#, php-format
+msgid "`%s` cannot be changed."
+msgstr "`%s` no es pot canviar."

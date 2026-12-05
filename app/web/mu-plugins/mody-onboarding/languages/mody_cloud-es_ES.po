@@ -1,0 +1,224 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Onboarding 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-onboarding.php
+msgid "Mody Onboarding"
+msgstr ""
+
+#. Description of the plugin
+#: mody-onboarding.php
+msgid "A new member's first steps: their first password opens their site's Identity screen, and the editor tour shows them around."
+msgstr "Los primeros pasos de un miembro nuevo: su primera contraseña abre la pantalla Identidad de su sitio, y el recorrido por el editor se lo enseña todo."
+
+#. Author of the plugin
+#: mody-onboarding.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/EditorTour.php:93
+msgid "Next"
+msgstr "Siguiente"
+
+#: src/EditorTour.php:94
+msgid "Back"
+msgstr "Atrás"
+
+#: src/EditorTour.php:95
+msgid "Skip tour"
+msgstr "Saltar el recorrido"
+
+#: src/EditorTour.php:96
+msgid "Skip this step"
+msgstr "Saltar este paso"
+
+#: src/EditorTour.php:97
+msgid "Show me around"
+msgstr "Enséñame el editor"
+
+#: src/EditorTour.php:98
+msgid "Start building"
+msgstr "Empezar a crear"
+
+#: src/EditorTour.php:99
+msgid "Waiting for your message…"
+msgstr "Esperando tu mensaje…"
+
+#: src/EditorTour.php:100
+msgid "Mody is working on it…"
+msgstr "Mody está trabajando en ello…"
+
+#: src/EditorTour.php:101
+msgid "Mody answered. Read it, then go on."
+msgstr "Mody ha respondido. Léelo y sigue."
+
+#. translators: 1: the step's number, 2: how many steps there are.
+#: src/EditorTour.php:103
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+#: src/EditorTour.php:104
+msgid "Close the tour"
+msgstr "Cerrar el recorrido"
+
+#: src/EditorTour.php:105
+msgid "Editor tour"
+msgstr "Recorrido por el editor"
+
+#. translators: 1: the member's name, 2: the site's name.
+#: src/EditorTour.php:107
+#, php-format
+msgid "Welcome, %1$s!"
+msgstr "¡Te damos la bienvenida, %1$s!"
+
+#. translators: 1: the member's name, 2: the site's name.
+#: src/EditorTour.php:107
+#, php-format
+msgid "Welcome to %2$s!"
+msgstr "¡Te damos la bienvenida a %2$s!"
+
+#. translators: %s: the last free day.
+#: src/EditorTour.php:110
+#, php-format
+msgid "Your site is free until %s."
+msgstr "Tu sitio es gratis hasta el %s."
+
+#. translators: %s: the site's name.
+#: src/EditorTour.php:133
+#, php-format
+msgid "This is the Site Editor, where %s is built. Mody, your AI agent, does most of the work with you. Let's take two minutes to see how it all works."
+msgstr "Este es el Editor del sitio, donde se construye %s. Mody, tu agente de IA, hace la mayor parte del trabajo contigo. Dediquemos dos minutos a ver cómo funciona todo."
+
+#: src/EditorTour.php:138
+msgid "Your site's identity"
+msgstr "La identidad de tu sitio"
+
+#: src/EditorTour.php:139
+msgid "Its name, tagline, logo and icon, and below them your mission and tone of voice. Mody reads them every time it writes for you, so everything stays on brand."
+msgstr "Su nombre, descripción corta, logotipo e icono y, debajo, tu misión y tu tono de voz. Mody los lee cada vez que escribe para ti, así que todo sigue la línea de tu marca."
+
+#: src/EditorTour.php:146
+msgid "Meet Mody, your agent"
+msgstr "Conoce a Mody, tu agente"
+
+#: src/EditorTour.php:147
+msgid "Ask in plain words. Mody writes pages, changes colors and fonts, sets your tagline, and opens the right screen for you. It is always here, at the bottom right of the editor."
+msgstr "Pídeselo con palabras sencillas. Mody escribe páginas, cambia colores y fuentes, pone tu descripción corta y abre la pantalla adecuada por ti. Siempre está aquí, abajo a la derecha del editor."
+
+#. translators: %s: the site's name.
+#: src/EditorTour.php:155
+#, php-format
+msgid "Try it: tell Mody about %s"
+msgstr "Pruébalo: háblale a Mody de %s"
+
+#: src/EditorTour.php:156
+msgid "Type what you do, in one sentence, and press Enter: Mody can keep it as your mission or your tagline. Pick a starter below to fill in the beginning."
+msgstr "Escribe a qué te dedicas, en una frase, y pulsa Intro: Mody puede guardarlo como tu misión o como tu descripción corta. Elige una de las frases de abajo para empezar."
+
+#: src/EditorTour.php:158
+msgid "Our mission: we "
+msgstr "Nuestra misión: "
+
+#: src/EditorTour.php:159
+msgid "Our tagline is: "
+msgstr "Nuestra descripción corta es: "
+
+#: src/EditorTour.php:168
+msgid "Nice! Now ask for something you can see"
+msgstr "¡Muy bien! Ahora pide algo que puedas ver"
+
+#: src/EditorTour.php:169
+msgid "For example a page, or other colors. Mody may ask you a question first, or open the screen where the change is."
+msgstr "Por ejemplo, una página o otros colores. Es posible que Mody te haga antes una pregunta o abra la pantalla donde está el cambio."
+
+#. translators: %s: the site's name.
+#: src/EditorTour.php:172
+#, php-format
+msgid "Write a home page for %s about "
+msgstr "Escribe una página de inicio para %s sobre "
+
+#: src/EditorTour.php:173
+msgid "Use warmer colors"
+msgstr "Usa colores más cálidos"
+
+#: src/EditorTour.php:174
+msgid "Make the headings bigger"
+msgstr "Haz los títulos más grandes"
+
+#: src/EditorTour.php:184
+msgid "Your site, live"
+msgstr "Tu sitio, en vivo"
+
+#: src/EditorTour.php:185
+msgid "This is your site as visitors see it. Click it to edit the page itself, block by block. While a page is open, Mody changes what you are looking at."
+msgstr "Así ven tu sitio los visitantes. Haz clic en él para editar la propia página, bloque a bloque. Mientras hay una página abierta, Mody cambia lo que estás viendo."
+
+#: src/EditorTour.php:190
+msgid "Styles"
+msgstr "Estilos"
+
+#: src/EditorTour.php:191
+msgid "Colors, fonts and spacing for the whole site. Pick one of the ready-made styles, or fine-tune each part."
+msgstr "Colores, fuentes y espaciado de todo el sitio. Elige uno de los estilos ya preparados o ajusta cada parte."
+
+#: src/EditorTour.php:196
+msgid "Pages"
+msgstr "Páginas"
+
+#: src/EditorTour.php:197
+msgid "Every page of your site. Pages Mody writes arrive here as drafts, and go live when you publish them, or ask Mody to."
+msgstr "Todas las páginas de tu sitio. Las páginas que escribe Mody llegan aquí como borradores y salen en directo cuando las publicas tú o se lo pides a Mody."
+
+#: src/EditorTour.php:202
+msgid "Navigation"
+msgstr "Navegación"
+
+#: src/EditorTour.php:203
+msgid "The menus of your header and footer: which pages they link to, and in what order."
+msgstr "Los menús de tu cabecera y de tu pie de página: a qué páginas enlazan y en qué orden."
+
+#: src/EditorTour.php:208
+msgid "Patterns"
+msgstr "Patrones"
+
+#: src/EditorTour.php:209
+msgid "Ready-made sections, such as a hero, a price list or testimonials, to add to any page. Your header and footer are here too."
+msgstr "Secciones ya preparadas, como una portada, una lista de precios o testimonios, para añadir a cualquier página. Aquí también están tu cabecera y tu pie de página."
+
+#: src/EditorTour.php:214
+msgid "Templates"
+msgstr "Plantillas"
+
+#: src/EditorTour.php:215
+msgid "The layouts your pages and posts use, such as the blog or the \"page not found\" page. Most sites never need to change them."
+msgstr "Las estructuras que usan tus páginas y entradas, como el blog o la página «no encontrada». La mayoría de los sitios nunca necesitan cambiarlas."
+
+#: src/EditorTour.php:220
+msgid "Save"
+msgstr "Guardar"
+
+#: src/EditorTour.php:221
+msgid "What you change in the editor waits here until you save it, and so do Mody's edits to the page that is open, so you can undo them. Mody saves its changes to your colors and settings itself."
+msgstr "Lo que cambias en el editor espera aquí hasta que lo guardes, y lo mismo ocurre con las ediciones de Mody en la página abierta, así que puedes deshacerlas. Mody guarda por sí mismo sus cambios en tus colores y ajustes."
+
+#: src/EditorTour.php:225
+msgid "You're all set"
+msgstr "Todo listo"
+
+#: src/EditorTour.php:226
+msgid "Mody is always at the bottom right. Ask it for your next page, or explore the editor on your own."
+msgstr "Mody siempre está abajo a la derecha. Pídele tu próxima página o explora el editor por tu cuenta."

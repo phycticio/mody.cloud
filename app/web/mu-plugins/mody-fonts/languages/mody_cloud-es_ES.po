@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Fonts 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-fonts.php
+msgid "Mody Fonts"
+msgstr ""
+
+#. Description of the plugin
+#: mody-fonts.php
+msgid "The Font Library with the Mody fonts collection, ten free families served from this plugin, and no Google Fonts."
+msgstr "La biblioteca de fuentes con la colección de fuentes de Mody, diez familias gratuitas servidas desde este plugin, y sin Google Fonts."
+
+#. Author of the plugin
+#: mody-fonts.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Fonts.php:191
+msgid "Mody fonts"
+msgstr "Fuentes de Mody"
+
+#: src/Fonts.php:192
+msgid "Free fonts (SIL Open Font License), served from your own site. Install one, then choose it in Typography."
+msgstr "Fuentes gratuitas (SIL Open Font License), servidas desde tu propio sitio. Instala una y luego elígela en Tipografía."

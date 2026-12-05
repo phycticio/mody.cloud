@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody SEO 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-seo.php
+msgid "Mody SEO"
+msgstr ""
+
+#. Description of the plugin
+#: mody-seo.php
+msgid "How each page and post shows in search results: an SEO title and an SEO description in the editor's sidebar, printed in the page's head. Without them, the page's title and excerpt are used."
+msgstr "Com es mostra cada pàgina i entrada als resultats de cerca: un títol SEO i una descripció SEO a la barra lateral de l'editor, impresos a la capçalera de la pàgina. Sense ells, s'utilitzen el títol i l'extracte de la pàgina."
+
+#. Author of the plugin
+#: mody-seo.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: assets/seo-panel.js:28
+msgid "(no title)"
+msgstr "(sense títol)"
+
+#. translators: 1: a number of characters, 2: advice on the length.
+#: assets/seo-panel.js:41
+#, js-format
+msgid "%1$d characters. %2$s"
+msgstr "%1$d caràcters. %2$s"
+
+#: assets/seo-panel.js:67
+msgid "Search engines"
+msgstr "Cercadors"
+
+#: assets/seo-panel.js:69
+msgid "SEO title"
+msgstr "Títol SEO"
+
+#: assets/seo-panel.js:76
+msgid "Search results show about 60."
+msgstr "Els resultats de cerca en mostren uns 60."
+
+#: assets/seo-panel.js:77
+msgid "Empty: search results show the one in grey, made from the title."
+msgstr "Buit: els resultats de cerca mostren el que apareix en gris, fet a partir del títol."
+
+#: assets/seo-panel.js:84
+msgid "SEO description"
+msgstr "Descripció SEO"
+
+#: assets/seo-panel.js:92
+msgid "70 to 160 work best."
+msgstr "El millor és entre 70 i 160."
+
+#: assets/seo-panel.js:94
+msgid "Empty: search results show the excerpt, in grey."
+msgstr "Buit: els resultats de cerca mostren l'extracte, en gris."
+
+#: assets/seo-panel.js:95
+msgid "Empty, with no excerpt: search engines pick a snippet of the text."
+msgstr "Buit i sense extracte: els cercadors trien un fragment del text."

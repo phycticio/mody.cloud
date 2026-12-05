@@ -16,13 +16,15 @@ app/web/mu-plugins/mody-<name>.php        # loader: header + require_once __DIR_
 app/web/mu-plugins/mody-<name>/
   mody-<name>.php                          # main file: full plugin header, namespace, autoloader, register calls
   src/<Class>.php                          # Mody\<Name>\<Class>, one class per file
+  src/TextDomain.php                       # a copy of mody-seo's, namespace changed: loads languages/
+  languages/                               # mody_cloud.pot, mody_cloud-<locale>.po (the source), .l10n.php and .json, from scripts/i18n.sh
   assets/                                  # plain JS/CSS, no build step (bundled JS lives in /src and pnpm build)
 scripts/<name>-test.php                    # its test
 ```
 
 - **Main file header:** `Plugin Name: Mody <Name>`, a one-sentence `Description`, `Version: 1.0.0`, `Author: Mody Cloud`, `License: GPL-2.0-or-later`, `Requires PHP: 8.1`, `Update URI: false`, `Text Domain: mody_cloud`, then a doc comment: what its one thing is, the decision and ticket with dates, which other plugins it names and how. The header lets the same folder run as a normal plugin in a downloaded site.
 - **Namespace** `Mody\<Name>`; the autoloader maps `Mody\<Name>\Foo\Bar` to `src/Foo/Bar.php` (copy `mody-seo/mody-seo.php`). `defined( 'ABSPATH' ) || exit;` at the top of every file.
-- **Strings** wrapped with WordPress i18n in the `mody_cloud` text domain. The source strings are English (rule 8); members read them in Spanish by default, from the plugin's own `languages/` ([spanish-by-default.md](../../../tickets/spanish-by-default.md)).
+- **Strings** wrapped with WordPress i18n in the `mody_cloud` text domain. The source strings are English (rule 8); members read them in Spanish (the default) or Catalan, from the plugin's own `languages/` ([spanish-by-default.md](../../../tickets/spanish-by-default.md), 2026-12-02). The main file calls `TextDomain::register( __DIR__ );` right after the autoloader; a plain script that reads its words with `wp.i18n` calls `TextDomain::script( <handle> )` and is listed in `SCRIPTS` in `scripts/i18n.sh` and `scripts/mody-translations-test.php`. After adding or changing a text: `./scripts/i18n.sh mody-<name>`, translate the new empty entries in both `.po` files (Claude's translation, for a native read; what the model reads, such as abilities' descriptions, stays English), run it again, then `scripts/mody-translations-test.php`.
 - **REST routes** keep the namespace `mody-platform/v1`.
 
 ## Independence

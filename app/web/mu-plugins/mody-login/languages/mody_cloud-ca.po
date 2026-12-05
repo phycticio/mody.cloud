@@ -1,0 +1,140 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Login 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-login.php
+msgid "Mody Login"
+msgstr ""
+
+#. Description of the plugin
+#: mody-login.php
+msgid "The login page in the site's brand: its logo, palette and fonts, in a color scheme chosen in Settings → Login."
+msgstr "La pàgina d'accés amb la marca del lloc: el seu logotip, la seva paleta i els seus tipus de lletra, en un esquema de color triat a Opcions → Accés."
+
+#. Author of the plugin
+#: mody-login.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Schemes.php:159
+msgid "Soft"
+msgstr "Suau"
+
+#: src/Schemes.php:160
+msgid "A page tinted with the primary color, the form in the background color."
+msgstr "Una pàgina tenyida amb el color primari, el formulari en el color de fons."
+
+#: src/Schemes.php:164
+msgid "Bold"
+msgstr "Intens"
+
+#: src/Schemes.php:165
+msgid "The page in the primary color, the button in the accent color."
+msgstr "La pàgina en el color primari, el botó en el color d'accent."
+
+#: src/Schemes.php:169
+msgid "Dark"
+msgstr "Fosc"
+
+#: src/Schemes.php:169
+msgid "Inverted"
+msgstr "Invertit"
+
+#: src/Schemes.php:170
+msgid "The page in the text color, with the background color as text."
+msgstr "La pàgina en el color del text, amb el color de fons com a text."
+
+#: src/Schemes.php:174
+msgid "Accent"
+msgstr "Accent"
+
+#: src/Schemes.php:175
+msgid "The site's background, with the button in the accent color."
+msgstr "El fons del lloc, amb el botó en el color d'accent."
+
+#: src/Schemes.php:179
+msgid "Secondary"
+msgstr "Secundari"
+
+#: src/Schemes.php:180
+msgid "The page in the secondary color, the button in the primary color."
+msgstr "La pàgina en el color secundari, el botó en el color primari."
+
+#: src/Schemes.php:184
+msgid "Light"
+msgstr "Clar"
+
+#: src/Schemes.php:185
+msgid "The site's background, with the button in the primary color. Always readable."
+msgstr "El fons del lloc, amb el botó en el color primari. Sempre llegible."
+
+#: src/SettingsPage.php:41
+#: src/SettingsPage.php:74
+#: src/SettingsPage.php:166
+msgid "Login color scheme"
+msgstr "Esquema de color de l'accés"
+
+#: src/SettingsPage.php:54
+#: src/SettingsPage.php:55
+#: src/SettingsPage.php:103
+msgid "Login"
+msgstr "Accés"
+
+#: src/SettingsPage.php:105
+msgid "Login settings"
+msgstr "Opcions d'accés"
+
+#: src/SettingsPage.php:145
+msgid "How this site's login page looks. Every scheme uses the site's own logo, colors and fonts, so it follows them when they change. Schemes that would be hard to read with these colors are not offered."
+msgstr "Com es veu la pàgina d'accés d'aquest lloc. Cada esquema fa servir el logotip, els colors i els tipus de lletra del mateix lloc, així que els segueix quan canvien. No s'ofereixen els esquemes que serien difícils de llegir amb aquests colors."
+
+#: src/SettingsPage.php:150
+msgid "This site's palette has no background, text or primary color, so the login page keeps WordPress's own colors. Set them in Editor → Styles → Colors."
+msgstr "La paleta d'aquest lloc no té color de fons, de text ni primari, així que la pàgina d'accés conserva els colors propis de WordPress. Defineix-los a Editor → Estils → Colors."
+
+#: src/SettingsPage.php:159
+msgid "The scheme chosen before is no longer readable with the site's colors, so the login page shows Light until another one is chosen."
+msgstr "L'esquema triat abans ja no es llegeix bé amb els colors del lloc, així que la pàgina d'accés mostra Clar fins que en triïs un altre."
+
+#. translators: %s: the scheme's name.
+#: src/SettingsPage.php:181
+#, php-format
+msgid "Preview %s on the login page"
+msgstr "Previsualitza %s a la pàgina d'accés"
+
+#: src/SettingsPage.php:183
+msgid "(opens in a new tab)"
+msgstr "(s'obre en una pestanya nova)"
+
+#: src/SettingsPage.php:188
+msgid "Save the login color scheme"
+msgstr "Desa l'esquema de color de l'accés"
+
+#: src/SettingsPage.php:204
+msgid "The site"
+msgstr "El lloc"
+
+#: src/SettingsPage.php:213
+msgid "The site's colors"
+msgstr "Els colors del lloc"
+
+#: src/SettingsPage.php:221
+msgid "Change the logo"
+msgstr "Canvia el logotip"
+
+#: src/SettingsPage.php:222
+msgid "Change the colors and fonts"
+msgstr "Canvia els colors i els tipus de lletra"

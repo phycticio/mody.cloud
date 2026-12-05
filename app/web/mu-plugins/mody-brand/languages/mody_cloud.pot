@@ -1,0 +1,457 @@
+# Copyright (C) 2026 Mody Cloud
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Brand 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+
+#. Plugin Name of the plugin
+#: mody-brand.php
+msgid "Mody Brand"
+msgstr ""
+
+#. Description of the plugin
+#: mody-brand.php
+msgid "A site's mission and tone, and Settings → Brand: what the business is, in its owner's words, for whoever writes for the site."
+msgstr ""
+
+#. Author of the plugin
+#: mody-brand.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/BrandBook.php:146
+#: src/BrandPage.php:60
+#: src/BrandPage.php:110
+#: src/BrandSettings.php:172
+#: src/BrandSettings.php:208
+msgid "Your brand"
+msgstr ""
+
+#: src/BrandBook.php:147
+msgid "What the Mody agent knows about the business: its voice, audience, offer, story, values and facts."
+msgstr ""
+
+#: src/BrandBook.php:222
+#: src/BrandPage.php:139
+msgid "Overview"
+msgstr ""
+
+#: src/BrandBook.php:223
+msgid "Identity"
+msgstr ""
+
+#: src/BrandBook.php:224
+msgid "Voice"
+msgstr ""
+
+#: src/BrandBook.php:225
+msgid "Audience"
+msgstr ""
+
+#: src/BrandBook.php:226
+msgid "Offer"
+msgstr ""
+
+#: src/BrandBook.php:227
+msgid "Story and values"
+msgstr ""
+
+#: src/BrandBook.php:228
+msgid "Facts"
+msgstr ""
+
+#: src/BrandBook.php:229
+msgid "Visual style"
+msgstr ""
+
+#: src/BrandBook.php:241
+msgid "Vision"
+msgstr ""
+
+#: src/BrandBook.php:242
+msgid "Where the business is going, in one sentence."
+msgstr ""
+
+#: src/BrandBook.php:245
+msgid "How we sound"
+msgstr ""
+
+#: src/BrandBook.php:246
+msgid "For example: short sentences, no jargon, a touch of humor."
+msgstr ""
+
+#: src/BrandBook.php:249
+msgid "How we address people"
+msgstr ""
+
+#: src/BrandBook.php:250
+msgid "In languages with a formal and an informal \"you\" (usted or tú, Sie or du, vous or tu)."
+msgstr ""
+
+#: src/BrandBook.php:253
+msgid "Words we use"
+msgstr ""
+
+#: src/BrandBook.php:254
+msgid "Words and short phrases that sound like the brand."
+msgstr ""
+
+#: src/BrandBook.php:257
+msgid "Words we avoid"
+msgstr ""
+
+#: src/BrandBook.php:258
+msgid "Words and short phrases the brand never uses."
+msgstr ""
+
+#: src/BrandBook.php:261
+msgid "Who our customers are"
+msgstr ""
+
+#: src/BrandBook.php:262
+msgid "For example: families in the neighborhood, small companies, cyclists who commute."
+msgstr ""
+
+#: src/BrandBook.php:265
+msgid "What they need"
+msgstr ""
+
+#: src/BrandBook.php:266
+msgid "The problem the business solves for them, or what they come for."
+msgstr ""
+
+#: src/BrandBook.php:269
+msgid "Products and services"
+msgstr ""
+
+#: src/BrandBook.php:270
+#: src/BrandBook.php:282
+msgid "Each one with a name and one line about it."
+msgstr ""
+
+#: src/BrandBook.php:273
+msgid "What makes us different"
+msgstr ""
+
+#: src/BrandBook.php:274
+msgid "Why customers choose this business and not another one."
+msgstr ""
+
+#: src/BrandBook.php:277
+msgid "Our story"
+msgstr ""
+
+#: src/BrandBook.php:278
+msgid "How the business started and where it is today, in a short paragraph."
+msgstr ""
+
+#: src/BrandBook.php:281
+msgid "Our values"
+msgstr ""
+
+#: src/BrandBook.php:285
+msgid "Address"
+msgstr ""
+
+#: src/BrandBook.php:286
+msgid "Where customers find the business."
+msgstr ""
+
+#: src/BrandBook.php:289
+msgid "Phone"
+msgstr ""
+
+#: src/BrandBook.php:293
+msgid "Email"
+msgstr ""
+
+#: src/BrandBook.php:294
+msgid "The address customers write to."
+msgstr ""
+
+#: src/BrandBook.php:297
+msgid "Opening hours"
+msgstr ""
+
+#: src/BrandBook.php:298
+msgid "For example: Monday to Friday 9:00 to 18:00, Saturday 10:00 to 14:00."
+msgstr ""
+
+#: src/BrandBook.php:301
+msgid "Area served"
+msgstr ""
+
+#: src/BrandBook.php:302
+msgid "For example: Barcelona and its area, or all of Spain."
+msgstr ""
+
+#. translators: 1: a setting, 2: what it may be.
+#: src/BrandBook.php:416
+#, php-format
+msgid "%1$s must be %2$s."
+msgstr ""
+
+#: src/BrandPage.php:61
+msgid "Brand"
+msgstr ""
+
+#: src/BrandPage.php:111
+msgid "Everything here is what Mody knows about your business. Mody reads it with every request, so the pages, blocks and texts it writes fit your brand."
+msgstr ""
+
+#: src/BrandPage.php:113
+msgid "Brand sections"
+msgstr ""
+
+#: src/BrandPage.php:122
+msgid "filled in"
+msgstr ""
+
+#: src/BrandPage.php:136
+msgid "View or edit"
+msgstr ""
+
+#: src/BrandPage.php:140
+#: src/BrandPage.php:310
+msgid "Edit"
+msgstr ""
+
+#: src/BrandPage.php:178
+msgid "The brand"
+msgstr ""
+
+#: src/BrandPage.php:184
+msgid "(no name yet)"
+msgstr ""
+
+#. translators: 1: sections filled in, 2: all sections.
+#: src/BrandPage.php:191
+#, php-format
+msgid "%1$d of %2$d sections filled in"
+msgstr ""
+
+#: src/BrandPage.php:197
+#: src/BrandPage.php:616
+msgid "Change the logo and icon"
+msgstr ""
+
+#: src/BrandPage.php:212
+msgid "The name cannot be empty. The rest was saved."
+msgstr ""
+
+#: src/BrandPage.php:214
+msgid "Saved. Mody uses it from your next request."
+msgstr ""
+
+#: src/BrandPage.php:227
+msgid "Name, tagline, mission and vision."
+msgstr ""
+
+#: src/BrandPage.php:228
+msgid "Tone, how the brand sounds, how it addresses people, words to use and avoid."
+msgstr ""
+
+#: src/BrandPage.php:229
+msgid "Who the customers are and what they need."
+msgstr ""
+
+#: src/BrandPage.php:230
+msgid "Products and services, and what makes the business different."
+msgstr ""
+
+#: src/BrandPage.php:231
+msgid "How the business started, and its values."
+msgstr ""
+
+#: src/BrandPage.php:232
+msgid "Address, phone, email, opening hours and area served. Mody writes them on pages instead of placeholders."
+msgstr ""
+
+#: src/BrandPage.php:243
+msgid "Filled in"
+msgstr ""
+
+#: src/BrandPage.php:245
+msgid "Fill in"
+msgstr ""
+
+#: src/BrandPage.php:252
+msgid "You can also tell Mody about your business in the chat, for example \"our services are…\", and it saves it here."
+msgstr ""
+
+#: src/BrandPage.php:264
+msgid "What Mody receives"
+msgstr ""
+
+#: src/BrandPage.php:280
+#: src/BrandPage.php:372
+#: src/BrandPage.php:503
+msgid "Name"
+msgstr ""
+
+#: src/BrandPage.php:281
+#: src/BrandPage.php:373
+msgid "Tagline"
+msgstr ""
+
+#: src/BrandPage.php:282
+#: src/BrandPage.php:374
+#: src/BrandSettings.php:61
+#: src/BrandSettings.php:145
+#: src/BrandSettings.php:210
+msgid "Mission"
+msgstr ""
+
+#: src/BrandPage.php:285
+#: src/BrandPage.php:377
+#: src/BrandSettings.php:73
+#: src/BrandSettings.php:159
+#: src/BrandSettings.php:212
+msgid "Tone of voice"
+msgstr ""
+
+#: src/BrandPage.php:321
+msgid "Not filled in yet"
+msgstr ""
+
+#: src/BrandPage.php:350
+msgid "Not chosen: Mody follows the tone"
+msgstr ""
+
+#: src/BrandPage.php:351
+msgid "Formal (usted, Sie, vous)"
+msgstr ""
+
+#: src/BrandPage.php:352
+msgid "Informal (tú, du, tu)"
+msgstr ""
+
+#: src/BrandPage.php:372
+msgid "The site title."
+msgstr ""
+
+#: src/BrandPage.php:373
+msgid "A short line under the name."
+msgstr ""
+
+#: src/BrandPage.php:374
+msgid "What the business does, in one sentence."
+msgstr ""
+
+#: src/BrandPage.php:377
+msgid "How Mody writes for this site."
+msgstr ""
+
+#. translators: %d: how many.
+#: src/BrandPage.php:402
+#, php-format
+msgid "One per line, up to %d."
+msgstr ""
+
+#: src/BrandPage.php:409
+msgid "Save"
+msgstr ""
+
+#: src/BrandPage.php:505
+msgid "About it, in one line"
+msgstr ""
+
+#: src/BrandPage.php:507
+msgid "Remove"
+msgstr ""
+
+#. translators: %d: how many.
+#: src/BrandPage.php:517
+#, php-format
+msgid "Up to %d."
+msgstr ""
+
+#: src/BrandPage.php:528
+msgid "Add another"
+msgstr ""
+
+#: src/BrandPage.php:550
+msgid "Text"
+msgstr ""
+
+#: src/BrandPage.php:551
+msgid "Headings"
+msgstr ""
+
+#: src/BrandPage.php:569
+msgid "The colors, fonts and gradients are the site's styles. Mody uses them on every page it writes. Change them in the Site Editor, or ask Mody."
+msgstr ""
+
+#: src/BrandPage.php:573
+msgid "Colors"
+msgstr ""
+
+#: src/BrandPage.php:583
+msgid "Fonts"
+msgstr ""
+
+#: src/BrandPage.php:592
+msgid "The theme's fonts"
+msgstr ""
+
+#: src/BrandPage.php:597
+msgid "Gradients"
+msgstr ""
+
+#: src/BrandPage.php:606
+msgid "None"
+msgstr ""
+
+#: src/BrandPage.php:614
+msgid "Change the colors"
+msgstr ""
+
+#: src/BrandPage.php:615
+msgid "Change the fonts"
+msgstr ""
+
+#: src/BrandPage.php:628
+msgid "You cannot change this site's brand."
+msgstr ""
+
+#: src/BrandSettings.php:62
+#: src/BrandSettings.php:152
+#: src/BrandSettings.php:211
+msgid "What the business does, in one sentence. The Mody agent writes with it."
+msgstr ""
+
+#: src/BrandSettings.php:74
+#: src/BrandSettings.php:213
+msgid "How the Mody agent writes for this site."
+msgstr ""
+
+#: src/BrandSettings.php:89
+msgid "Formal"
+msgstr ""
+
+#: src/BrandSettings.php:90
+msgid "Friendly"
+msgstr ""
+
+#: src/BrandSettings.php:91
+msgid "Technical"
+msgstr ""
+
+#: src/BrandSettings.php:177
+msgid "Open Your brand"
+msgstr ""
+
+#: src/BrandSettings.php:178
+#: src/BrandSettings.php:209
+msgid "Tell Mody more about the business: its voice, customers, offer, story and facts."
+msgstr ""

@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Fonts 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-fonts.php
+msgid "Mody Fonts"
+msgstr ""
+
+#. Description of the plugin
+#: mody-fonts.php
+msgid "The Font Library with the Mody fonts collection, ten free families served from this plugin, and no Google Fonts."
+msgstr "La biblioteca de tipus de lletra amb la col·lecció de tipus de lletra de Mody, deu famílies gratuïtes servides des d'aquesta extensió, i sense Google Fonts."
+
+#. Author of the plugin
+#: mody-fonts.php
+msgid "Mody Cloud"
+msgstr ""
+
+#: src/Fonts.php:191
+msgid "Mody fonts"
+msgstr "Tipus de lletra de Mody"
+
+#: src/Fonts.php:192
+msgid "Free fonts (SIL Open Font License), served from your own site. Install one, then choose it in Typography."
+msgstr "Tipus de lletra gratuïts (SIL Open Font License), servits des del teu propi lloc. Instal·la'n un i després tria'l a Tipografia."

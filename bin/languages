@@ -17,7 +17,11 @@
 #
 # Kept from each pack: the PHP translation files (.l10n.php, what WordPress
 # 6.5 and later reads first) and the JavaScript ones (.json). The .po and .mo
-# copies are dropped: they hold the same words.
+# copies are dropped: they hold the same words. One exception:
+# admin-<locale>.mo, because on a multisite core loads wp-admin's
+# translations only when that file exists (load_default_textdomain()); it
+# then still reads the .l10n.php next to it. Without it wp-admin is half
+# English (found 2026-12-02).
 
 set -euo pipefail
 
@@ -80,7 +84,7 @@ fetch() {
   curl -fsS -o "$WORK/pack.zip" "$url"
   rm -rf "$WORK/pack"
   unzip -q -o "$WORK/pack.zip" -d "$WORK/pack"
-  find "$WORK/pack" -type f \( -name '*.l10n.php' -o -name '*.json' \) -exec cp {} "$dest/" \;
+  find "$WORK/pack" -type f \( -name '*.l10n.php' -o -name '*.json' -o -name "admin-${locale}.mo" \) -exec cp {} "$dest/" \;
   ./bin/log "INFO" "${label} ${locale}: $(find "$WORK/pack" -type f \( -name '*.l10n.php' -o -name '*.json' \) | wc -l | tr -d ' ') files."
 }
 

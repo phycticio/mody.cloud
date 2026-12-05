@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Images 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: es_ES\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-images.php
+msgid "Mody Images"
+msgstr ""
+
+#. Description of the plugin
+#: mody-images.php
+msgid "Makes every uploaded picture web efficient: turned upright, at most 2560 pixels on a side, its camera data (place included) removed, saved as WebP with WebP sizes. A WP-CLI command converts the pictures already in the media library."
+msgstr "Hace que cada imagen subida sea eficiente para la web: la endereza, como máximo 2560 píxeles por lado, elimina sus datos de cámara (lugar incluido) y la guarda como WebP con tamaños WebP. Un comando de WP-CLI convierte las imágenes que ya están en la biblioteca de medios."
+
+#. Author of the plugin
+#: mody-images.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: 1: pixels on a side, 2: megapixels.
+#: src/ImageSize.php:135
+#, php-format
+msgid "That picture is too large to process: it can be up to %1$s pixels on a side and %2$s megapixels. Please make it smaller first."
+msgstr "Esa imagen es demasiado grande para procesarla: puede tener hasta %1$s píxeles por lado y %2$s megapíxeles. Hazla más pequeña primero."

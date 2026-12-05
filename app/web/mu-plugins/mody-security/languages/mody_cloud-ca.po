@@ -1,0 +1,1029 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mody Security 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: ca\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mody_cloud\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: mody-security.php
+msgid "Mody Security"
+msgstr ""
+
+#. Description of the plugin
+#: mody-security.php
+msgid "Two-step login (authenticator app, security keys), login protection, a firewall, a file check, a security log and alerts, set on its Security page (Settings → Security; on a network, Network Admin); ALTCHA, rate limits, and hardening."
+msgstr "Inici de sessió en dos passos (aplicació d'autenticació, claus de seguretat), protecció de l'inici de sessió, un tallafoc, una comprovació de fitxers, un registre de seguretat i alertes, que es configuren a la seva pàgina Seguretat (Opcions → Seguretat; en una xarxa, Administrador de la xarxa); ALTCHA, límits de freqüència i enduriment de la seguretat."
+
+#. Author of the plugin
+#: mody-security.php
+msgid "Mody Cloud"
+msgstr ""
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:47
+#, php-format
+msgid "[%s] A super admin logged in from a new browser"
+msgstr "[%s] Un superadministrador ha entrat des d'un navegador nou"
+
+#. translators: 1: a login name, 2: an IP address, 3: a browser's description, 4: a time.
+#: src/Alerts.php:50
+#, php-format
+msgid ""
+"The super admin %1$s logged in from a browser this account had not used before.\n"
+"\n"
+"Address: %2$s\n"
+"Browser: %3$s\n"
+"Time: %4$s\n"
+"\n"
+"If this was not them, change the account's password and turn off its sessions from its profile."
+msgstr ""
+"El superadministrador %1$s ha entrat des d'un navegador que aquest compte no havia fet servir abans.\n"
+"\n"
+"Adreça: %2$s\n"
+"Navegador: %3$s\n"
+"Hora: %4$s\n"
+"\n"
+"Si no ha estat aquesta persona, canvia la contrasenya del compte i tanca'n les sessions des del seu perfil."
+
+#: src/Alerts.php:52
+#: src/Alerts.php:53
+#: src/SecurityPage.php:333
+msgid "unknown"
+msgstr "no disponible"
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:71
+#, php-format
+msgid "[%s] Logins paused for an address"
+msgstr "[%s] Inicis de sessió en pausa per a una adreça"
+
+#. translators: 1: an IP address, 2: a login name, 3: minutes.
+#: src/Alerts.php:74
+#, php-format
+msgid ""
+"The address %1$s failed to log in too many times (last with \"%2$s\"). Its logins are paused for %3$d minutes.\n"
+"\n"
+"The security log on Network Admin → Mody → Security has the details; an address can be blocked from there."
+msgstr ""
+"L'adreça %1$s ha fallat massa vegades en entrar (l'última amb \"%2$s\"). Els seus inicis de sessió estan en pausa durant %3$d minuts.\n"
+"\n"
+"El registre de seguretat a Administrador de la xarxa → Mody → Seguretat té els detalls; des d'allà es pot bloquejar una adreça."
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:95
+#, php-format
+msgid "[%s] The firewall blocked a request"
+msgstr "[%s] El tallafoc ha bloquejat una petició"
+
+#. translators: 1: a rule's name, 2: an IP address, 3: an address on the site.
+#: src/Alerts.php:98
+#, php-format
+msgid ""
+"Rule: %1$s\n"
+"From: %2$s\n"
+"Asked for: %3$s"
+msgstr ""
+"Regla: %1$s\n"
+"Des de: %2$s\n"
+"Va demanar: %3$s"
+
+#: src/Alerts.php:117
+#: src/SecurityPage.php:377
+msgid "Changed"
+msgstr "Canviat"
+
+#: src/Alerts.php:118
+#: src/SecurityPage.php:378
+#: src/TwoFactorProfile.php:155
+msgid "Added"
+msgstr "Afegit"
+
+#: src/Alerts.php:119
+#: src/SecurityPage.php:379
+msgid "Missing"
+msgstr "Falta"
+
+#: src/Alerts.php:120
+#: src/SecurityPage.php:380
+msgid "Scripts in uploads"
+msgstr "Scripts a uploads"
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:129
+#, php-format
+msgid "[%s] The file check found changes"
+msgstr "[%s] La comprovació de fitxers ha trobat canvis"
+
+#: src/Alerts.php:130
+msgid ""
+"These files differ from what the last deploy shipped:\n"
+"\n"
+""
+msgstr ""
+"Aquests fitxers difereixen del que va lliurar l'últim desplegament:\n"
+"\n"
+""
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:143
+#, php-format
+msgid "[%s] A recovery code was used on your account"
+msgstr "[%s] S'ha fet servir un codi de recuperació al teu compte"
+
+#. translators: 1: a number of codes, 2: an IP address.
+#: src/Alerts.php:146
+#, php-format
+msgid ""
+"Someone logged in to your account with a recovery code, from the address %2$s. You have %1$d codes left.\n"
+"\n"
+"If it was you, you can make new codes on your profile, under Two-step login. If it was not, change your password now."
+msgstr ""
+"Algú ha entrat al teu compte amb un codi de recuperació, des de l'adreça %2$s. Et queden %1$d codis.\n"
+"\n"
+"Si has estat tu, pots crear codis nous al teu perfil, a Inici de sessió en dos passos. Si no has estat tu, canvia la contrasenya ara."
+
+#. translators: %s: the network's name.
+#: src/Alerts.php:164
+#, php-format
+msgid "[%s] Your two-step login changed"
+msgstr "[%s] El teu inici de sessió en dos passos ha canviat"
+
+#: src/Alerts.php:165
+msgid "If you did not expect this, change your password and set up two-step login again on your profile."
+msgstr "Si no t'ho esperaves, canvia la contrasenya i torna a configurar l'inici de sessió en dos passos al teu perfil."
+
+#: src/Altcha.php:309
+msgid "We could not confirm that a person sent this. Please try again."
+msgstr "No hem pogut confirmar que ho hagi enviat una persona. Torna-ho a provar."
+
+#: src/Events.php:70
+msgid "Logged in"
+msgstr "Sessió iniciada"
+
+#: src/Events.php:71
+msgid "Failed login"
+msgstr "Inici de sessió fallit"
+
+#: src/Events.php:72
+msgid "Logins paused"
+msgstr "Inicis de sessió en pausa"
+
+#: src/Events.php:73
+msgid "Blocked username"
+msgstr "Nom d'usuari bloquejat"
+
+#: src/Events.php:74
+msgid "Wrong second step"
+msgstr "Segon pas incorrecte"
+
+#: src/Events.php:75
+msgid "Two-step login changed"
+msgstr "Inici de sessió en dos passos canviat"
+
+#: src/Events.php:76
+msgid "Two-step login off"
+msgstr "Inici de sessió en dos passos desactivat"
+
+#: src/Events.php:77
+msgid "Firewall block"
+msgstr "Bloqueig del tallafoc"
+
+#: src/Events.php:78
+msgid "Blocked address"
+msgstr "Adreça bloquejada"
+
+#: src/Events.php:79
+#: src/SecurityPage.php:58
+msgid "File check"
+msgstr "Comprovació de fitxers"
+
+#: src/Events.php:80
+msgid "Settings changed"
+msgstr "Opcions canviades"
+
+#: src/FormGuard.php:161
+#: src/FormGuard.php:173
+#, php-format
+msgid "Too many failed attempts from this connection. Please try again in %s."
+msgstr "Massa intents fallits des d'aquesta connexió. Torna-ho a provar d'aquí a %s."
+
+#: src/FormGuard.php:184
+#, php-format
+msgid "Too many failed attempts for this account. Please try again in %s, or use \"Lost your password?\" below to choose a new password."
+msgstr "Massa intents fallits per a aquest compte. Torna-ho a provar d'aquí a %s, o fes servir \"Heu perdut la contrasenya?\" a sota per triar-ne una de nova."
+
+#: src/FormGuard.php:341
+#, php-format
+msgid "That is a few too many password requests. Please try again in %s."
+msgstr "Són massa sol·licituds de contrasenya. Torna-ho a provar d'aquí a %s."
+
+#: src/FormGuard.php:388
+#, php-format
+msgid "You are commenting a little fast. Please try again in %s."
+msgstr "Estàs comentant una mica massa de pressa. Torna-ho a provar d'aquí a %s."
+
+#: src/FormGuard.php:389
+msgid "Comment Submission Failure"
+msgstr "Error en la tramesa del comentari"
+
+#: src/Hardening.php:117
+msgid "Sorry, you are not allowed to list users."
+msgstr "No tens permisos per a llistar usuaris."
+
+#. translators: %d: the fewest characters a password can have.
+#: src/Hardening.php:210
+#, php-format
+msgid "Please choose a password with at least %d characters. Three or four words in a row make a strong one that is easy to remember."
+msgstr "Tria una contrasenya d'almenys %d caràcters. Tres o quatre paraules seguides en formen una de segura i fàcil de recordar."
+
+#: src/Hardening.php:214
+msgid "Please choose a password that is not your login or your email address."
+msgstr "Tria una contrasenya que no sigui el teu nom d'usuari ni la teva adreça electrònica."
+
+#: src/RateLimit.php:265
+#, php-format
+msgid "That is a few too many tries in a short time. Please try again in %s."
+msgstr "Són massa intents en poc temps. Torna-ho a provar d'aquí a %s."
+
+#: src/SecurityPage.php:53
+msgid "Overview"
+msgstr "Resum"
+
+#: src/SecurityPage.php:54
+#: src/TwoFactorLogin.php:249
+#: src/TwoFactorLogin.php:306
+#: src/TwoFactorProfile.php:105
+#: src/TwoFactorProfile.php:211
+msgid "Two-step login"
+msgstr "Inici de sessió en dos passos"
+
+#: src/SecurityPage.php:55
+msgid "Login protection"
+msgstr "Protecció de l'inici de sessió"
+
+#: src/SecurityPage.php:56
+msgid "Firewall"
+msgstr "Tallafoc"
+
+#: src/SecurityPage.php:57
+msgid "Alerts"
+msgstr "Alertes"
+
+#: src/SecurityPage.php:59
+msgid "Security log"
+msgstr "Registre de seguretat"
+
+#: src/SecurityPage.php:96
+#: src/SecurityPage.php:132
+msgid "Security"
+msgstr "Seguretat"
+
+#: src/SecurityPage.php:134
+msgid "Security sections"
+msgstr "Seccions de seguretat"
+
+#: src/SecurityPage.php:192
+#: src/SecurityPage.php:316
+msgid "Firewall on"
+msgstr "Tallafoc activat"
+
+#: src/SecurityPage.php:192
+msgid "Firewall off"
+msgstr "Tallafoc desactivat"
+
+#: src/SecurityPage.php:193
+msgid "Two-step login required"
+msgstr "Inici de sessió en dos passos obligatori"
+
+#: src/SecurityPage.php:193
+msgid "Two-step login optional"
+msgstr "Inici de sessió en dos passos opcional"
+
+#: src/SecurityPage.php:194
+msgid "Files as deployed"
+msgstr "Fitxers tal com es van desplegar"
+
+#: src/SecurityPage.php:194
+msgid "Files not checked"
+msgstr "Fitxers sense comprovar"
+
+#: src/SecurityPage.php:194
+msgid "Files changed"
+msgstr "Fitxers canviats"
+
+#: src/SecurityPage.php:194
+msgid "No deploy list"
+msgstr "Sense llista del desplegament"
+
+#: src/SecurityPage.php:197
+msgid "The network"
+msgstr "La xarxa"
+
+#: src/SecurityPage.php:200
+msgid "Mody Security protects every site of the network: logins, two-step login, the firewall and the files. Nothing here calls a service outside your server."
+msgstr "Mody Security protegeix tots els llocs de la xarxa: els inicis de sessió, l'inici de sessió en dos passos, el tallafoc i els fitxers. Res d'això crida cap servei fora del teu servidor."
+
+#: src/SecurityPage.php:200
+msgid "Mody Security protects this site: logins, two-step login, the firewall and the files. Nothing here calls a service outside your server."
+msgstr "Mody Security protegeix aquest lloc: els inicis de sessió, l'inici de sessió en dos passos, el tallafoc i els fitxers. Res d'això crida cap servei fora del teu servidor."
+
+#: src/SecurityPage.php:219
+msgid "Saved."
+msgstr "Desat."
+
+#: src/SecurityPage.php:220
+msgid "Saved, without your own address: blocking it would lock you out."
+msgstr "Desat, sense la teva pròpia adreça: bloquejar-la et deixaria fora."
+
+#: src/SecurityPage.php:221
+msgid "The file check ran."
+msgstr "S'ha executat la comprovació de fitxers."
+
+#: src/SecurityPage.php:222
+msgid "The address is blocked."
+msgstr "L'adreça està bloquejada."
+
+#: src/SecurityPage.php:223
+msgid "That address cannot be blocked (it is yours, allowed, or not an address)."
+msgstr "Aquesta adreça no es pot bloquejar (és la teva, està permesa o no és una adreça)."
+
+#: src/SecurityPage.php:240
+msgid "Super admins with two-step login"
+msgstr "Superadministradors amb inici de sessió en dos passos"
+
+#: src/SecurityPage.php:241
+msgid "Logins, last 24 hours"
+msgstr "Inicis de sessió, últimes 24 hores"
+
+#: src/SecurityPage.php:242
+msgid "Failed logins, last 24 hours"
+msgstr "Inicis de sessió fallits, últimes 24 hores"
+
+#: src/SecurityPage.php:243
+msgid "Addresses paused, last 7 days"
+msgstr "Adreces en pausa, últims 7 dies"
+
+#: src/SecurityPage.php:244
+msgid "Firewall blocks, last 7 days"
+msgstr "Bloquejos del tallafoc, últims 7 dies"
+
+#: src/SecurityPage.php:245
+msgid "Wrong second steps, last 7 days"
+msgstr "Segons passos incorrectes, últims 7 dies"
+
+#: src/SecurityPage.php:246
+msgid "Last file check"
+msgstr "Última comprovació de fitxers"
+
+#: src/SecurityPage.php:246
+msgid "Not run yet"
+msgstr "Encara no s'ha executat"
+
+#: src/SecurityPage.php:249
+msgid "Counted from the security log, which keeps 30 days."
+msgstr "Comptat a partir del registre de seguretat, que guarda 30 dies."
+
+#: src/SecurityPage.php:259
+msgid "Who must use two-step login"
+msgstr "Qui ha de fer servir l'inici de sessió en dos passos"
+
+#: src/SecurityPage.php:261
+msgid "Nobody: everyone may turn it on in their profile"
+msgstr "Ningú: tothom el pot activar al seu perfil"
+
+#: src/SecurityPage.php:262
+#: src/SecurityPage.php:270
+msgid "Super admins"
+msgstr "Superadministradors"
+
+#: src/SecurityPage.php:263
+msgid "Super admins and every site's administrators (members too)"
+msgstr "Superadministradors i administradors de cada lloc (també els membres)"
+
+#: src/SecurityPage.php:267
+msgid "Someone who must and has not set it up can log in, but wp-admin sends them to their profile until they add an authenticator app or a security key."
+msgstr "Qui l'hagi de fer servir i no l'hagi configurat pot entrar, però wp-admin l'envia al seu perfil fins que afegeixi una aplicació d'autenticació o una clau de seguretat."
+
+#: src/SecurityPage.php:274
+msgid "app"
+msgstr "aplicació"
+
+#. translators: %d: a number of keys.
+#: src/SecurityPage.php:279
+#, php-format
+msgid "%d key"
+msgid_plural "%d keys"
+msgstr[0] "%d clau"
+msgstr[1] "%d claus"
+
+#: src/SecurityPage.php:285
+#: src/TwoFactorProfile.php:111
+#: src/TwoFactorProfile.php:230
+msgid "Off"
+msgstr "Desactivat"
+
+#: src/SecurityPage.php:288
+msgid "Anyone sets up their own on their profile. A super admin can turn someone's off on the network's Edit User screen, for an account that lost its phone and codes."
+msgstr "Cadascú configura el seu al seu perfil. Un superadministrador pot desactivar el d'una altra persona a la pantalla Edita l'usuari de la xarxa, per a un compte que ha perdut el mòbil i els codis."
+
+#: src/SecurityPage.php:296
+msgid "Failed logins from one address before a pause"
+msgstr "Inicis de sessió fallits des d'una adreça abans d'una pausa"
+
+#: src/SecurityPage.php:297
+msgid "Failed logins for one account from one address before a pause"
+msgstr "Inicis de sessió fallits d'un compte des d'una adreça abans d'una pausa"
+
+#: src/SecurityPage.php:298
+msgid "Failed logins for one account from anywhere before a pause"
+msgstr "Inicis de sessió fallits d'un compte des de qualsevol lloc abans d'una pausa"
+
+#: src/SecurityPage.php:298
+msgid "A last resort against guesses from many addresses. It never pauses a browser the account has logged in from before."
+msgstr "Un últim recurs contra els intents d'endevinar la contrasenya des de moltes adreces. Mai posa en pausa un navegador des del qual el compte ja hagi entrat abans."
+
+#: src/SecurityPage.php:299
+msgid "Pause, in minutes"
+msgstr "Pausa, en minuts"
+
+#: src/SecurityPage.php:299
+msgid "Failures are counted over this time, and a pause lasts until it is over."
+msgstr "Els intents fallits es compten durant aquest temps, i una pausa dura fins que aquest temps s'acaba."
+
+#: src/SecurityPage.php:301
+msgid "Blocked usernames"
+msgstr "Noms d'usuari bloquejats"
+
+#: src/SecurityPage.php:301
+msgid "One per line. Trying to log in with one pauses the address at once. A name that is a real account is never blocked."
+msgstr "Un per línia. Intentar entrar amb un posa l'adreça en pausa a l'instant. Un nom que és un compte real no es bloqueja mai."
+
+#. translators: %s: login names.
+#: src/SecurityPage.php:305
+#, php-format
+msgid "These are real accounts, so they are not blocked: %s."
+msgstr "Aquests són comptes reals, així que no es bloquegen: %s."
+
+#: src/SecurityPage.php:308
+msgid "Logins also need the ALTCHA puzzle, solved in the browser on our own servers."
+msgstr "Els inicis de sessió també necessiten el repte d'ALTCHA, que es resol al navegador i es comprova als nostres propis servidors."
+
+#: src/SecurityPage.php:316
+msgid "Checks every request's address, and visitors' form data, against the rules below. Blocked addresses are refused even when it is off."
+msgstr "Comprova l'adreça de cada petició i les dades de formulari dels visitants amb les regles següents. Les adreces bloquejades es rebutgen encara que estigui desactivat."
+
+#: src/SecurityPage.php:318
+msgid "SQL injection"
+msgstr "Injecció SQL"
+
+#: src/SecurityPage.php:319
+msgid "Script injection (cross-site scripting)"
+msgstr "Injecció de scripts (cross-site scripting)"
+
+#: src/SecurityPage.php:320
+msgid "Reading the server's files (path traversal, file inclusion)"
+msgstr "Lectura dels fitxers del servidor (path traversal, inclusió de fitxers)"
+
+#: src/SecurityPage.php:321
+msgid "Running code (PHP, shell, Log4Shell)"
+msgstr "Execució de codi (PHP, shell, Log4Shell)"
+
+#: src/SecurityPage.php:323
+msgid "Rules"
+msgstr "Regles"
+
+#: src/SecurityPage.php:329
+msgid "Blocked addresses"
+msgstr "Adreces bloquejades"
+
+#: src/SecurityPage.php:329
+msgid "One address or range per line (203.0.113.7, 203.0.113.0/24, 2001:db8::/32). They get \"Request blocked\" on every site."
+msgstr "Una adreça o interval per línia (203.0.113.7, 203.0.113.0/24, 2001:db8::/32). Reben \"Request blocked\" a tots els llocs."
+
+#: src/SecurityPage.php:335
+msgid "Allowed addresses"
+msgstr "Adreces permeses"
+
+#. translators: %s: an IP address.
+#: src/SecurityPage.php:332
+#, php-format
+msgid "Never blocked, and the rules skip them. Your address now: %s"
+msgstr "No es bloquegen mai i les regles se les salten. La teva adreça ara: %s"
+
+#: src/SecurityPage.php:345
+msgid "A super admin logs in from a browser the account has not used before"
+msgstr "Un superadministrador entra des d'un navegador que el compte no ha fet servir abans"
+
+#: src/SecurityPage.php:346
+msgid "An address is paused after too many failed logins"
+msgstr "Una adreça es posa en pausa després de massa inicis de sessió fallits"
+
+#: src/SecurityPage.php:347
+msgid "The file check finds changed, added or missing files"
+msgstr "La comprovació de fitxers troba fitxers canviats, afegits o que falten"
+
+#: src/SecurityPage.php:348
+msgid "The firewall blocks a request (can be many)"
+msgstr "El tallafoc bloqueja una petició (en poden ser moltes)"
+
+#: src/SecurityPage.php:350
+msgid "Email the super admins when"
+msgstr "Envia un correu als superadministradors quan"
+
+#. translators: %s: email addresses.
+#: src/SecurityPage.php:356
+#, php-format
+msgid "They go to: %s. At most ten of each kind an hour."
+msgstr "S'envien a: %s. Com a màxim deu de cada tipus per hora."
+
+#: src/SecurityPage.php:358
+msgid "Whatever these say, people always hear about their own account: when two-step login is turned off or a recovery code is used."
+msgstr "Sigui quina sigui la tria, cada persona sempre rep un avís sobre el seu propi compte: quan es desactiva l'inici de sessió en dos passos o es fa servir un codi de recuperació."
+
+#: src/SecurityPage.php:366
+msgid "Every code file (WordPress, plugins, themes, libraries) is compared with the list the last deploy wrote, and uploads are searched for scripts."
+msgstr "Cada fitxer de codi (WordPress, extensions, temes, biblioteques) es compara amb la llista que va escriure l'últim desplegament, i es busquen scripts a uploads."
+
+#: src/SecurityPage.php:370
+msgid "Checked"
+msgstr "Comprovat"
+
+#: src/SecurityPage.php:371
+msgid "Result"
+msgstr "Resultat"
+
+#: src/SecurityPage.php:372
+msgid "Deploy list from"
+msgstr "Llista del desplegament de"
+
+#: src/SecurityPage.php:372
+msgid "No list: app/files.sha256 is written by the deploy"
+msgstr "Sense llista: el desplegament escriu app/files.sha256"
+
+#: src/SecurityPage.php:372
+msgid "No list: run wp mody-security files-manifest once the code is as it should be"
+msgstr "Sense llista: executa wp mody-security files-manifest quan el codi sigui com ha de ser"
+
+#: src/SecurityPage.php:373
+msgid "Files compared"
+msgstr "Fitxers comparats"
+
+#: src/SecurityPage.php:395
+msgid "Check now"
+msgstr "Comprova ara"
+
+#: src/SecurityPage.php:397
+msgid "From the server: wp mody-security check-files --alert (exits with 1 when something differs)."
+msgstr "Des del servidor: wp mody-security check-files --alert (surt amb 1 quan alguna cosa difereix)."
+
+#: src/SecurityPage.php:413
+msgid "Show"
+msgstr "Mostra"
+
+#: src/SecurityPage.php:415
+msgid "Everything"
+msgstr "Tot"
+
+#: src/SecurityPage.php:420
+msgid "Filter"
+msgstr "Filtra"
+
+#: src/SecurityPage.php:424
+msgid "Nothing yet."
+msgstr "Encara no hi ha res."
+
+#: src/SecurityPage.php:428
+msgid "When"
+msgstr "Quan"
+
+#: src/SecurityPage.php:428
+msgid "What"
+msgstr "Què"
+
+#: src/SecurityPage.php:428
+msgid "Account"
+msgstr "Compte"
+
+#: src/SecurityPage.php:428
+msgid "Address"
+msgstr "Adreça"
+
+#: src/SecurityPage.php:428
+msgid "Detail"
+msgstr "Detall"
+
+#: src/SecurityPage.php:441
+msgid "Block"
+msgstr "Bloqueja"
+
+#: src/SecurityPage.php:449
+msgid "Kept 30 days, then deleted. Addresses are kept to keep the site safe (they let you block an attacker)."
+msgstr "Es conserva 30 dies i després s'esborra. Les adreces es guarden per mantenir el lloc segur (et permeten bloquejar un atacant)."
+
+#: src/SecurityPage.php:457
+#: src/SecurityPage.php:504
+#: src/SecurityPage.php:517
+msgid "Sorry, you are not allowed to do that."
+msgstr "No tens permisos per a fer això."
+
+#. translators: %d: a number of files.
+#: src/SecurityPage.php:556
+#, php-format
+msgid "No deploy list here; %d scripts in uploads"
+msgstr "No hi ha llista del desplegament aquí; %d scripts a uploads"
+
+#: src/SecurityPage.php:559
+msgid "Every file is as deployed"
+msgstr "Tots els fitxers estan tal com es van desplegar"
+
+#. translators: 1: changed, 2: added, 3: missing, 4: scripts in uploads.
+#: src/SecurityPage.php:562
+#, php-format
+msgid "%1$d changed, %2$d added, %3$d missing, %4$d scripts in uploads"
+msgstr "%1$d canviats, %2$d afegits, %3$d que falten, %4$d scripts a uploads"
+
+#: src/SecurityPage.php:594
+msgid "Save"
+msgstr "Desa"
+
+#: src/TwoFactor.php:269
+msgid "Security key"
+msgstr "Clau de seguretat"
+
+#: src/TwoFactorLogin.php:101
+#: src/TwoFactorLogin.php:107
+msgid "That login has expired. Please log in again."
+msgstr "Aquest inici de sessió ha caducat. Torna a entrar."
+
+#: src/TwoFactorLogin.php:114
+#: src/TwoFactorLogin.php:127
+#, php-format
+msgid "Too many wrong codes for this account. Please try again in %s."
+msgstr "Massa codis incorrectes per a aquest compte. Torna-ho a provar d'aquí a %s."
+
+#: src/TwoFactorLogin.php:132
+msgid "That security key did not work. Try again, or use a code."
+msgstr "Aquesta clau de seguretat no ha funcionat. Torna-ho a provar o fes servir un codi."
+
+#: src/TwoFactorLogin.php:132
+msgid "That code is not right. Check it and try again."
+msgstr "Aquest codi no és correcte. Comprova'l i torna-ho a provar."
+
+#. translators: %s: the person's name.
+#: src/TwoFactorLogin.php:259
+#, php-format
+msgid "Hello %s. One more step to log in:"
+msgstr "Hola, %s. Un pas més per entrar:"
+
+#: src/TwoFactorLogin.php:265
+#: src/TwoFactorProfile.php:65
+msgid "Touch your security key, or follow your browser's steps…"
+msgstr "Toca la teva clau de seguretat o segueix els passos del teu navegador…"
+
+#: src/TwoFactorLogin.php:265
+msgid "Cancelled, or the key did not answer. Try again, or use a code."
+msgstr "Cancel·lat, o la clau no ha respost. Torna-ho a provar o fes servir un codi."
+
+#: src/TwoFactorLogin.php:265
+msgid "This browser cannot use security keys. Use a code instead."
+msgstr "Aquest navegador no pot fer servir claus de seguretat. Fes servir un codi."
+
+#: src/TwoFactorLogin.php:265
+msgid "Use your security key"
+msgstr "Fes servir la teva clau de seguretat"
+
+#. translators: %s: the network's address, such as mody.cloud.
+#: src/TwoFactorLogin.php:272
+#, php-format
+msgid "Your security key works on %s, not on this address: log in there, or use a code below."
+msgstr "La teva clau de seguretat funciona a %s, no en aquesta adreça: entra-hi o fes servir un codi a sota."
+
+#: src/TwoFactorLogin.php:280
+msgid "Or type the code from your authenticator app, or a recovery code"
+msgstr "O escriu el codi de la teva aplicació d'autenticació, o un codi de recuperació"
+
+#: src/TwoFactorLogin.php:280
+msgid "Or type a recovery code"
+msgstr "O escriu un codi de recuperació"
+
+#: src/TwoFactorLogin.php:282
+msgid "The code from your authenticator app, or a recovery code"
+msgstr "El codi de la teva aplicació d'autenticació, o un codi de recuperació"
+
+#: src/TwoFactorLogin.php:282
+msgid "A recovery code"
+msgstr "Un codi de recuperació"
+
+#: src/TwoFactorLogin.php:289
+msgid "Continue"
+msgstr "Continua"
+
+#: src/TwoFactorLogin.php:292
+msgid "You have no way to finish logging in on this address. Ask a super admin to turn off your two-step login."
+msgstr "No tens cap manera d'acabar d'entrar en aquesta adreça. Demana a un superadministrador que desactivi el teu inici de sessió en dos passos."
+
+#: src/TwoFactorLogin.php:295
+msgid "Start over"
+msgstr "Torna a començar"
+
+#: src/TwoFactorLogin.php:307
+msgid "Log in"
+msgstr "Entra"
+
+#: src/TwoFactorProfile.php:61
+msgid "Remove the authenticator app from your account?"
+msgstr "Suprimir l'aplicació d'autenticació del teu compte?"
+
+#: src/TwoFactorProfile.php:62
+msgid "Remove this security key from your account?"
+msgstr "Suprimir aquesta clau de seguretat del teu compte?"
+
+#: src/TwoFactorProfile.php:63
+msgid "Make new recovery codes? The ones you have stop working."
+msgstr "Crear codis de recuperació nous? Els que tens deixaran de funcionar."
+
+#: src/TwoFactorProfile.php:64
+msgid "Turn off two-step login for this account? Its app, keys and recovery codes are removed, and the person is told by email."
+msgstr "Desactivar l'inici de sessió en dos passos d'aquest compte? S'eliminen l'aplicació, les claus i els codis de recuperació, i s'avisa la persona per correu."
+
+#: src/TwoFactorProfile.php:66
+msgid "This browser cannot use security keys."
+msgstr "Aquest navegador no pot fer servir claus de seguretat."
+
+#: src/TwoFactorProfile.php:67
+msgid "Cancelled, or the key did not answer. Try again."
+msgstr "Cancel·lat, o la clau no ha respost. Torna-ho a provar."
+
+#: src/TwoFactorProfile.php:68
+msgid "That did not work. Please try again."
+msgstr "No ha funcionat. Torna-ho a provar."
+
+#: src/TwoFactorProfile.php:69
+msgid "Your recovery codes"
+msgstr "Els teus codis de recuperació"
+
+#: src/TwoFactorProfile.php:70
+msgid "Each code logs you in once if you lose your phone or key. Save them somewhere safe now: they are not shown again."
+msgstr "Cada codi et deixa entrar una vegada si perds el mòbil o la clau. Desa'ls ara en un lloc segur: no es tornen a mostrar."
+
+#: src/TwoFactorProfile.php:71
+msgid "I saved them"
+msgstr "Ja els he desat"
+
+#: src/TwoFactorProfile.php:72
+msgid "Download"
+msgstr "Descarrega"
+
+#: src/TwoFactorProfile.php:86
+msgid "Your account must use two-step login. Set up an authenticator app or a security key below to continue."
+msgstr "El teu compte ha de fer servir l'inici de sessió en dos passos. Configura a sota una aplicació d'autenticació o una clau de seguretat per continuar."
+
+#: src/TwoFactorProfile.php:86
+msgid "Set it up"
+msgstr "Configura-ho"
+
+#: src/TwoFactorProfile.php:108
+#: src/TwoFactorProfile.php:215
+msgid "On"
+msgstr "Activat"
+
+#: src/TwoFactorProfile.php:109
+msgid "After your password, logging in asks for a code from your app or your security key."
+msgstr "Després de la contrasenya, en entrar se't demana un codi de l'aplicació o de la clau de seguretat."
+
+#: src/TwoFactorProfile.php:112
+msgid "Your account must use it: set up an app or a key below."
+msgstr "El teu compte l'ha de fer servir: configura a sota una aplicació o una clau."
+
+#: src/TwoFactorProfile.php:112
+msgid "Add a second step to your password: a code from an app on your phone, or a security key."
+msgstr "Afegeix un segon pas a la contrasenya: un codi d'una aplicació al mòbil, o una clau de seguretat."
+
+#: src/TwoFactorProfile.php:117
+msgid "Authenticator app"
+msgstr "Aplicació d'autenticació"
+
+#. translators: %s: a date.
+#: src/TwoFactorProfile.php:122
+#, php-format
+msgid "Added on %s."
+msgstr "Afegida el %s."
+
+#: src/TwoFactorProfile.php:124
+#: src/TwoFactorProfile.php:163
+msgid "Remove"
+msgstr "Suprimeix"
+
+#: src/TwoFactorProfile.php:133
+msgid "Set up an authenticator app"
+msgstr "Configura una aplicació d'autenticació"
+
+#: src/TwoFactorProfile.php:135
+msgid "QR code for your authenticator app"
+msgstr "Codi QR per a la teva aplicació d'autenticació"
+
+#: src/TwoFactorProfile.php:137
+msgid "Open an authenticator app on your phone (any app that reads these codes: Aegis, 2FAS, Proton Pass, your password manager…) and scan the code."
+msgstr "Obre una aplicació d'autenticació al mòbil (qualsevol aplicació que llegeixi aquests codis: Aegis, 2FAS, Proton Pass, el teu gestor de contrasenyes…) i escaneja el codi."
+
+#: src/TwoFactorProfile.php:139
+msgid "Cannot scan it? Type this key in the app instead:"
+msgstr "No el pots escanejar? Escriu aquesta clau a l'aplicació:"
+
+#: src/TwoFactorProfile.php:143
+msgid "Type the six-digit code the app shows:"
+msgstr "Escriu el codi de sis dígits que mostra l'aplicació:"
+
+#: src/TwoFactorProfile.php:145
+msgid "Turn on"
+msgstr "Activa"
+
+#: src/TwoFactorProfile.php:152
+msgid "Security keys and passkeys"
+msgstr "Claus de seguretat i claus d'accés"
+
+#: src/TwoFactorProfile.php:155
+#: src/TwoFactorProfile.php:171
+msgid "Name"
+msgstr "Nom"
+
+#: src/TwoFactorProfile.php:155
+msgid "Last used"
+msgstr "Últim ús"
+
+#: src/TwoFactorProfile.php:155
+msgid "Works on"
+msgstr "Funciona a"
+
+#: src/TwoFactorProfile.php:155
+msgid "Actions"
+msgstr "Accions"
+
+#: src/TwoFactorProfile.php:161
+msgid "Not yet"
+msgstr "Encara no"
+
+#: src/TwoFactorProfile.php:172
+msgid "For example: blue key, laptop"
+msgstr "Per exemple: clau blava, portàtil"
+
+#: src/TwoFactorProfile.php:173
+msgid "Add a security key"
+msgstr "Afegeix una clau de seguretat"
+
+#. translators: %s: an address, such as mody.cloud.
+#: src/TwoFactorProfile.php:178
+#, php-format
+msgid "A key works on %s and its sites. On a site with its own domain, log in with your app or a recovery code."
+msgstr "Una clau funciona a %s i als seus llocs. En un lloc amb domini propi, entra amb l'aplicació o amb un codi de recuperació."
+
+#: src/TwoFactorProfile.php:184
+msgid "Recovery codes"
+msgstr "Codis de recuperació"
+
+#. translators: %d: a number of codes.
+#: src/TwoFactorProfile.php:189
+#, php-format
+msgid "%d code left."
+msgid_plural "%d codes left."
+msgstr[0] "Queda %d codi."
+msgstr[1] "Queden %d codis."
+
+#: src/TwoFactorProfile.php:191
+msgid "Make new codes"
+msgstr "Crea codis nous"
+
+#: src/TwoFactorProfile.php:219
+msgid "an authenticator app"
+msgstr "una aplicació d'autenticació"
+
+#. translators: %d: a number of keys.
+#: src/TwoFactorProfile.php:224
+#, php-format
+msgid "%d security key"
+msgid_plural "%d security keys"
+msgstr[0] "%d clau de seguretat"
+msgstr[1] "%d claus de seguretat"
+
+#: src/TwoFactorProfile.php:228
+msgid "Turn off two-step login"
+msgstr "Desactiva l'inici de sessió en dos passos"
+
+#: src/TwoFactorProfile.php:231
+msgid "This account must set it up at its next visit to wp-admin."
+msgstr "Aquest compte l'ha de configurar en la seva propera visita a wp-admin."
+
+#: src/TwoFactorProfile.php:231
+msgid "Not set up."
+msgstr "Sense configurar."
+
+#: src/TwoFactorProfile.php:347
+msgid "An authenticator app is already set up."
+msgstr "Ja hi ha una aplicació d'autenticació configurada."
+
+#: src/TwoFactorProfile.php:354
+msgid "That code is not right. Check the time on your phone, and type the code the app shows now."
+msgstr "Aquest codi no és correcte. Comprova l'hora del mòbil i escriu el codi que mostra l'aplicació ara."
+
+#: src/TwoFactorProfile.php:370
+msgid "The authenticator app was removed from your account."
+msgstr "S'ha suprimit l'aplicació d'autenticació del teu compte."
+
+#: src/TwoFactorProfile.php:384
+msgid "You have as many keys as an account can have. Remove one first."
+msgstr "Ja tens tantes claus com pot tenir un compte. Suprimeix-ne una primer."
+
+#: src/TwoFactorProfile.php:411
+msgid "That took too long. Please try again."
+msgstr "Ha trigat massa. Torna-ho a provar."
+
+#: src/TwoFactorProfile.php:424
+msgid "That key is already on your account, or you have as many as an account can have."
+msgstr "Aquesta clau ja és al teu compte, o ja en tens tantes com pot tenir un compte."
+
+#: src/TwoFactorProfile.php:439
+msgid "That key is not on your account."
+msgstr "Aquesta clau no és al teu compte."
+
+#: src/TwoFactorProfile.php:442
+msgid "A security key was removed from your account."
+msgstr "S'ha suprimit una clau de seguretat del teu compte."
+
+#: src/TwoFactorProfile.php:454
+msgid "Set up an app or a key first."
+msgstr "Configura primer una aplicació o una clau."
+
+#: src/TwoFactorProfile.php:474
+msgid "No such user."
+msgstr "No existeix aquest usuari."
+
+#: src/TwoFactorProfile.php:478
+msgid "A super admin turned off two-step login on your account."
+msgstr "Un superadministrador ha desactivat l'inici de sessió en dos passos del teu compte."
+
+#: src/WebAuthn.php:223
+#: src/WebAuthn.php:226
+#: src/WebAuthn.php:318
+#: src/WebAuthn.php:342
+#: src/WebAuthn.php:348
+#: src/WebAuthn.php:351
+msgid "The security key sent something unreadable."
+msgstr "La clau de seguretat ha enviat alguna cosa il·legible."
+
+#: src/WebAuthn.php:258
+msgid "This security key was added for another address."
+msgstr "Aquesta clau de seguretat es va afegir per a una altra adreça."
+
+#: src/WebAuthn.php:270
+msgid "The security key's signature is not right."
+msgstr "La signatura de la clau de seguretat no és correcta."
+
+#: src/WebAuthn.php:274
+msgid "This security key's counter went back: it may have been copied."
+msgstr "El comptador d'aquesta clau de seguretat ha retrocedit: pot ser que l'hagin copiada."
+
+#: src/WebAuthn.php:291
+msgid "The browser sent something unreadable."
+msgstr "El navegador ha enviat alguna cosa il·legible."
+
+#: src/WebAuthn.php:294
+msgid "The browser answered another question."
+msgstr "El navegador ha respost una altra pregunta."
+
+#: src/WebAuthn.php:297
+msgid "That answer is for another request. Please try again."
+msgstr "Aquesta resposta és per a una altra petició. Torna-ho a provar."
+
+#: src/WebAuthn.php:300
+msgid "That answer came from another address."
+msgstr "Aquesta resposta venia d'una altra adreça."
+
+#: src/WebAuthn.php:303
+msgid "That answer came from inside another site."
+msgstr "Aquesta resposta venia des de dins d'un altre lloc."
+
+#: src/WebAuthn.php:321
+msgid "This security key answered for another address."
+msgstr "Aquesta clau de seguretat ha respost per a una altra adreça."
+
+#: src/WebAuthn.php:325
+msgid "The security key was not touched."
+msgstr "No s'ha tocat la clau de seguretat."
+
+#: src/WebAuthn.php:337
+msgid "The security key sent no key."
+msgstr "La clau de seguretat no ha enviat cap clau."
+
+#: src/WebAuthn.php:389
+msgid "This kind of security key is not supported."
+msgstr "Aquest tipus de clau de seguretat no és compatible."

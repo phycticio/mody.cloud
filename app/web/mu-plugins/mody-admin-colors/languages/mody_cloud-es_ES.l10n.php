@@ -1,0 +1,2 @@
+<?php
+return ['domain'=>'mody_cloud','plural-forms'=>'nplurals=2; plural=n != 1;','language'=>'es_ES','project-id-version'=>'Mody Admin Colors 1.0.0','pot-creation-date'=>'','po-revision-date'=>'YEAR-MO-DA HO:MI+ZONE','x-generator'=>'WP-CLI 2.12.0','messages'=>['Ocean as every user\'s wp-admin color scheme unless they choose another.'=>'Océano como esquema de color de wp-admin de todos los usuarios, salvo que elijan otro.']];

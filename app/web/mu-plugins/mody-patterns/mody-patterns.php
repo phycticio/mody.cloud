@@ -43,6 +43,9 @@ spl_autoload_register(
 	}
 );
 
+// Mody's words in the site's or the user's language: languages/ (TextDomain).
+TextDomain::register( __DIR__ );
+
 Patterns::serve_placeholder(); // Now: a placeholder request stops here.
 add_filter( 'should_load_remote_block_patterns', '__return_false' );
 add_action( 'after_setup_theme', array( Patterns::class, 'remove_core_patterns' ), 20 );
