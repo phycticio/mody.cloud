@@ -19,11 +19,6 @@ msgstr ""
 msgid "Mody Embeds"
 msgstr ""
 
-#. Description of the plugin
-#: mody-embeds.php
-msgid "Embeds WordPress does not cover well, as blocks. The first: a Mixcloud channel, with its latest show's player and a list of its recent shows."
-msgstr "Incrustaciones que WordPress no resuelve bien, como bloques. La primera: un canal de Mixcloud, con el reproductor de su último show y la lista de sus shows recientes."
-
 #. Author of the plugin
 #: mody-embeds.php
 msgid "Mody Cloud"
@@ -127,3 +122,32 @@ msgstr "pódcast"
 msgctxt "block keyword"
 msgid "embed"
 msgstr "incrustar"
+
+#. Description of the plugin
+#: mody-embeds.php
+msgid "Embeds WordPress does not cover well: a Mixcloud channel, with its latest show's player and a list of its recent shows, and Beatport's player for a chart, a release or a track."
+msgstr "Incrustaciones que WordPress no resuelve bien: un canal de Mixcloud, con el reproductor de su último show y la lista de sus shows recientes, y el reproductor de Beatport para una lista, un lanzamiento o un tema."
+
+#: src/Beatport.php:169
+msgid "Beatport player: a track"
+msgstr "Reproductor de Beatport: un tema"
+
+#: src/Beatport.php:170
+msgid "Beatport player: a release"
+msgstr "Reproductor de Beatport: un lanzamiento"
+
+#: src/Beatport.php:171
+msgid "Beatport player: a chart"
+msgstr "Reproductor de Beatport: una lista"
+
+#: assets/beatport-variation.js:22
+msgid "music"
+msgstr "música"
+
+#: assets/beatport-variation.js:22
+msgid "chart"
+msgstr "lista"
+
+#: assets/beatport-variation.js:23
+msgid "Embed a Beatport chart, release or track: paste its address."
+msgstr "Incrusta una lista, un lanzamiento o un tema de Beatport: pega su dirección."

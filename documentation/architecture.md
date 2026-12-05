@@ -82,7 +82,7 @@ Every Mody plugin, all loaded as MU plugins (since 2026-11-17 there is no `mody-
 | `mody-brand` | Mission, tone and Settings → Brand | No |
 | `mody-dashboard` | Every site's Dashboard, the analytics board and its analyst | No |
 | `mody-domains` | Custom domains | No |
-| `mody-embeds` | Embeds the Embed block does not cover well: a Mixcloud channel (2026-12-05) | Yes |
+| `mody-embeds` | Embeds the Embed block does not cover well: a Mixcloud channel, Beatport's player (2026-12-05) | Yes |
 | `mody-export` | Take your site with you | No |
 | `mody-fonts` | The Font Library with the Mody fonts | No (Inter is baked into the theme) |
 | `mody-health` | Network Admin → Mody → Health: the platform at a glance, for super admins (2026-11-20) | No |

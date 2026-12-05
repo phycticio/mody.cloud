@@ -40,6 +40,7 @@ WORK="/tmp/mody-i18n-$$" # One per run: several runs may overlap.
 SCRIPTS=(
   "mody-seo|assets/seo-panel.js|mody-seo-panel"
   "mody-embeds|assets/mixcloud-channel-block.js|mody-mixcloud-channel-editor"
+  "mody-embeds|assets/beatport-variation.js|mody-beatport-variation"
   "mody-languages|assets/language-switcher-block.js|mody-language-switcher-editor"
   "mody-languages|assets/admin-language.js|mody-admin-language"
   "mody-members|assets/register-block.js|mody-register-block"
