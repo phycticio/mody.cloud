@@ -40,6 +40,7 @@ Made by Mody Cloud in Spain: https://mody.cloud/plugins/security/
 == Changelog ==
 
 = 1.0.1 =
+* Its words in Spanish and Catalan: the plugin carries its translations in `languages/`.
 * The Security page speaks of this site on a single site, and of your server (it said "our servers").
 
 = 1.0.0 =

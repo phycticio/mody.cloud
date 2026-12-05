@@ -37,6 +37,7 @@ Made by Mody Cloud in Spain: https://mody.cloud/plugins/dashboard/
 == Changelog ==
 
 = 1.0.1 =
+* Its words in Spanish and Catalan: the plugin carries its translations in `languages/`.
 * The Visitors note says the site counts its visitors itself (it said "Mody Cloud").
 
 = 1.0.0 =

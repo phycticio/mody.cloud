@@ -37,6 +37,7 @@ Made by Mody Cloud in Spain: https://mody.cloud/plugins/profiles/
 == Changelog ==
 
 = 1.0.1 =
+* Its words in Spanish and Catalan: the plugin carries its translations in `languages/`.
 * The profile picture's help says where the picture shows: on this site, or on every site of the network (it said "every Mody Cloud site").
 
 = 1.0.0 =

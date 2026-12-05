@@ -279,7 +279,7 @@
 		"analytics": {
 			"name": "Mody Analytics",
 			"line": "Visitors and page views counted without cookies, with nothing stored in the browser and no address kept.",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"ready": true,
 			"page": {
 				"seo_title": "Mody Analytics: cookieless visitor stats for WordPress | Mody Cloud",
@@ -363,7 +363,7 @@
 					"Visits are counted from now on. Open Dashboard → Visitors to see them."
 				],
 				"install_cli_label": "With WP-CLI:",
-				"install_cli": "wp plugin install mody-analytics-1.0.0.zip --activate",
+				"install_cli": "wp plugin install mody-analytics-1.0.1.zip --activate",
 				"mody_heading": "Built into every Mody Cloud site",
 				"mody_text": "On Mody Cloud, Mody Analytics counts every site's visitors, and Mody, your site's AI agent, answers questions about them and draws the charts you ask for. Free: one site, no card, for people who live in Spain.",
 				"mody_button": "Create your free site",
@@ -520,7 +520,7 @@
 		"images": {
 			"name": "Mody Images",
 			"line": "Every uploaded picture made a light WebP: upright, at most 2560 pixels, without its camera data.",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"ready": true,
 			"page": {
 				"seo_title": "Mody Images: every WordPress upload made a light WebP | Mody Cloud",
@@ -598,7 +598,7 @@
 					"Upload a picture: it arrives as a WebP. To convert older ones, back up, then run wp mody-images optimize."
 				],
 				"install_cli_label": "With WP-CLI:",
-				"install_cli": "wp plugin install mody-images-1.0.0.zip --activate",
+				"install_cli": "wp plugin install mody-images-1.0.1.zip --activate",
 				"mody_heading": "Built into every Mody Cloud site",
 				"mody_text": "On Mody Cloud, Mody Images is on for every site, so every picture a member uploads is already light and private. Free: one site, no card, for people who live in Spain.",
 				"mody_button": "Create your free site",
@@ -859,7 +859,7 @@
 			"name": "Mody Patterns",
 			"line": "A collection of block patterns with placeholder images drawn on your site; nothing fetched from WordPress.org.",
 			"needs": "the Mody theme, or a theme with the same palette",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"ready": true,
 			"page": {
 				"seo_title": "Mody Patterns: 63 block patterns, nothing from WordPress.org | Mody Cloud",
@@ -938,7 +938,7 @@
 					"Open the inserter's Patterns tab, or Editor → Patterns."
 				],
 				"install_cli_label": "With WP-CLI:",
-				"install_cli": "wp plugin install mody-patterns-1.0.0.zip --activate",
+				"install_cli": "wp plugin install mody-patterns-1.0.1.zip --activate",
 				"mody_heading": "Built into every Mody Cloud site",
 				"mody_text": "On Mody Cloud, the collection is on every site, and Mody, your site's AI agent, builds pages in your brand's colors and words. Free: one site, no card, for people who live in Spain.",
 				"mody_button": "Create your free site",
@@ -972,7 +972,7 @@
 		"palette": {
 			"name": "Mody Palette",
 			"line": "Color pickers that offer only your site's palette, Spectra's own pickers included.",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"ready": true,
 			"page": {
 				"seo_title": "Mody Palette: WordPress color pickers that stay on brand | Mody Cloud",
@@ -1047,7 +1047,7 @@
 					"Open the editor and pick a color: only the palette shows."
 				],
 				"install_cli_label": "With WP-CLI:",
-				"install_cli": "wp plugin install mody-palette-1.0.0.zip --activate",
+				"install_cli": "wp plugin install mody-palette-1.0.1.zip --activate",
 				"mody_heading": "Built into every Mody Cloud site",
 				"mody_text": "On Mody Cloud, every site's colors are its brand's, and Mody, your site's AI agent, changes the palette when you ask. Free: one site, no card, for people who live in Spain.",
 				"mody_button": "Create your free site",

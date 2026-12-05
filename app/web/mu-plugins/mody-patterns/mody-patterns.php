@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mody Patterns
  * Description:       Every site's patterns come from the Mody collection, with placeholder images drawn on the site; nothing is fetched from WordPress.org.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
  * Requires PHP:      8.1

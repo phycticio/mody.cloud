@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mody Images
  * Description:       Makes every uploaded picture web efficient: turned upright, at most 2560 pixels on a side, its camera data (place included) removed, saved as WebP with WebP sizes. A WP-CLI command converts the pictures already in the media library.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
  * Requires PHP:      8.1
