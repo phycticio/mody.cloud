@@ -1,6 +1,6 @@
 # Mody Embeds: custom embeds (a Mixcloud channel, Beatport)
 
-**Builds on:** the embeds decision of 2026-11-11 (embeds are the member's choice), [independent Mody plugins](independent-mody-plugins.md), [Spanish by default](spanish-by-default.md) · **Feeds:** members' sites, first `www.phycticio.com` · **Status:** part 1 (Mixcloud) deployed 2026-12-05 in `43f3375`; part 2 (Beatport) built 2026-12-05, not deployed · **Issues:** [#58](https://github.com/phycticio/mody.cloud/issues/58) (Mixcloud), [#60](https://github.com/phycticio/mody.cloud/issues/60) (Beatport)
+**Builds on:** the embeds decision of 2026-11-11 (embeds are the member's choice), [independent Mody plugins](independent-mody-plugins.md), [Spanish by default](spanish-by-default.md) · **Feeds:** members' sites, first `www.phycticio.com` · **Status:** part 1 (Mixcloud) deployed 2026-12-05 in `43f3375`; part 2 (Beatport) deployed 2026-12-05 in `ed9701c` · **Issues:** [#58](https://github.com/phycticio/mody.cloud/issues/58) (Mixcloud), [#60](https://github.com/phycticio/mody.cloud/issues/60) (Beatport)
 
 ## Goal (maintainer, 2026-12-05)
 > Quiero crear un bloque de embed de mixcloud para phycticio.com para embeber mi canal de mixcloud en la web. Pero no quiero instalar un plugin para ello, podrias agregar un plugin de mody llamado mody-embeds para todos los custom embeds que puedan aparecer?
@@ -80,7 +80,10 @@ Asked what the block shows, the maintainer chose **the latest show's player and 
 
 ### Part 2: Beatport
 
-**Built on 2026-12-05** (`feature/#60-beatport-embed`), not deployed.
+**Built on 2026-12-05** (`feature/#60-beatport-embed`). **Deployed 2026-12-05 in `ed9701c`** (#61; 12 files, no deletions, no server steps). Checked on production on `www.phycticio.com`:
+- `embed.beatport.com/?id=911195&type=chart` gives the player, and a track's page gives the 162-pixel player;
+- the editor's preview, asked as the site's administrator (not a super admin), answers 200 with the player;
+- the pages answer and there are no 500s.
 
 - **`Beatport` (src/Beatport.php):**
   - **Two embed handlers:**
@@ -94,5 +97,5 @@ Asked what the block shows, the maintainer chose **the latest show's player and 
   - **`scripts/embeds-test.php`, part 4:** the addresses, the heights, other addresses untouched, bad numbers and types, an Embed block on the page, the editor's preview for both kinds of address, logged out refused, and no request to Beatport. All checks pass.
   - **`scripts/mody-translations-test.php`:** passes.
   - **Headless browser, local member site (as the member, not a super admin):** a saved Embed block shows Beatport's player on the page (chart 911195, 362 pixels). In the editor, the variation is offered, the preview shows the player, and pasting the player's own address (`embed.beatport.com/?id=911195&type=chart`) picks Beatport. No JavaScript errors.
-- **Not done:** the block on `www.phycticio.com`'s page 45. After the deploy, put an Embed block (or "Beatport") where the Custom HTML block is, and paste `https://embed.beatport.com/?id=911195&type=chart`.
+- **Not done (the maintainer's):** the block on `www.phycticio.com`'s page 45. Put an Embed block (or "Beatport") where the empty Custom HTML block is, and paste `https://embed.beatport.com/?id=911195&type=chart`.
 
