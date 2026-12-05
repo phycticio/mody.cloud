@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mody Palette
  * Description:       Color pickers offer only the site's palette, Spectra's own pickers included.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
  * Requires PHP:      8.1

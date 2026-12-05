@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mody Analytics
  * Description:       Counts the site's visitors and page views without cookies, with nothing stored in the browser and no address kept.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Mody Cloud
  * License:           GPL-2.0-or-later
  * Requires PHP:      8.1
